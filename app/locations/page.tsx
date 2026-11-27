@@ -2,6 +2,7 @@
 
 
 import React, { useState } from 'react';
+import { MotionCardGrid, MotionCard } from '@/components/MotionCard';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -108,11 +109,11 @@ export default function LocationsPage() {
       {/* Hubs Cards Grid matching Mockup Design */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <MotionCardGrid className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {hubs.map((hub, idx) => (
-              <div
+              <MotionCard
                 key={idx}
-                className="bg-white border border-slate-200/90 rounded-3xl p-6 shadow-sm hover:border-emerald-500 hover:shadow-md transition-all flex flex-col justify-between"
+                className="bg-white border border-slate-200/90 rounded-xl p-6 shadow-sm hover:border-emerald-500 hover:shadow-md transition-all flex flex-col justify-between"
               >
                 <div className="space-y-3">
                   <div className="flex items-center gap-2 text-xs font-bold text-emerald-700 uppercase tracking-wider">
@@ -159,9 +160,9 @@ export default function LocationsPage() {
                     Book Pickup
                   </button>
                 </div>
-              </div>
+              </MotionCard>
             ))}
-          </div>
+          </MotionCardGrid>
         </div>
       </section>
 

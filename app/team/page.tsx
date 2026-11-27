@@ -2,6 +2,7 @@
 
 
 import React, { useState } from 'react';
+import { MotionCardGrid, MotionCard } from '@/components/MotionCard';
 import Image from 'next/image';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
@@ -100,11 +101,11 @@ export default function TeamPage() {
       {/* Team Cards Grid matching Mockup Design */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <MotionCardGrid className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {team.map((member, idx) => (
-              <div
+              <MotionCard
                 key={idx}
-                className="bg-white border border-slate-200/90 rounded-3xl overflow-hidden hover:border-emerald-500 hover:shadow-md transition-all flex flex-col justify-between"
+                className="bg-white border border-slate-200/90 rounded-xl overflow-hidden hover:border-emerald-500 hover:shadow-md transition-all flex flex-col justify-between"
               >
                 {/* Photo Header */}
                 <div className="relative h-56 w-full bg-slate-100">
@@ -153,9 +154,9 @@ export default function TeamPage() {
                     </a>
                   </div>
                 </div>
-              </div>
+              </MotionCard>
             ))}
-          </div>
+          </MotionCardGrid>
         </div>
       </section>
 

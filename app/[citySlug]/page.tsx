@@ -142,7 +142,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
 
             {/* Right Photo Column */}
             <div className="lg:col-span-5">
-              <div className="relative h-64 sm:h-72 w-full rounded-3xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
+              <div className="relative h-64 sm:h-72 w-full rounded-xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
                   src={isBike ? '/images/motorcycle.jpg' : '/images/flatbed-towing.jpg'}
                   alt={`Scrap ${vehicleType} in ${cityName}`}
@@ -177,8 +177,8 @@ export default function CityScrapPage({ params }: CityPageProps) {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-[#f8faf9] border border-slate-200/90 p-6 rounded-3xl shadow-sm hover:border-emerald-500 transition-all">
-              <div className="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
+            <div className="bg-[#f8faf9] border border-slate-200/90 p-6 rounded-xl shadow-sm hover:border-emerald-500 transition-all">
+              <div className="w-10 h-10 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
                 <ShieldCheck className="w-5 h-5" />
               </div>
               <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">
@@ -190,8 +190,8 @@ export default function CityScrapPage({ params }: CityPageProps) {
               </p>
             </div>
 
-            <div className="bg-[#f8faf9] border border-slate-200/90 p-6 rounded-3xl shadow-sm hover:border-emerald-500 transition-all">
-              <div className="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
+            <div className="bg-[#f8faf9] border border-slate-200/90 p-6 rounded-xl shadow-sm hover:border-emerald-500 transition-all">
+              <div className="w-10 h-10 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
                 <FileCheck className="w-5 h-5" />
               </div>
               <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">
@@ -203,8 +203,8 @@ export default function CityScrapPage({ params }: CityPageProps) {
               </p>
             </div>
 
-            <div className="bg-[#f8faf9] border border-slate-200/90 p-6 rounded-3xl shadow-sm hover:border-emerald-500 transition-all">
-              <div className="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
+            <div className="bg-[#f8faf9] border border-slate-200/90 p-6 rounded-xl shadow-sm hover:border-emerald-500 transition-all">
+              <div className="w-10 h-10 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
                 <Truck className="w-5 h-5" />
               </div>
               <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">

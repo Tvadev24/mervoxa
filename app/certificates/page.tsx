@@ -58,7 +58,7 @@ export default function CertificatesPage() {
           </div>
 
           <div className="max-w-3xl mx-auto space-y-4">
-            <div className="bg-white border border-slate-200/90 p-6 rounded-3xl shadow-sm hover:border-emerald-500 transition-all">
+            <div className="bg-white border border-slate-200/90 p-6 rounded-xl shadow-sm hover:border-emerald-500 transition-all">
               <h3 className="font-heading font-bold text-base text-slate-900 mb-2">
                 Can I sell my Certificate of Deposit (CoD) to another person?
               </h3>
@@ -69,7 +69,7 @@ export default function CertificatesPage() {
               </p>
             </div>
 
-            <div className="bg-white border border-slate-200/90 p-6 rounded-3xl shadow-sm hover:border-emerald-500 transition-all">
+            <div className="bg-white border border-slate-200/90 p-6 rounded-xl shadow-sm hover:border-emerald-500 transition-all">
               <h3 className="font-heading font-bold text-base text-slate-900 mb-2">
                 How do I verify the authenticity of a Mervoxa CoD or CVS?
               </h3>
@@ -80,7 +80,7 @@ export default function CertificatesPage() {
               </p>
             </div>
 
-            <div className="bg-white border border-slate-200/90 p-6 rounded-3xl shadow-sm hover:border-emerald-500 transition-all">
+            <div className="bg-white border border-slate-200/90 p-6 rounded-xl shadow-sm hover:border-emerald-500 transition-all">
               <h3 className="font-heading font-bold text-base text-slate-900 mb-2">
                 What is the timeline between receiving CoD and CVS?
               </h3>

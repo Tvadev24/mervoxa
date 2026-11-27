@@ -9,6 +9,7 @@ import HandoverVerificationSection from '@/components/HandoverVerificationSectio
 import TraceabilityBar from '@/components/TraceabilityBar';
 import DocumentsRequiredSection from '@/components/DocumentsRequiredSection';
 import CircularEconomySection from '@/components/CircularEconomySection';
+import ScrapPledgeBand from '@/components/ScrapPledgeBand';
 import FaqSection from '@/components/FaqSection';
 import QuoteFormSection from '@/components/QuoteFormSection';
 import Footer from '@/components/Footer';
@@ -59,13 +60,16 @@ export default function Home() {
       {/* 8. Sustainable Circular Economy Impact */}
       <CircularEconomySection />
 
-      {/* 9. Doorstep Pickup & Quotation Booking Form */}
+      {/* 9. Parallax pledge band */}
+      <ScrapPledgeBand onOpenQuoteModal={handleOpenQuoteModal} />
+
+      {/* 10. Doorstep Pickup & Quotation Booking Form */}
       <QuoteFormSection />
 
-      {/* 10. Frequently Asked Questions */}
+      {/* 11. Frequently Asked Questions */}
       <FaqSection />
 
-      {/* 11. Footer matching Mockup */}
+      {/* 12. Footer matching Mockup */}
       <Footer />
 
       {/* Instant Valuation & Pickup Modal */}

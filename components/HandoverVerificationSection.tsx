@@ -14,7 +14,7 @@ export default function HandoverVerificationSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Main Verification Card matching Mockup */}
-        <div className="bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-10 shadow-sm overflow-hidden">
+        <div className="bg-white border border-slate-200/90 rounded-xl p-6 sm:p-10 shadow-sm overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             
             {/* Left Column: Text & Guarantees */}
@@ -55,7 +55,7 @@ export default function HandoverVerificationSection() {
 
             {/* Right Column: Inspection Photograph with Mervoxa Logo Tag */}
             <div className="lg:col-span-5 relative">
-              <div className="relative h-64 sm:h-72 w-full rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-slate-100">
+              <div className="relative h-64 sm:h-72 w-full rounded-lg overflow-hidden border border-slate-200 shadow-md bg-slate-100">
                 <Image
                   src="/images/inspection-check.jpg"
                   alt="Mervoxa Authorised Vehicle Inspection"
@@ -65,7 +65,7 @@ export default function HandoverVerificationSection() {
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent" />
                 
                 {/* Mervoxa Official Facility Watermark Tag in Bottom Right */}
-                <div className="absolute bottom-3 right-3 bg-white/90 backdrop-blur-sm px-3 py-1.5 rounded-lg border border-slate-200/80 shadow flex items-center gap-2">
+                <div className="absolute bottom-3 right-3 bg-white/90 backdrop-blur-sm px-3 py-1.5 rounded-md border border-slate-200/80 shadow flex items-center gap-2">
                   <Logo size="sm" variant="mark" />
                   <div className="text-[10px] font-bold text-slate-900 leading-tight">
                     MERVOXA RVSF<br />

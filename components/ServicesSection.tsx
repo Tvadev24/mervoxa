@@ -3,6 +3,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import { MotionCardGrid, MotionCard, MotionReveal } from '@/components/MotionCard';
 import {
   Gavel,
   Car,
@@ -61,28 +62,28 @@ export default function ServicesSection({ onSelectService }: ServicesProps) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-10">
+        <MotionReveal className="text-center max-w-2xl mx-auto mb-10">
           <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900 tracking-tight mb-2 uppercase">
             Our Services
           </h2>
           <p className="text-xs sm:text-sm text-slate-500 font-medium">
             Comprehensive vehicle scrappage and recycling services
           </p>
-        </div>
+        </MotionReveal>
 
         {/* 5 Cards Row matching Mockup */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+        <MotionCardGrid className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
           {serviceCards.map((card) => {
             const Icon = card.icon;
             return (
-              <Link
-                key={card.id}
-                href={card.href}
-                className="group bg-white border border-slate-200/90 hover:border-emerald-500 p-5 rounded-2xl flex flex-col justify-between transition-all hover:shadow-md cursor-pointer relative"
-              >
+              <MotionCard key={card.id} className="h-full">
+                <Link
+                  href={card.href}
+                  className="group h-full bg-white border border-slate-200/90 hover:border-emerald-500 p-5 rounded-lg flex flex-col justify-between transition-[border-color,box-shadow] duration-300 hover:shadow-md cursor-pointer relative"
+                >
                 {/* Top Row: Icon Container + Small Chevron Arrow in Top-Right */}
                 <div className="flex items-start justify-between mb-4">
-                  <div className="w-11 h-11 rounded-xl bg-emerald-50 border border-emerald-100 flex items-center justify-center text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
+                  <div className="w-11 h-11 rounded-md bg-emerald-50 border border-emerald-100 flex items-center justify-center text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
                     <Icon className="w-5 h-5" />
                   </div>
                   <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 transition-colors mt-1" />
@@ -97,10 +98,11 @@ export default function ServicesSection({ onSelectService }: ServicesProps) {
                     {card.description}
                   </p>
                 </div>
-              </Link>
+                </Link>
+              </MotionCard>
             );
           })}
-        </div>
+        </MotionCardGrid>
 
         {/* Bottom CTA Button matching Mockup */}
         <div className="mt-8 text-center">

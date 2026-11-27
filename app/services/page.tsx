@@ -2,6 +2,7 @@
 
 
 import React, { useState } from 'react';
+import { MotionCardGrid, MotionCard } from '@/components/MotionCard';
 import Image from 'next/image';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
@@ -143,16 +144,16 @@ export default function ServicesPage() {
           {services.map((svc) => {
             const Icon = svc.icon;
             return (
-              <div
+              <MotionCard
                 key={svc.id}
                 id={svc.id}
-                className="scroll-mt-32 bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-10 shadow-sm hover:border-emerald-500/80 transition-all"
-              >
+                className="scroll-mt-32 bg-white border border-slate-200/90 rounded-xl p-6 sm:p-10 shadow-sm hover:border-emerald-500/80 transition-all"
+                self>
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                   {/* Left Details */}
                   <div className="lg:col-span-7 space-y-4">
                     <div className="flex items-center gap-2">
-                      <div className="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center">
+                      <div className="w-9 h-9 rounded-md bg-emerald-50 text-emerald-700 flex items-center justify-center">
                         <Icon className="w-5 h-5" />
                       </div>
                       <span className="text-[11px] font-bold text-emerald-800 uppercase tracking-wider bg-emerald-100 px-3 py-1 rounded-full">
@@ -205,7 +206,7 @@ export default function ServicesPage() {
 
                   {/* Right Image Container with Rounded Shape */}
                   <div className="lg:col-span-5">
-                    <div className="relative h-64 sm:h-72 w-full rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-slate-100">
+                    <div className="relative h-64 sm:h-72 w-full rounded-lg overflow-hidden border border-slate-200 shadow-md bg-slate-100">
                       <Image
                         src={svc.image}
                         alt={svc.title}
@@ -224,7 +225,7 @@ export default function ServicesPage() {
                     </div>
                   </div>
                 </div>
-              </div>
+              </MotionCard>
             );
           })}
         </div>

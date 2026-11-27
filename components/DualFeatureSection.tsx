@@ -39,7 +39,7 @@ export default function DualFeatureSection({
           {/* ========================================================
               LEFT CARD: Dark Green Card + Calculator + Integrated Scrap Artwork
              ======================================================== */}
-          <div className="bg-[#034435] text-white rounded-3xl overflow-hidden relative shadow-sm flex flex-col justify-between">
+          <div className="bg-[#034435] text-white rounded-xl overflow-hidden relative shadow-sm flex flex-col justify-between">
             <div className="flex flex-col md:flex-row items-stretch h-full min-h-[300px]">
               
               {/* Left Column: Text, Input Box & Checkpoints with Generous Width */}
@@ -47,7 +47,7 @@ export default function DualFeatureSection({
                 <div className="space-y-2.5">
                   {/* Calculator Outline Icon + 2-Line Bold Heading */}
                   <div className="flex items-start gap-3">
-                    <div className="w-10 h-10 rounded-xl bg-white/10 border border-white/70 flex items-center justify-center flex-shrink-0 mt-0.5">
+                    <div className="w-10 h-10 rounded-md bg-white/10 border border-white/70 flex items-center justify-center flex-shrink-0 mt-0.5">
                       <Calculator className="w-5 h-5 text-white stroke-[2.2]" />
                     </div>
                     <h3 className="font-heading font-extrabold text-xl sm:text-2xl text-white leading-tight">
@@ -63,7 +63,7 @@ export default function DualFeatureSection({
 
                 {/* Input + Check Value Button (Full Width, Zero Truncation) */}
                 <form onSubmit={handleCalcSubmit} className="pt-1">
-                  <div className="flex items-center bg-white rounded-lg p-1 shadow-inner border border-white/30 max-w-md">
+                  <div className="flex items-center bg-white rounded-md p-1 shadow-inner border border-white/30 max-w-md">
                     <input
                       type="text"
                       placeholder="Enter Registration No."
@@ -126,7 +126,7 @@ export default function DualFeatureSection({
           {/* ========================================================
               RIGHT CARD: White Card + About Mervoxa + Eco Car Artwork
              ======================================================== */}
-          <div className="bg-white border border-slate-200/90 rounded-3xl overflow-hidden relative shadow-sm flex flex-col justify-between">
+          <div className="bg-white border border-slate-200/90 rounded-xl overflow-hidden relative shadow-sm flex flex-col justify-between">
             <div className="flex flex-col md:flex-row items-stretch h-full min-h-[300px]">
               
               {/* Left Column: Text, Badge & Checkpoints */}

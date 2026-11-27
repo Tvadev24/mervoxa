@@ -41,7 +41,7 @@ export default function TraceabilityBar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Full-Width Traceability Horizontal Bar matching Mockup */}
-        <div className="bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-8 shadow-sm">
+        <div className="bg-white border border-slate-200/90 rounded-xl p-6 sm:p-8 shadow-sm">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             
             {/* Left Block: Green Shield Badge + Title + Description */}
@@ -66,7 +66,7 @@ export default function TraceabilityBar() {
                 return (
                   <React.Fragment key={idx}>
                     <div className="flex flex-col items-center text-center p-2 min-w-[90px] flex-1">
-                      <div className="w-10 h-10 rounded-xl bg-emerald-50 border border-emerald-100 flex items-center justify-center text-emerald-600 mb-2">
+                      <div className="w-10 h-10 rounded-md bg-emerald-50 border border-emerald-100 flex items-center justify-center text-emerald-600 mb-2">
                         <Icon className="w-5 h-5" />
                       </div>
                       <span className="text-[11px] font-bold text-slate-800 leading-tight">

@@ -2,6 +2,7 @@
 
 
 import React, { useState } from 'react';
+import { MotionCardGrid, MotionCard } from '@/components/MotionCard';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -113,10 +114,10 @@ export default function GuidesPage() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           {guides.map((g, idx) => (
-            <div
+            <MotionCard
               key={idx}
-              className="bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-8 shadow-sm hover:border-emerald-500/80 transition-all"
-            >
+              className="bg-white border border-slate-200/90 rounded-xl p-6 sm:p-8 shadow-sm hover:border-emerald-500/80 transition-all"
+                self>
               <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
                 <div className="space-y-3 flex-1">
                   <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-[11px] font-bold text-emerald-800 tracking-wide">
@@ -157,7 +158,7 @@ export default function GuidesPage() {
                   </a>
                 </div>
               </div>
-            </div>
+            </MotionCard>
           ))}
         </div>
       </section>

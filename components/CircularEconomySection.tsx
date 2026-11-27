@@ -1,34 +1,43 @@
 
 import React from 'react';
 import Image from 'next/image';
+import { MotionCardGrid, MotionCard, MotionReveal } from '@/components/MotionCard';
 import {
   RotateCcw,
   CheckCircle2,
   Leaf,
+  Droplets,
+  Wrench,
+  Magnet,
+  Recycle,
 } from 'lucide-react';
 
 export default function CircularEconomySection() {
   const steps = [
     {
       title: 'Scientific Depollution',
+      icon: Droplets,
       description:
         'Before any mechanical cut, sealed vacuum systems evacuate 100% of motor oils, brake fluids, refrigerants, and coolants, preventing toxic seepage into ground water.',
       stat: 'Fluid Recovery Protocol',
     },
     {
       title: 'Precision Component Salvage',
+      icon: Wrench,
       description:
         'Certified technicians extract catalytic converters, copper wiring harnesses, starter motors, and electric battery packs for specialized high-yield metallurgical recycling.',
       stat: 'Zero Landfill Standard',
     },
     {
       title: 'Industrial Heavy Shredding',
+      icon: Magnet,
       description:
         'The depolluted chassis enters our high-torque hydraulic shredder and magnetic separation drum, dividing pure ferrous steel from aluminum and plastics in seconds.',
       stat: 'Automated Magnetic Sorting',
     },
     {
       title: 'Circular Green Steel',
+      icon: Recycle,
       description:
         'Recovered scrap metal is melted in electric arc furnaces with 65% less energy than virgin iron ore, returning as secondary steel for Indian railways and infrastructure.',
       stat: 'Electric Arc Furnace Reclaim',
@@ -39,7 +48,7 @@ export default function CircularEconomySection() {
     <section className="py-16 md:py-24 bg-white border-t border-b border-slate-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="max-w-3xl mx-auto text-center mb-12">
+        <MotionReveal className="max-w-3xl mx-auto text-center mb-12">
           <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-emerald-100 text-xs font-semibold text-emerald-800 tracking-wide uppercase mb-3">
             <RotateCcw className="w-3.5 h-3.5" />
             Sustainable Industrial Circularity
@@ -51,17 +60,24 @@ export default function CircularEconomySection() {
             By recycling an unfit vehicle through an authorized RVSF instead of an unregulated scrapyard,
             you eradicate harmful tailpipe emissions and channel tons of clean industrial steel back into the economy.
           </p>
-        </div>
+        </MotionReveal>
 
-        {/* 4 Steps Grid - Numbering removed, minimal radius */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        {/* 4 Steps Grid */}
+        <MotionCardGrid className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {steps.map((step, idx) => (
-            <div
+            <MotionCard
               key={idx}
-              className="bg-slate-50 border border-slate-200 p-5 rounded-md flex flex-col justify-between hover:border-emerald-500/50 hover:bg-white transition-all"
+              className="group h-full bg-white border border-slate-200 p-5 rounded-md flex flex-col justify-between
+                shadow-[0_6px_18px_-14px_rgba(2,44,34,0.3)]
+                hover:border-emerald-500 hover:shadow-[0_16px_34px_-18px_rgba(2,44,34,0.34)]
+                transition-[border-color,box-shadow] duration-300"
             >
               <div>
-                <h3 className="font-heading font-bold text-base text-slate-900 mb-2">
+                <div className="w-11 h-11 rounded-md bg-emerald-50 border border-emerald-100 flex items-center justify-center text-emerald-600 mb-4 transition-colors duration-300 group-hover:bg-emerald-600 group-hover:border-emerald-600 group-hover:text-white">
+                  <step.icon className="w-5 h-5" />
+                </div>
+
+                <h3 className="font-heading font-bold text-base text-slate-900 mb-2 transition-colors duration-300 group-hover:text-emerald-700">
                   {step.title}
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
@@ -69,15 +85,15 @@ export default function CircularEconomySection() {
                 </p>
               </div>
 
-              <div className="mt-5 pt-3.5 border-t border-slate-200 flex items-center justify-between text-[11px] text-emerald-700 font-semibold">
-                <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-3.5 h-3.5 flex-shrink-0" />
-                  <span>CPCB &amp; MoRTH Certified</span>
+              <div className="mt-5 pt-3.5 border-t border-slate-200">
+                <span className="inline-flex items-center gap-2 text-[11px] font-semibold text-emerald-700">
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0" />
+                  {step.stat}
                 </span>
               </div>
-            </div>
+            </MotionCard>
           ))}
-        </div>
+        </MotionCardGrid>
 
         {/* Real Industrial Photography Banner - Minimal radius */}
         <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-4">

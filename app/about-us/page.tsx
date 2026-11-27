@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import { MotionCardGrid, MotionCard } from '@/components/MotionCard';
 import Image from 'next/image';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
@@ -136,7 +137,7 @@ export default function AboutUsPage() {
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <button
                 onClick={() => setModalOpen(true)}
-                className="px-6 py-3 rounded-lg text-xs sm:text-sm font-bold text-white bg-[#059669] hover:bg-[#047857] transition-all flex items-center justify-center gap-2 cursor-pointer shadow-none"
+                className="px-6 py-3 rounded-md text-xs sm:text-sm font-bold text-white bg-[#059669] hover:bg-[#047857] transition-all flex items-center justify-center gap-2 cursor-pointer shadow-none"
               >
                 <span>Calculate Scrap Value &amp; Tax Rebate</span>
                 <ArrowRight className="w-4 h-4" />
@@ -144,7 +145,7 @@ export default function AboutUsPage() {
 
               <a
                 href="tel:+919873528080"
-                className="px-6 py-3 rounded-lg text-xs sm:text-sm font-bold text-slate-800 bg-slate-100 hover:bg-slate-200 transition-colors flex items-center justify-center gap-2"
+                className="px-6 py-3 rounded-md text-xs sm:text-sm font-bold text-slate-800 bg-slate-100 hover:bg-slate-200 transition-colors flex items-center justify-center gap-2"
               >
                 <PhoneCall className="w-4 h-4 text-emerald-600" />
                 <span>Call RTO Desk: +91 9873 528 080</span>
@@ -163,7 +164,7 @@ export default function AboutUsPage() {
             
             {/* Left Column: Visual Industrial Showcase */}
             <div className="lg:col-span-6 relative">
-              <div className="relative h-80 sm:h-96 lg:h-[460px] rounded-3xl overflow-hidden border-2 border-emerald-100 shadow-sm bg-slate-100">
+              <div className="relative h-80 sm:h-96 lg:h-[460px] rounded-xl overflow-hidden border-2 border-emerald-100 shadow-sm bg-slate-100">
                 <Image
                   src="/images/hero-facility.jpg"
                   alt="Mervoxa Vehicle Recycling Facility"
@@ -187,9 +188,9 @@ export default function AboutUsPage() {
               </div>
 
               {/* Floating Stat Badge */}
-              <div className="absolute -bottom-6 -right-4 sm:right-6 bg-[#034435] text-white p-5 rounded-2xl border-2 border-emerald-400 shadow-xl hidden sm:block max-w-xs">
+              <div className="absolute -bottom-6 -right-4 sm:right-6 bg-[#034435] text-white p-5 rounded-lg border-2 border-emerald-400 shadow-xl hidden sm:block max-w-xs">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-emerald-500/20 flex items-center justify-center text-emerald-400">
+                  <div className="w-10 h-10 rounded-md bg-emerald-500/20 flex items-center justify-center text-emerald-400">
                     <Building2 className="w-5 h-5" />
                   </div>
                   <div>
@@ -247,8 +248,8 @@ export default function AboutUsPage() {
                   Parent Companies &amp; Corporate Heritage
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                  <div className="bg-[#f8faf9] border border-slate-200 rounded-2xl p-4 flex items-start gap-3">
-                    <div className="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center flex-shrink-0">
+                  <div className="bg-[#f8faf9] border border-slate-200 rounded-lg p-4 flex items-start gap-3">
+                    <div className="w-9 h-9 rounded-md bg-emerald-100 text-emerald-800 flex items-center justify-center flex-shrink-0">
                       <Building2 className="w-5 h-5 text-emerald-700" />
                     </div>
                     <div>
@@ -264,8 +265,8 @@ export default function AboutUsPage() {
                     </div>
                   </div>
 
-                  <div className="bg-[#f8faf9] border border-slate-200 rounded-2xl p-4 flex items-start gap-3">
-                    <div className="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center flex-shrink-0">
+                  <div className="bg-[#f8faf9] border border-slate-200 rounded-lg p-4 flex items-start gap-3">
+                    <div className="w-9 h-9 rounded-md bg-emerald-100 text-emerald-800 flex items-center justify-center flex-shrink-0">
                       <Building2 className="w-5 h-5 text-emerald-700" />
                     </div>
                     <div>
@@ -319,11 +320,11 @@ export default function AboutUsPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
             
             {/* Vision Card */}
-            <div className="bg-white border-2 border-emerald-200/80 rounded-3xl p-8 sm:p-10 shadow-sm flex flex-col justify-between relative overflow-hidden group hover:border-emerald-500 transition-all">
+            <div className="bg-white border-2 border-emerald-200/80 rounded-xl p-8 sm:p-10 shadow-sm flex flex-col justify-between relative overflow-hidden group hover:border-emerald-500 transition-all">
               <div className="absolute top-0 right-0 w-36 h-36 bg-emerald-50 rounded-bl-full -z-0 pointer-events-none transition-transform group-hover:scale-110" />
 
               <div className="relative z-10 space-y-4">
-                <div className="w-14 h-14 rounded-2xl bg-[#034435] text-white flex items-center justify-center shadow-md">
+                <div className="w-14 h-14 rounded-lg bg-[#034435] text-white flex items-center justify-center shadow-md">
                   <Compass className="w-7 h-7 text-emerald-400 stroke-[2.2]" />
                 </div>
 
@@ -364,11 +365,11 @@ export default function AboutUsPage() {
             </div>
 
             {/* Mission Card */}
-            <div className="bg-[#034435] text-white rounded-3xl p-8 sm:p-10 shadow-sm flex flex-col justify-between relative overflow-hidden group">
+            <div className="bg-[#034435] text-white rounded-xl p-8 sm:p-10 shadow-sm flex flex-col justify-between relative overflow-hidden group">
               <div className="absolute top-0 right-0 w-36 h-36 bg-emerald-500/10 rounded-bl-full -z-0 pointer-events-none transition-transform group-hover:scale-110" />
 
               <div className="relative z-10 space-y-4">
-                <div className="w-14 h-14 rounded-2xl bg-white/10 border border-white/20 text-white flex items-center justify-center shadow-md">
+                <div className="w-14 h-14 rounded-lg bg-white/10 border border-white/20 text-white flex items-center justify-center shadow-md">
                   <Target className="w-7 h-7 text-emerald-300 stroke-[2.2]" />
                 </div>
 
@@ -432,7 +433,7 @@ export default function AboutUsPage() {
           </div>
 
           {/* Detailed Feature Comparison Table */}
-          <div className="bg-white border border-slate-200/90 rounded-3xl overflow-hidden shadow-sm">
+          <div className="bg-white border border-slate-200/90 rounded-xl overflow-hidden shadow-sm">
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse min-w-[640px]">
                 <thead>
@@ -481,8 +482,8 @@ export default function AboutUsPage() {
 
           {/* Quick Highlight Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10">
-            <div className="bg-[#f8faf9] border border-slate-200/90 rounded-2xl p-5 space-y-2">
-              <div className="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center">
+            <div className="bg-[#f8faf9] border border-slate-200/90 rounded-lg p-5 space-y-2">
+              <div className="w-10 h-10 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center">
                 <FileCheck2 className="w-5 h-5" />
               </div>
               <h4 className="font-heading font-bold text-slate-900 text-sm">Form 2B Legal Indemnity</h4>
@@ -491,8 +492,8 @@ export default function AboutUsPage() {
               </p>
             </div>
 
-            <div className="bg-[#f8faf9] border border-slate-200/90 rounded-2xl p-5 space-y-2">
-              <div className="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center">
+            <div className="bg-[#f8faf9] border border-slate-200/90 rounded-lg p-5 space-y-2">
+              <div className="w-10 h-10 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center">
                 <Banknote className="w-5 h-5" />
               </div>
               <h4 className="font-heading font-bold text-slate-900 text-sm">Guaranteed Bank Payout</h4>
@@ -501,8 +502,8 @@ export default function AboutUsPage() {
               </p>
             </div>
 
-            <div className="bg-[#f8faf9] border border-slate-200/90 rounded-2xl p-5 space-y-2">
-              <div className="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center">
+            <div className="bg-[#f8faf9] border border-slate-200/90 rounded-lg p-5 space-y-2">
+              <div className="w-10 h-10 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center">
                 <Truck className="w-5 h-5" />
               </div>
               <h4 className="font-heading font-bold text-slate-900 text-sm">Free Doorstep Towing</h4>
@@ -511,8 +512,8 @@ export default function AboutUsPage() {
               </p>
             </div>
 
-            <div className="bg-[#f8faf9] border border-slate-200/90 rounded-2xl p-5 space-y-2">
-              <div className="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center">
+            <div className="bg-[#f8faf9] border border-slate-200/90 rounded-lg p-5 space-y-2">
+              <div className="w-10 h-10 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center">
                 <Award className="w-5 h-5" />
               </div>
               <h4 className="font-heading font-bold text-slate-900 text-sm">25% Road Tax Rebate</h4>
@@ -543,16 +544,16 @@ export default function AboutUsPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <MotionCardGrid className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {coreValues.map((val, idx) => {
               const Icon = val.icon;
               return (
-                <div
+                <MotionCard
                   key={idx}
-                  className="bg-white border border-slate-200/90 hover:border-emerald-500 rounded-3xl p-7 shadow-sm transition-all group flex flex-col justify-between"
+                  className="bg-white border border-slate-200/90 hover:border-emerald-500 rounded-xl p-7 shadow-sm transition-all group flex flex-col justify-between"
                 >
                   <div className="space-y-4">
-                    <div className="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-100 text-emerald-600 flex items-center justify-center group-hover:bg-[#034435] group-hover:text-emerald-400 transition-colors">
+                    <div className="w-12 h-12 rounded-lg bg-emerald-50 border border-emerald-100 text-emerald-600 flex items-center justify-center group-hover:bg-[#034435] group-hover:text-emerald-400 transition-colors">
                       <Icon className="w-6 h-6 stroke-[2]" />
                     </div>
 
@@ -569,10 +570,10 @@ export default function AboutUsPage() {
                     <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
                     <span>Mervoxa Standard Verified</span>
                   </div>
-                </div>
+                </MotionCard>
               );
             })}
-          </div>
+          </MotionCardGrid>
 
         </div>
       </section>
@@ -593,14 +594,14 @@ export default function AboutUsPage() {
             <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
               <button
                 onClick={() => setModalOpen(true)}
-                className="w-full sm:w-auto px-7 py-3 rounded-lg text-xs sm:text-sm font-bold text-slate-900 bg-[#00e676] hover:bg-[#00c853] transition-all flex items-center justify-center gap-2 cursor-pointer shadow-none"
+                className="w-full sm:w-auto px-7 py-3 rounded-md text-xs sm:text-sm font-bold text-slate-900 bg-[#00e676] hover:bg-[#00c853] transition-all flex items-center justify-center gap-2 cursor-pointer shadow-none"
               >
                 <span>Check Scrap Value Online</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
               <a
                 href="tel:+919873528080"
-                className="w-full sm:w-auto px-7 py-3 rounded-lg text-xs sm:text-sm font-bold text-white bg-white/10 hover:bg-white/20 border border-white/20 transition-colors flex items-center justify-center gap-2"
+                className="w-full sm:w-auto px-7 py-3 rounded-md text-xs sm:text-sm font-bold text-white bg-white/10 hover:bg-white/20 border border-white/20 transition-colors flex items-center justify-center gap-2"
               >
                 <PhoneCall className="w-4 h-4 text-emerald-300" />
                 <span>Call +91 9873 528 080</span>

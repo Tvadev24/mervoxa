@@ -66,7 +66,7 @@ export default function CalculatorPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-white border border-slate-200/90 p-6 rounded-3xl shadow-sm hover:border-emerald-500 transition-all">
+            <div className="bg-white border border-slate-200/90 p-6 rounded-xl shadow-sm hover:border-emerald-500 transition-all">
               <div className="text-xs font-mono font-bold text-emerald-700 uppercase mb-2">
                 DELHI &bull; NCR
               </div>
@@ -75,12 +75,12 @@ export default function CalculatorPage() {
                 Delhi Transport Department offers up to a 25% concession on road tax for private non-transport vehicles,
                 plus a waiver of the new registration certificate fee.
               </p>
-              <div className="text-xs font-bold text-emerald-800 bg-emerald-50 p-3 rounded-2xl border border-emerald-200">
+              <div className="text-xs font-bold text-emerald-800 bg-emerald-50 p-3 rounded-lg border border-emerald-200">
                 Avg. Savings: ₹35,000 &ndash; ₹95,000 on new car
               </div>
             </div>
 
-            <div className="bg-white border border-slate-200/90 p-6 rounded-3xl shadow-sm hover:border-emerald-500 transition-all">
+            <div className="bg-white border border-slate-200/90 p-6 rounded-xl shadow-sm hover:border-emerald-500 transition-all">
               <div className="text-xs font-mono font-bold text-emerald-700 uppercase mb-2">
                 UTTAR PRADESH
               </div>
@@ -89,12 +89,12 @@ export default function CalculatorPage() {
                 Under the UP Motor Vehicles Taxation Act amendments, producing a valid VAHAN CoD entitles buyers to
                 a 25% road tax rebate (15% for commercial fleets).
               </p>
-              <div className="text-xs font-bold text-emerald-800 bg-emerald-50 p-3 rounded-2xl border border-emerald-200">
+              <div className="text-xs font-bold text-emerald-800 bg-emerald-50 p-3 rounded-lg border border-emerald-200">
                 Avg. Savings: ₹40,000 &ndash; ₹1,10,000 on new car
               </div>
             </div>
 
-            <div className="bg-white border border-slate-200/90 p-6 rounded-3xl shadow-sm hover:border-emerald-500 transition-all">
+            <div className="bg-white border border-slate-200/90 p-6 rounded-xl shadow-sm hover:border-emerald-500 transition-all">
               <div className="text-xs font-mono font-bold text-emerald-700 uppercase mb-2">
                 HARYANA &bull; RAJASTHAN
               </div>
@@ -103,7 +103,7 @@ export default function CalculatorPage() {
                 Haryana and Rajasthan transport authorities extend road tax rebate along with zero inspection fees at
                 Automated Testing Stations (ATS) for replacement vehicles.
               </p>
-              <div className="text-xs font-bold text-emerald-800 bg-emerald-50 p-3 rounded-2xl border border-emerald-200">
+              <div className="text-xs font-bold text-emerald-800 bg-emerald-50 p-3 rounded-lg border border-emerald-200">
                 Avg. Savings: ₹38,000 &ndash; ₹1,05,000 on new car
               </div>
             </div>

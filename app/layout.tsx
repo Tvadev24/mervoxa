@@ -50,6 +50,13 @@ export default function RootLayout({
       lang="en"
       className={`${inter.variable} ${plusJakarta.variable} ${notoDevanagari.variable} scroll-smooth`}
     >
+      <head>
+        {/* Scroll-reveal cards render hidden until Framer Motion runs; without
+            JS they would never appear, so force them visible. */}
+        <noscript>
+          <style>{`[data-motion-card]{opacity:1!important;transform:none!important}`}</style>
+        </noscript>
+      </head>
       <body className="min-h-screen bg-white text-slate-900 antialiased selection:bg-emerald-100 selection:text-emerald-900">
         {children}
       </body>

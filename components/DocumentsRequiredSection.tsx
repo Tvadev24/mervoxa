@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useRef, useState } from 'react';
+import React from 'react';
 import Image from 'next/image';
 import {
   CheckCircle2,
@@ -11,34 +11,7 @@ import {
   Landmark,
   FileSearch,
 } from 'lucide-react';
-
-/* Reveal-on-scroll without pulling in an animation library. Fires once. */
-function useInView<T extends HTMLElement>() {
-  const ref = useRef<T | null>(null);
-  const [inView, setInView] = useState(false);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    if (typeof IntersectionObserver === 'undefined') {
-      setInView(true);
-      return;
-    }
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries.some((e) => e.isIntersecting)) {
-          setInView(true);
-          observer.disconnect();
-        }
-      },
-      { threshold: 0.12, rootMargin: '0px 0px -60px 0px' },
-    );
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, []);
-
-  return { ref, inView };
-}
+import { MotionCardGrid, MotionCard, MotionReveal } from '@/components/MotionCard';
 
 /* Faint city silhouette tucked behind the closing wave. */
 const SKYLINE =
@@ -84,24 +57,11 @@ const DOCUMENTS = [
 ] as const;
 
 export default function DocumentsRequiredSection() {
-  const { ref, inView } = useInView<HTMLDivElement>();
-
-  const reveal = (i: number) =>
-    ({ transitionDelay: inView ? `${i * 70}ms` : '0ms' }) as React.CSSProperties;
-
-  const show = (hidden: string) =>
-    inView ? 'opacity-100 translate-y-0' : `opacity-0 ${hidden}`;
-
   return (
     <section
       id="documents-required"
       className="relative overflow-hidden pt-16 pb-24 md:pt-24 md:pb-36 bg-gradient-to-b from-[#e9f4fb] via-[#f7fcfb] to-white"
     >
-      {/* no-JS safety: never leave the content invisible */}
-      <noscript>
-        <style>{`.doc-reveal{opacity:1!important;transform:none!important}`}</style>
-      </noscript>
-
       {/* --- Photographic edges, washed out so the content stays readable --- */}
       <div className="pointer-events-none absolute inset-y-0 left-0 w-[30%] hidden lg:block">
         <Image
@@ -157,12 +117,10 @@ export default function DocumentsRequiredSection() {
         />
       </svg>
 
-      <div ref={ref} className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* ---------------- Header (site-standard pattern) ---------------- */}
-        <div
-          className={`doc-reveal max-w-3xl mx-auto text-center mb-12 transition-all duration-700 ease-out motion-reduce:transition-none ${show('translate-y-5')}`}
-        >
+        <MotionReveal className="max-w-3xl mx-auto text-center mb-12">
           <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-emerald-100 text-xs font-semibold text-emerald-800 tracking-wide uppercase mb-3">
             <CheckCircle2 className="w-3.5 h-3.5" />
             Paperwork Checklist
@@ -176,22 +134,20 @@ export default function DocumentsRequiredSection() {
             Scrapping a vehicle under MoRTH MV Rules 2021 needs far less paperwork than most owners
             expect. Here is the complete list &mdash; our RTO desk files everything else on your behalf.
           </p>
-        </div>
+        </MotionReveal>
 
         {/* ---------------- Document cards ---------------- */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+        <MotionCardGrid className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
           {DOCUMENTS.map((doc, i) => {
             const Icon = doc.icon;
             const mandatory = doc.tag === 'Mandatory';
             return (
-              <div
+              <MotionCard
                 key={doc.title}
-                style={reveal(i + 1)}
-                className={`doc-reveal group relative overflow-hidden bg-white rounded-2xl p-5 sm:p-6 pb-7
+                className="group relative overflow-hidden bg-white rounded-lg p-5 sm:p-6 pb-7
                   border border-slate-200 shadow-[0_8px_22px_-16px_rgba(2,44,34,0.28)]
-                  transition-all duration-500 ease-out motion-reduce:transition-none
-                  hover:-translate-y-1.5 hover:border-emerald-500 hover:shadow-[0_20px_42px_-20px_rgba(2,44,34,0.32)]
-                  ${show('translate-y-6')}`}
+                  transition-[border-color,box-shadow] duration-300
+                  hover:border-emerald-500 hover:shadow-[0_20px_42px_-20px_rgba(2,44,34,0.32)]"
               >
                 <div className="flex items-start justify-between gap-3 mb-5">
                   <div
@@ -224,10 +180,10 @@ export default function DocumentsRequiredSection() {
                     group-hover:left-0 group-hover:right-0
                     ${mandatory ? 'bg-emerald-500' : 'bg-amber-400'}`}
                 />
-              </div>
+              </MotionCard>
             );
           })}
-        </div>
+        </MotionCardGrid>
 
       </div>
     </section>

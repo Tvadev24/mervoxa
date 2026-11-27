@@ -18,7 +18,7 @@ interface HeroProps {
 
 /* Organic "leaf" corner radii shared by the photo card and the two
    tinted cards stacked behind it, so they read as one layered object. */
-const LEAF = 'rounded-[1.75rem] rounded-tl-[5.5rem] rounded-br-[5.5rem]';
+const LEAF = 'rounded-[1rem] rounded-tl-[3.25rem] rounded-br-[3.25rem]';
 
 export default function Hero({ onCheckVehicle, onOpenQuoteModal }: HeroProps) {
   const [regNo, setRegNo] = useState('');

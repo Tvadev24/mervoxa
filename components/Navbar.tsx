@@ -91,41 +91,41 @@ export default function Navbar({ onOpenQuoteModal }: NavbarProps) {
               </button>
 
               {openDropdown === 'services' && (
-                <div className="absolute top-full -left-4 w-80 bg-white border border-slate-200 rounded-xl shadow-lg p-3 grid grid-cols-1 gap-1 animate-fadeIn">
+                <div className="absolute top-full -left-4 w-80 bg-white border border-slate-200 rounded-md shadow-lg p-3 grid grid-cols-1 gap-1 animate-fadeIn">
                   <div className="px-3 py-1.5 text-[10px] font-bold text-slate-400 uppercase tracking-widest border-b border-slate-100 mb-1">
                     Certified Scrappage Solutions
                   </div>
                   <Link
                     href="/services#car"
-                    className="px-3 py-2 rounded-lg text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
+                    className="px-3 py-2 rounded-md text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
                   >
                     Private Cars
                   </Link>
 
                   <Link
                     href="/services#bike"
-                    className="px-3 py-2 rounded-lg text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
+                    className="px-3 py-2 rounded-md text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
                   >
                     Two-Wheelers &amp; Scooters
                   </Link>
 
                   <Link
                     href="/services#commercial"
-                    className="px-3 py-2 rounded-lg text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
+                    className="px-3 py-2 rounded-md text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
                   >
                     Commercial Taxis &amp; Fleets
                   </Link>
 
                   <Link
                     href="/services#heavy"
-                    className="px-3 py-2 rounded-lg text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
+                    className="px-3 py-2 rounded-md text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
                   >
                     Heavy Trucks &amp; Buses
                   </Link>
 
                   <Link
                     href="/services#corporate"
-                    className="px-3 py-2 rounded-lg text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
+                    className="px-3 py-2 rounded-md text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
                   >
                     Corporate Fleets &amp; PSUs
                   </Link>
@@ -152,27 +152,27 @@ export default function Navbar({ onOpenQuoteModal }: NavbarProps) {
               </button>
 
               {openDropdown === 'process' && (
-                <div className="absolute top-full -left-4 w-72 bg-white border border-slate-200 rounded-xl shadow-lg p-3 grid grid-cols-1 gap-1 animate-fadeIn">
+                <div className="absolute top-full -left-4 w-72 bg-white border border-slate-200 rounded-md shadow-lg p-3 grid grid-cols-1 gap-1 animate-fadeIn">
                   <div className="px-3 py-1.5 text-[10px] font-bold text-slate-400 uppercase tracking-widest border-b border-slate-100 mb-1">
                     Traceability &amp; Documents
                   </div>
                   <Link
                     href="/vehicle-scrapping-process"
-                    className="px-3 py-2 rounded-lg text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
+                    className="px-3 py-2 rounded-md text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
                   >
                     5-Step Process
                   </Link>
 
                   <Link
                     href="/certificates"
-                    className="px-3 py-2 rounded-lg text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
+                    className="px-3 py-2 rounded-md text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
                   >
                     CoD &amp; CVS Certificates
                   </Link>
 
                   <Link
                     href="/calculator"
-                    className="px-3 py-2 rounded-lg text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
+                    className="px-3 py-2 rounded-md text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
                   >
                     Scrap &amp; Tax Calculator
                   </Link>
@@ -209,34 +209,34 @@ export default function Navbar({ onOpenQuoteModal }: NavbarProps) {
               </button>
 
               {openDropdown === 'company' && (
-                <div className="absolute top-full -left-8 w-72 bg-white border border-slate-200 rounded-xl shadow-lg p-3 grid grid-cols-1 gap-1 animate-fadeIn">
+                <div className="absolute top-full -left-8 w-72 bg-white border border-slate-200 rounded-md shadow-lg p-3 grid grid-cols-1 gap-1 animate-fadeIn">
                   <div className="px-3 py-1.5 text-[10px] font-bold text-slate-400 uppercase tracking-widest border-b border-slate-100 mb-1">
                     About &amp; Knowledgebase
                   </div>
                   <Link
                     href="/about-us"
-                    className="px-3 py-2 rounded-lg text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
+                    className="px-3 py-2 rounded-md text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
                   >
                     About Mervoxa RVSF
                   </Link>
 
                   <Link
                     href="/team"
-                    className="px-3 py-2 rounded-lg text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
+                    className="px-3 py-2 rounded-md text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
                   >
                     Our Team &amp; RTO Desk
                   </Link>
 
                   <Link
                     href="/guides"
-                    className="px-3 py-2 rounded-lg text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
+                    className="px-3 py-2 rounded-md text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
                   >
                     Policy &amp; Legal Guides
                   </Link>
 
                   <Link
                     href="/contact-us"
-                    className="px-3 py-2 rounded-lg text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
+                    className="px-3 py-2 rounded-md text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
                   >
                     Contact &amp; Towing Desk
                   </Link>
@@ -277,7 +277,7 @@ export default function Navbar({ onOpenQuoteModal }: NavbarProps) {
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-lg text-slate-700 hover:text-slate-900 bg-slate-100 border border-slate-200 focus:outline-none"
+              className="p-2 rounded-md text-slate-700 hover:text-slate-900 bg-slate-100 border border-slate-200 focus:outline-none"
               aria-label="Toggle navigation menu"
             >
               {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -291,7 +291,7 @@ export default function Navbar({ onOpenQuoteModal }: NavbarProps) {
             <Link
               href="/"
               onClick={() => setMobileMenuOpen(false)}
-              className="block px-3 py-2 rounded-lg text-sm font-semibold text-slate-800 hover:bg-slate-50"
+              className="block px-3 py-2 rounded-md text-sm font-semibold text-slate-800 hover:bg-slate-50"
             >
               Home
             </Link>
@@ -301,13 +301,13 @@ export default function Navbar({ onOpenQuoteModal }: NavbarProps) {
               <button
                 type="button"
                 onClick={() => setMobileSubMenu(mobileSubMenu === 'services' ? null : 'services')}
-                className="w-full px-3 py-2 rounded-lg text-sm font-semibold text-slate-800 hover:bg-slate-50 flex items-center justify-between"
+                className="w-full px-3 py-2 rounded-md text-sm font-semibold text-slate-800 hover:bg-slate-50 flex items-center justify-between"
               >
                 <span>Services</span>
                 <ChevronDown className={`w-4 h-4 transition-transform ${mobileSubMenu === 'services' ? 'rotate-180' : ''}`} />
               </button>
               {mobileSubMenu === 'services' && (
-                <div className="pl-4 pr-2 py-1 space-y-1 bg-slate-50 rounded-lg">
+                <div className="pl-4 pr-2 py-1 space-y-1 bg-slate-50 rounded-md">
                   <Link
                     href="/services#car"
                     onClick={() => setMobileMenuOpen(false)}
@@ -352,13 +352,13 @@ export default function Navbar({ onOpenQuoteModal }: NavbarProps) {
               <button
                 type="button"
                 onClick={() => setMobileSubMenu(mobileSubMenu === 'process' ? null : 'process')}
-                className="w-full px-3 py-2 rounded-lg text-sm font-semibold text-slate-800 hover:bg-slate-50 flex items-center justify-between"
+                className="w-full px-3 py-2 rounded-md text-sm font-semibold text-slate-800 hover:bg-slate-50 flex items-center justify-between"
               >
                 <span>How It Works</span>
                 <ChevronDown className={`w-4 h-4 transition-transform ${mobileSubMenu === 'process' ? 'rotate-180' : ''}`} />
               </button>
               {mobileSubMenu === 'process' && (
-                <div className="pl-4 pr-2 py-1 space-y-1 bg-slate-50 rounded-lg">
+                <div className="pl-4 pr-2 py-1 space-y-1 bg-slate-50 rounded-md">
                   <Link
                     href="/vehicle-scrapping-process"
                     onClick={() => setMobileMenuOpen(false)}
@@ -387,7 +387,7 @@ export default function Navbar({ onOpenQuoteModal }: NavbarProps) {
             <Link
               href="/locations"
               onClick={() => setMobileMenuOpen(false)}
-              className="block px-3 py-2 rounded-lg text-sm font-semibold text-slate-800 hover:bg-slate-50"
+              className="block px-3 py-2 rounded-md text-sm font-semibold text-slate-800 hover:bg-slate-50"
             >
               Network Hubs
             </Link>
@@ -397,13 +397,13 @@ export default function Navbar({ onOpenQuoteModal }: NavbarProps) {
               <button
                 type="button"
                 onClick={() => setMobileSubMenu(mobileSubMenu === 'company' ? null : 'company')}
-                className="w-full px-3 py-2 rounded-lg text-sm font-semibold text-slate-800 hover:bg-slate-50 flex items-center justify-between"
+                className="w-full px-3 py-2 rounded-md text-sm font-semibold text-slate-800 hover:bg-slate-50 flex items-center justify-between"
               >
                 <span>Company &amp; Guides</span>
                 <ChevronDown className={`w-4 h-4 transition-transform ${mobileSubMenu === 'company' ? 'rotate-180' : ''}`} />
               </button>
               {mobileSubMenu === 'company' && (
-                <div className="pl-4 pr-2 py-1 space-y-1 bg-slate-50 rounded-lg">
+                <div className="pl-4 pr-2 py-1 space-y-1 bg-slate-50 rounded-md">
                   <Link
                     href="/about-us"
                     onClick={() => setMobileMenuOpen(false)}

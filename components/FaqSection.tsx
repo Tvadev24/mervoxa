@@ -2,6 +2,7 @@
 
 
 import React, { useState } from 'react';
+import { MotionCardGrid, MotionCard } from '@/components/MotionCard';
 import Link from 'next/link';
 import { HelpCircle, ChevronDown, ChevronUp } from 'lucide-react';
 
@@ -61,14 +62,14 @@ export default function FaqSection() {
         </div>
 
         {/* Accordion List - Minimal radius */}
-        <div className="max-w-3xl mx-auto space-y-2.5">
+        <MotionCardGrid className="max-w-3xl mx-auto space-y-2.5">
           {faqs.map((faq, idx) => {
             const isOpen = openIndex === idx;
             return (
-              <div
+              <MotionCard
                 key={idx}
                 className="bg-white border border-slate-200 rounded overflow-hidden transition-all shadow-sm"
-              >
+                hover={false}>
                 <button
                   type="button"
                   onClick={() => setOpenIndex(isOpen ? null : idx)}
@@ -87,10 +88,10 @@ export default function FaqSection() {
                     {faq.a}
                   </div>
                 )}
-              </div>
+              </MotionCard>
             );
           })}
-        </div>
+        </MotionCardGrid>
 
         {/* Still have questions banner */}
         <div className="mt-10 text-center">
