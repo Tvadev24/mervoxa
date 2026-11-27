@@ -4,6 +4,7 @@ import Image from 'next/image';
 import {
   RotateCcw,
   CheckCircle2,
+  Leaf,
 } from 'lucide-react';
 
 export default function CircularEconomySection() {
@@ -113,7 +114,7 @@ export default function CircularEconomySection() {
         <div className="mt-8 bg-slate-900 text-white rounded-md p-6 sm:p-8 grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
           <div className="border-r border-slate-800 pr-3">
             <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-emerald-400">
-              10,000+
+              500+
             </div>
             <div className="text-xs font-semibold text-white mt-1">Vehicles Legally Scrapped</div>
             <div className="text-[11px] text-slate-400 mt-0.5">Zero legal disputes, 100% VAHAN closures</div>
@@ -121,15 +122,15 @@ export default function CircularEconomySection() {
 
           <div className="lg:border-r border-slate-800 lg:pr-3">
             <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-emerald-400">
-              18,000+ MT
+              900+ MT
             </div>
             <div className="text-xs font-semibold text-white mt-1">CO₂ Emissions Avoided</div>
-            <div className="text-[11px] text-slate-400 mt-0.5">Equivalent to planting 3,20,000 mature trees</div>
+            <div className="text-[11px] text-slate-400 mt-0.5">Equivalent to planting 16,000 mature trees</div>
           </div>
 
           <div className="border-r border-slate-800 pr-3">
             <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-emerald-400">
-              ₹25+ Cr
+              ₹75+ Lakh
             </div>
             <div className="text-xs font-semibold text-white mt-1">Scrap Revenue Disbursed</div>
             <div className="text-[11px] text-slate-400 mt-0.5">Direct fair-market value paid to owners</div>
@@ -142,6 +143,58 @@ export default function CircularEconomySection() {
             <div className="text-xs font-semibold text-white mt-1">Upfront Bank Payouts</div>
             <div className="text-[11px] text-slate-400 mt-0.5">IMPS transfers completed prior to towing</div>
           </div>
+        </div>
+
+        {/* Clean & Green India Banner */}
+        <div className="mt-8 rounded-md overflow-hidden border border-emerald-200 grid grid-cols-1 lg:grid-cols-5">
+
+          {/* Message panel */}
+          <div className="lg:col-span-3 bg-gradient-to-br from-[#053c2c] via-[#065f46] to-[#047857] text-white p-7 sm:p-9 flex flex-col justify-center order-2 lg:order-1">
+            <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-white/10 border border-emerald-300/40 text-[11px] font-bold text-emerald-200 uppercase tracking-wider w-fit mb-4">
+              <Leaf className="w-3.5 h-3.5" />
+              Nature-First Vehicle Recycling
+            </div>
+
+            <h3 className="font-devanagari font-bold text-[26px] sm:text-4xl leading-tight tracking-tight">
+              स्वच्छ भारत <span className="text-emerald-300">&middot;</span> हरित भारत
+            </h3>
+            <p className="mt-2 font-heading font-extrabold text-base sm:text-xl text-emerald-200 tracking-tight">
+              Clean India &middot; Green India
+            </p>
+
+            <p className="mt-4 text-sm text-emerald-50/85 leading-relaxed max-w-xl">
+              Every unfit vehicle retired through an authorised RVSF &mdash; instead of an illegal
+              roadside scrapyard &mdash; means less tailpipe smog over our cities, no toxic oil or
+              coolant seeping into groundwater, and clean recycled steel going straight back into
+              Indian infrastructure.
+            </p>
+
+            <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-[11px] font-semibold text-emerald-100">
+              {['Zero landfill standard', 'CPCB-compliant depollution', '900+ MT CO₂ avoided'].map((t) => (
+                <span key={t} className="flex items-center gap-1.5">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-300 flex-shrink-0" />
+                  {t}
+                </span>
+              ))}
+            </div>
+
+            <p className="mt-5 pt-4 border-t border-white/15 text-[11px] text-emerald-200/70 leading-relaxed">
+              Carried out in line with India&rsquo;s Vehicle Scrappage Policy under MoRTH MV Rules 2021.
+            </p>
+          </div>
+
+          {/* Greenery */}
+          <div className="lg:col-span-2 relative min-h-[200px] sm:min-h-[240px] lg:min-h-full order-1 lg:order-2">
+            <Image
+              src="/images/green-india-canopy.jpg"
+              alt="Dense green tree canopy representing cleaner, greener Indian cities"
+              fill
+              className="object-cover"
+              sizes="(max-width: 1024px) 100vw, 40vw"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#053c2c]/70 via-transparent to-transparent lg:bg-gradient-to-r lg:from-[#053c2c] lg:via-[#053c2c]/25 lg:to-transparent" />
+          </div>
+
         </div>
       </div>
     </section>

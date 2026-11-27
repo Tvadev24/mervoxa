@@ -44,6 +44,12 @@ module.exports = {
           'BlinkMacSystemFont',
           'sans-serif',
         ],
+        devanagari: [
+          'var(--font-devanagari)',
+          'Nirmala UI',
+          'Noto Sans Devanagari',
+          'sans-serif',
+        ],
       },
     },
   },

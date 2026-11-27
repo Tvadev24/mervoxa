@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Inter, Plus_Jakarta_Sans } from 'next/font/google';
+import { Inter, Plus_Jakarta_Sans, Noto_Sans_Devanagari } from 'next/font/google';
 import './globals.css';
 
 const inter = Inter({
@@ -11,6 +11,15 @@ const inter = Inter({
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
   variable: '--font-heading',
+  display: 'swap',
+});
+
+/* Inter and Plus Jakarta Sans have no Devanagari glyphs, so Hindi copy would
+   otherwise fall back to whatever the OS provides. */
+const notoDevanagari = Noto_Sans_Devanagari({
+  subsets: ['devanagari'],
+  weight: ['500', '600', '700'],
+  variable: '--font-devanagari',
   display: 'swap',
 });
 
@@ -37,7 +46,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${inter.variable} ${plusJakarta.variable} scroll-smooth`}>
+    <html
+      lang="en"
+      className={`${inter.variable} ${plusJakarta.variable} ${notoDevanagari.variable} scroll-smooth`}
+    >
       <body className="min-h-screen bg-white text-slate-900 antialiased selection:bg-emerald-100 selection:text-emerald-900">
         {children}
       </body>

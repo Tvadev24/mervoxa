@@ -7,6 +7,7 @@ import ServicesSection from '@/components/ServicesSection';
 import DualFeatureSection from '@/components/DualFeatureSection';
 import HandoverVerificationSection from '@/components/HandoverVerificationSection';
 import TraceabilityBar from '@/components/TraceabilityBar';
+import DocumentsRequiredSection from '@/components/DocumentsRequiredSection';
 import CircularEconomySection from '@/components/CircularEconomySection';
 import FaqSection from '@/components/FaqSection';
 import QuoteFormSection from '@/components/QuoteFormSection';
@@ -52,16 +53,19 @@ export default function Home() {
       {/* 6. Traceability Checkpoints Full-Width Bar matching Mockup */}
       <TraceabilityBar />
 
-      {/* 7. Sustainable Circular Economy Impact */}
+      {/* 7. Documents the owner needs to keep ready */}
+      <DocumentsRequiredSection />
+
+      {/* 8. Sustainable Circular Economy Impact */}
       <CircularEconomySection />
 
-      {/* 8. Doorstep Pickup & Quotation Booking Form */}
+      {/* 9. Doorstep Pickup & Quotation Booking Form */}
       <QuoteFormSection />
 
-      {/* 9. Frequently Asked Questions */}
+      {/* 10. Frequently Asked Questions */}
       <FaqSection />
 
-      {/* 10. Footer matching Mockup */}
+      {/* 11. Footer matching Mockup */}
       <Footer />
 
       {/* Instant Valuation & Pickup Modal */}

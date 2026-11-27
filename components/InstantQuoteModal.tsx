@@ -3,6 +3,11 @@
 
 import React, { useState } from 'react';
 import { X, CheckCircle2, ShieldCheck, ArrowRight, Lock } from 'lucide-react';
+import LocationSelect, {
+  EMPTY_LOCATION,
+  formatLocation,
+  type LocationValue,
+} from '@/components/LocationSelect';
 
 interface InstantQuoteModalProps {
   isOpen: boolean;
@@ -20,24 +25,25 @@ export default function InstantQuoteModal({
   const [submitted, setSubmitted] = useState(false);
   const [regNo, setRegNo] = useState(initialRegNo || prefilledReg);
   const [phone, setPhone] = useState('');
-  const [city, setCity] = useState('Delhi NCR');
+  const [location, setLocation] = useState<LocationValue>(EMPTY_LOCATION);
 
   if (!isOpen) return null;
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    if (!regNo || !phone) return;
+    if (!regNo || !phone || !location.city) return;
     setSubmitted(true);
   };
 
   const handleClose = () => {
     setSubmitted(false);
+    setLocation(EMPTY_LOCATION);
     onClose();
   };
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm animate-fadeIn">
-      <div className="relative w-full max-w-lg bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-2xl">
+      <div className="relative w-full max-w-lg max-h-[90vh] overflow-y-auto bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-2xl">
         {/* Close Button */}
         <button
           type="button"
@@ -59,7 +65,8 @@ export default function InstantQuoteModal({
             <p className="text-xs text-slate-600 leading-relaxed max-w-sm mx-auto font-normal">
               Registration <strong className="text-emerald-700 font-mono">{regNo}</strong> has been
               submitted to our RTO inspection desk. Our officer will call you at{' '}
-              <strong className="text-slate-900">{phone}</strong> with the guaranteed cash payout &amp; pickup time.
+              <strong className="text-slate-900">{phone}</strong> with the guaranteed cash payout &amp; pickup time for{' '}
+              <strong className="text-slate-900">{formatLocation(location)}</strong>.
             </p>
             <div className="pt-2">
               <button
@@ -115,26 +122,7 @@ export default function InstantQuoteModal({
                 />
               </div>
 
-              <div>
-                <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">
-                  City / Location
-                </label>
-                <select
-                  value={city}
-                  onChange={(e) => setCity(e.target.value)}
-                  className="w-full bg-slate-50 border border-slate-300 text-slate-900 rounded-full px-4 py-2.5 text-xs sm:text-sm font-semibold focus:outline-none focus:border-emerald-600"
-                >
-                  <option value="Delhi NCR">Delhi NCR (All Zones)</option>
-                  <option value="Noida">Noida &amp; Greater Noida</option>
-                  <option value="Gurgaon">Gurgaon / Gurugram</option>
-                  <option value="Ghaziabad">Ghaziabad &amp; Sahibabad</option>
-                  <option value="Faridabad">Faridabad</option>
-                  <option value="Lucknow">Lucknow &amp; Kanpur</option>
-                  <option value="Jaipur">Jaipur &amp; Alwar</option>
-                  <option value="Dehradun">Dehradun &amp; Roorkee</option>
-                  <option value="Other">Other (Pan-India)</option>
-                </select>
-              </div>
+              <LocationSelect value={location} onChange={setLocation} required />
 
               <div className="pt-2">
                 <button
