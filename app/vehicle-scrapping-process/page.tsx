@@ -99,19 +99,60 @@ export default function ProcessPage() {
         <div className="absolute top-10 right-0 w-96 h-96 bg-emerald-200/40 rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-300 text-xs font-bold text-emerald-800 uppercase tracking-wide mb-4">
-              <ShieldCheck className="w-4 h-4 text-emerald-600" />
-              <span>Full Statutory Traceability</span>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div className="lg:col-span-7">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-300 text-xs font-bold text-emerald-800 uppercase tracking-wide mb-4">
+                <ShieldCheck className="w-4 h-4 text-emerald-600" />
+                <span>Full Statutory Traceability</span>
+              </div>
+              <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-slate-900 tracking-tight leading-tight">
+                5-Step transparent vehicle{' '}
+                <span className="text-[#10b981]">scrapping journey</span>.
+              </h1>
+              <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+                Every step from your doorstep handover to final VAHAN deregistration is recorded,
+                digitally verified, and backed by statutory Form 2B legal immunity under MoRTH MV Rules 2021.
+              </p>
+              <div className="mt-6 flex flex-wrap items-center gap-3">
+                <button
+                  type="button"
+                  onClick={() => setModalOpen(true)}
+                  className="px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-white bg-[#059669] hover:bg-[#047857] transition-all flex items-center gap-2 cursor-pointer shadow-none"
+                >
+                  <span>Start Step 1 Valuation</span>
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+                <a
+                  href="tel:+919873528080"
+                  className="px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold text-slate-700 bg-white border border-slate-300 hover:border-emerald-600 transition-colors flex items-center gap-2"
+                >
+                  <Phone className="w-4 h-4 text-emerald-600" />
+                  <span>+91 9873 528 080</span>
+                </a>
+              </div>
             </div>
-            <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-slate-900 tracking-tight leading-tight">
-              5-Step transparent vehicle{' '}
-              <span className="text-[#10b981]">scrapping journey</span>.
-            </h1>
-            <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-              Every step from your doorstep handover to final VAHAN deregistration is recorded,
-              digitally verified, and backed by statutory Form 2B legal immunity under MoRTH MV Rules 2021.
-            </p>
+
+            <div className="lg:col-span-5">
+              <div className="relative h-64 sm:h-72 lg:h-80 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
+                <Image
+                  src="/images/scrapyard-industrial.jpg"
+                  alt="CCTV Monitored Industrial Vehicle Scrapping Facility"
+                  fill
+                  className="object-cover"
+                  priority
+                  sizes="(min-width: 1024px) 40vw, 100vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent" />
+                <div className="absolute bottom-4 left-4 right-4 text-white">
+                  <div className="text-[10px] font-mono font-bold text-emerald-300 uppercase">
+                    CCTV Audited Processing
+                  </div>
+                  <div className="text-sm font-bold">
+                    From Doorstep Form 2B to VAHAN CVS Closure
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>

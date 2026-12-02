@@ -81,19 +81,43 @@ export default function TeamPage() {
         <div className="absolute top-10 right-0 w-96 h-96 bg-emerald-200/40 rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-300 text-xs font-bold text-emerald-800 uppercase tracking-wide mb-4">
-              <Users className="w-4 h-4 text-emerald-600" />
-              <span>Leadership &amp; RTO Specialists</span>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div className="lg:col-span-7">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-300 text-xs font-bold text-emerald-800 uppercase tracking-wide mb-4">
+                <Users className="w-4 h-4 text-emerald-600" />
+                <span>Leadership &amp; RTO Specialists</span>
+              </div>
+              <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-slate-900 tracking-tight leading-tight">
+                The experts safeguarding your vehicle’s{' '}
+                <span className="text-[#10b981]">legal closure</span>.
+              </h1>
+              <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+                Meet the leadership, automotive engineers, legal advocates, and logistics professionals
+                ensuring 100% statutory compliance, zero liability, and transparent bank payouts at Mervoxa.
+              </p>
             </div>
-            <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-slate-900 tracking-tight leading-tight">
-              The experts safeguarding your vehicle’s{' '}
-              <span className="text-[#10b981]">legal closure</span>.
-            </h1>
-            <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-              Meet the leadership, automotive engineers, legal advocates, and logistics professionals
-              ensuring 100% statutory compliance, zero liability, and transparent bank payouts at Mervoxa.
-            </p>
+
+            <div className="lg:col-span-5">
+              <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
+                <Image
+                  src="/images/team-engineers.jpg"
+                  alt="Mervoxa Automotive Scrappage & RTO Engineering Team"
+                  fill
+                  className="object-cover"
+                  priority
+                  sizes="(min-width: 1024px) 40vw, 100vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent" />
+                <div className="absolute bottom-4 left-4 right-4 text-white">
+                  <div className="text-[10px] font-mono font-bold text-emerald-300 uppercase">
+                    On-Ground &amp; RTO Compliance Specialists
+                  </div>
+                  <div className="text-sm font-bold">
+                    Engineering, Transport Law &amp; Sustainability Divisions
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>

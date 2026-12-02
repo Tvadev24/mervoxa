@@ -2,6 +2,7 @@
 
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import InstantQuoteModal from '@/components/InstantQuoteModal';
@@ -41,19 +42,43 @@ export default function ContactUsPage() {
         <div className="absolute top-10 right-0 w-96 h-96 bg-emerald-200/40 rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-300 text-xs font-bold text-emerald-800 uppercase tracking-wide mb-4">
-              <Phone className="w-4 h-4 text-emerald-600" />
-              <span>24/7 Authorised RTO &amp; Towing Helpdesk</span>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div className="lg:col-span-7">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-300 text-xs font-bold text-emerald-800 uppercase tracking-wide mb-4">
+                <Phone className="w-4 h-4 text-emerald-600" />
+                <span>24/7 Authorised RTO &amp; Towing Helpdesk</span>
+              </div>
+              <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-slate-900 tracking-tight leading-tight">
+                Contact our vehicle scrapping &amp;{' '}
+                <span className="text-[#10b981]">RTO desk</span>.
+              </h1>
+              <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+                Book free doorstep flatbed recovery, inquire about lost RC scrappage, or consult our legal officers
+                regarding VAHAN Certificate of Deposit (CoD) and 25% road tax rebates.
+              </p>
             </div>
-            <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-slate-900 tracking-tight leading-tight">
-              Contact our vehicle scrapping &amp;{' '}
-              <span className="text-[#10b981]">RTO desk</span>.
-            </h1>
-            <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-              Book free doorstep flatbed recovery, inquire about lost RC scrappage, or consult our legal officers
-              regarding VAHAN Certificate of Deposit (CoD) and 25% road tax rebates.
-            </p>
+
+            <div className="lg:col-span-5">
+              <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
+                <Image
+                  src="/images/hero-flatbed-pickup.jpg"
+                  alt="24/7 Flatbed Dispatch & RTO Desk"
+                  fill
+                  className="object-cover"
+                  priority
+                  sizes="(min-width: 1024px) 40vw, 100vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent" />
+                <div className="absolute bottom-4 left-4 right-4 text-white">
+                  <div className="text-[10px] font-mono font-bold text-emerald-300 uppercase">
+                    Direct Officer Callback in 15 Mins
+                  </div>
+                  <div className="text-sm font-bold">
+                    Pan-India Doorstep Recovery &amp; Upfront IMPS Credit
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -102,6 +127,26 @@ export default function ContactUsPage() {
                     <span>
                       <strong>Operational Hours:</strong> 24 Hours &bull; 7 Days a Week
                     </span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Yard Dispatch Visual Banner */}
+              <div className="relative h-48 w-full rounded-xl overflow-hidden border border-slate-200 shadow-sm bg-slate-100">
+                <Image
+                  src="/images/docs-bg-van.jpg"
+                  alt="Mervoxa Verified Doorstep Pickup Crew"
+                  fill
+                  className="object-cover"
+                  sizes="(min-width: 1024px) 38vw, 100vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent" />
+                <div className="absolute bottom-3.5 left-4 right-4 text-white">
+                  <div className="text-[10px] font-mono font-bold text-emerald-300 uppercase">
+                    Verified Dispatch Network
+                  </div>
+                  <div className="text-sm font-bold">
+                    Hydraulic Flatbed Recovery in 12 Hours
                   </div>
                 </div>
               </div>

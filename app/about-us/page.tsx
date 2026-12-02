@@ -115,41 +115,65 @@ export default function AboutUsPage() {
         <div className="absolute -bottom-10 left-0 w-72 h-72 bg-emerald-100/30 rounded-full blur-2xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-300 text-xs font-bold text-emerald-800 uppercase tracking-wide mb-4">
-              <ShieldCheck className="w-4 h-4 text-emerald-600" />
-              <span>MoRTH MV Rules 2021 Compliant Vehicle Recycling</span>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div className="lg:col-span-7">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-300 text-xs font-bold text-emerald-800 uppercase tracking-wide mb-4">
+                <ShieldCheck className="w-4 h-4 text-emerald-600" />
+                <span>MoRTH MV Rules 2021 Compliant Vehicle Recycling</span>
+              </div>
+
+              <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-slate-900 tracking-tight leading-tight">
+                About <span className="text-[#059669]">Mervoxa</span>: Transforming Vehicle Recycling Across India.
+              </h1>
+
+              <p className="mt-5 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+                Mervoxa Ventures Private Limited is a modern vehicle recycling and scrappage platform backed by its prominent parent companies{' '}
+                <strong className="text-slate-900 font-semibold">EagleBulls Realty Pvt Ltd</strong> and{' '}
+                <strong className="text-slate-900 font-semibold">J S Enterprises</strong>. 
+                Engineered to eliminate legal risk for vehicle owners while pioneering zero-landfill circular economy 
+                practices, we combine digital VAHAN 4.0 government integration, instant upfront bank payouts, and 
+                industrial-grade depollution to provide a completely transparent and hassle-free vehicle scrappage experience.
+              </p>
+
+              <div className="mt-8 flex flex-wrap items-center gap-4">
+                <button
+                  onClick={() => setModalOpen(true)}
+                  className="px-6 py-3 rounded-md text-xs sm:text-sm font-bold text-white bg-[#059669] hover:bg-[#047857] transition-all flex items-center justify-center gap-2 cursor-pointer shadow-none"
+                >
+                  <span>Calculate Scrap Value &amp; Tax Rebate</span>
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+
+                <a
+                  href="tel:+919873528080"
+                  className="px-6 py-3 rounded-md text-xs sm:text-sm font-bold text-slate-800 bg-slate-100 hover:bg-slate-200 transition-colors flex items-center justify-center gap-2"
+                >
+                  <PhoneCall className="w-4 h-4 text-emerald-600" />
+                  <span>Call RTO Desk: +91 9873 528 080</span>
+                </a>
+              </div>
             </div>
 
-            <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-slate-900 tracking-tight leading-tight">
-              About <span className="text-[#059669]">Mervoxa</span>: Transforming Vehicle Recycling Across India.
-            </h1>
-
-            <p className="mt-5 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-              Mervoxa Ventures Private Limited is a modern vehicle recycling and scrappage platform backed by its prominent parent companies{' '}
-              <strong className="text-slate-900 font-semibold">EagleBulls Realty Pvt Ltd</strong> and{' '}
-              <strong className="text-slate-900 font-semibold">J S Enterprises</strong>. 
-              Engineered to eliminate legal risk for vehicle owners while pioneering zero-landfill circular economy 
-              practices, we combine digital VAHAN 4.0 government integration, instant upfront bank payouts, and 
-              industrial-grade depollution to provide a completely transparent and hassle-free vehicle scrappage experience.
-            </p>
-
-            <div className="mt-8 flex flex-wrap items-center gap-4">
-              <button
-                onClick={() => setModalOpen(true)}
-                className="px-6 py-3 rounded-md text-xs sm:text-sm font-bold text-white bg-[#059669] hover:bg-[#047857] transition-all flex items-center justify-center gap-2 cursor-pointer shadow-none"
-              >
-                <span>Calculate Scrap Value &amp; Tax Rebate</span>
-                <ArrowRight className="w-4 h-4" />
-              </button>
-
-              <a
-                href="tel:+919873528080"
-                className="px-6 py-3 rounded-md text-xs sm:text-sm font-bold text-slate-800 bg-slate-100 hover:bg-slate-200 transition-colors flex items-center justify-center gap-2"
-              >
-                <PhoneCall className="w-4 h-4 text-emerald-600" />
-                <span>Call RTO Desk: +91 9873 528 080</span>
-              </a>
+            <div className="lg:col-span-5">
+              <div className="relative h-72 sm:h-80 lg:h-96 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
+                <Image
+                  src="/images/hero-flatbed-pickup.jpg"
+                  alt="Mervoxa Flatbed Recovery & Scrapping Network"
+                  fill
+                  className="object-cover"
+                  priority
+                  sizes="(min-width: 1024px) 40vw, 100vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/15 to-transparent" />
+                <div className="absolute bottom-4 left-5 right-5 text-white">
+                  <div className="text-[10px] font-mono font-bold text-emerald-300 uppercase tracking-wider">
+                    Pan-India Infrastructure
+                  </div>
+                  <div className="text-sm sm:text-base font-bold leading-snug mt-0.5">
+                    EagleBulls Realty &amp; J S Enterprises Group Venture
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -579,7 +603,82 @@ export default function AboutUsPage() {
       </section>
 
       {/* ========================================================
-          6. CALL TO ACTION: Get Scrap Value
+          6. INFRASTRUCTURE & YARD OPERATIONS GALLERY
+         ======================================================== */}
+      <section className="py-16 md:py-20 bg-white border-t border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl mx-auto text-center mb-12">
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-[11px] font-bold text-emerald-800 tracking-wide mb-3">
+              Industrial Scale
+            </div>
+            <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight">
+              Inside Our Recycling Yards &amp; Logistics Fleet
+            </h2>
+            <p className="mt-3 text-xs sm:text-sm text-slate-600 leading-relaxed">
+              From GPS-monitored doorstep pickup carriers to CPCB-certified hermetic depollution bays and green steel recovery.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {[
+              {
+                title: 'GPS Flatbed Towing Fleet',
+                tag: '12-Hour Recovery',
+                image: '/images/flatbed-towing.jpg',
+                desc: 'Hydraulic winch flatbeds prevent unfit ELVs from being driven on public highways.',
+              },
+              {
+                title: 'Hermetic Depollution Bays',
+                tag: 'Zero Seepage',
+                image: '/images/depollution-tech.jpg',
+                desc: 'Sealed pneumatic extraction of motor oil, coolants, brake fluids, and refrigerants.',
+              },
+              {
+                title: 'Automated Yard Baling',
+                tag: 'CCTV Monitored',
+                image: '/images/scrapyard-industrial.jpg',
+                desc: 'Controlled chassis shear destruction & material segregation under continuous surveillance.',
+              },
+              {
+                title: 'Secondary Steel Circularity',
+                tag: '95%+ Recovery',
+                image: '/images/steel-recycling.jpg',
+                desc: 'Pure ferrous & non-ferrous alloy recovery feeding Indian rail & infrastructure mills.',
+              },
+            ].map((item) => (
+              <div
+                key={item.title}
+                className="group bg-[#f8faf9] border border-slate-200/90 hover:border-emerald-500 rounded-2xl overflow-hidden transition-all hover:shadow-md flex flex-col"
+              >
+                <div className="relative h-48 w-full bg-slate-100 overflow-hidden">
+                  <Image
+                    src={item.image}
+                    alt={item.title}
+                    fill
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    sizes="(min-width: 1024px) 24vw, (min-width: 640px) 48vw, 100vw"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
+                  <span className="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-[#034435]/90 text-[10px] font-mono font-bold text-emerald-300 uppercase tracking-wider">
+                    {item.tag}
+                  </span>
+                </div>
+                <div className="p-5 flex-1">
+                  <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">
+                    {item.title}
+                  </h3>
+                  <p className="text-xs text-slate-600 leading-relaxed">
+                    {item.desc}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ========================================================
+          7. CALL TO ACTION: Get Scrap Value
          ======================================================== */}
       <section className="py-16 bg-[#034435] text-white relative overflow-hidden">
         <div className="absolute top-0 right-0 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none" />

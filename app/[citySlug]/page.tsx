@@ -177,43 +177,79 @@ export default function CityScrapPage({ params }: CityPageProps) {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-[#f8faf9] border border-slate-200/90 p-6 rounded-xl shadow-sm hover:border-emerald-500 transition-all">
-              <div className="w-10 h-10 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
-                <ShieldCheck className="w-5 h-5" />
+            <div className="bg-[#f8faf9] border border-slate-200/90 rounded-xl overflow-hidden shadow-sm hover:border-emerald-500 transition-all flex flex-col">
+              <div className="relative h-44 w-full bg-slate-100">
+                <Image
+                  src="/images/inspection-check.jpg"
+                  alt={`Form 2B Legal Indemnity in ${cityName}`}
+                  fill
+                  className="object-cover"
+                  sizes="(min-width: 768px) 32vw, 100vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />
+                <div className="absolute bottom-3 left-3 w-9 h-9 rounded-md bg-emerald-600 text-white flex items-center justify-center">
+                  <ShieldCheck className="w-5 h-5" />
+                </div>
               </div>
-              <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">
-                100% Legal Indemnity (Form 2B)
-              </h3>
-              <p className="text-xs text-slate-600 leading-relaxed font-normal">
-                Before your vehicle is winched onto our tow truck in {cityName}, we execute statutory Form 2B.
-                Your liability is immediately and permanently terminated.
-              </p>
+              <div className="p-6">
+                <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">
+                  100% Legal Indemnity (Form 2B)
+                </h3>
+                <p className="text-xs text-slate-600 leading-relaxed font-normal">
+                  Before your vehicle is winched onto our tow truck in {cityName}, we execute statutory Form 2B.
+                  Your liability is immediately and permanently terminated.
+                </p>
+              </div>
             </div>
 
-            <div className="bg-[#f8faf9] border border-slate-200/90 p-6 rounded-xl shadow-sm hover:border-emerald-500 transition-all">
-              <div className="w-10 h-10 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
-                <FileCheck className="w-5 h-5" />
+            <div className="bg-[#f8faf9] border border-slate-200/90 rounded-xl overflow-hidden shadow-sm hover:border-emerald-500 transition-all flex flex-col">
+              <div className="relative h-44 w-full bg-slate-100">
+                <Image
+                  src="/images/hero-facility.jpg"
+                  alt={`Official VAHAN CoD & CVS in ${cityName}`}
+                  fill
+                  className="object-cover"
+                  sizes="(min-width: 768px) 32vw, 100vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />
+                <div className="absolute bottom-3 left-3 w-9 h-9 rounded-md bg-emerald-600 text-white flex items-center justify-center">
+                  <FileCheck className="w-5 h-5" />
+                </div>
               </div>
-              <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">
-                Official VAHAN CoD &amp; CVS
-              </h3>
-              <p className="text-xs text-slate-600 leading-relaxed font-normal">
-                Generated directly on the Ministry of Road Transport Parivahan database, unlocking up to
-                25% state road tax concession when registering your next vehicle in {cityName}.
-              </p>
+              <div className="p-6">
+                <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">
+                  Official VAHAN CoD &amp; CVS
+                </h3>
+                <p className="text-xs text-slate-600 leading-relaxed font-normal">
+                  Generated directly on the Ministry of Road Transport Parivahan database, unlocking up to
+                  25% state road tax concession when registering your next vehicle in {cityName}.
+                </p>
+              </div>
             </div>
 
-            <div className="bg-[#f8faf9] border border-slate-200/90 p-6 rounded-xl shadow-sm hover:border-emerald-500 transition-all">
-              <div className="w-10 h-10 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
-                <Truck className="w-5 h-5" />
+            <div className="bg-[#f8faf9] border border-slate-200/90 rounded-xl overflow-hidden shadow-sm hover:border-emerald-500 transition-all flex flex-col">
+              <div className="relative h-44 w-full bg-slate-100">
+                <Image
+                  src="/images/flatbed-towing.jpg"
+                  alt={`Free Doorstep Flatbed Towing in ${cityName}`}
+                  fill
+                  className="object-cover"
+                  sizes="(min-width: 768px) 32vw, 100vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />
+                <div className="absolute bottom-3 left-3 w-9 h-9 rounded-md bg-emerald-600 text-white flex items-center justify-center">
+                  <Truck className="w-5 h-5" />
+                </div>
               </div>
-              <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">
-                Free Doorstep Flatbed Towing
-              </h3>
-              <p className="text-xs text-slate-600 leading-relaxed font-normal">
-                Zero driving risk. Our GPS-equipped recovery carriers pick up your vehicle from your residence,
-                society parking, or office anywhere across {cityName} at zero charge.
-              </p>
+              <div className="p-6">
+                <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">
+                  Free Doorstep Flatbed Towing
+                </h3>
+                <p className="text-xs text-slate-600 leading-relaxed font-normal">
+                  Zero driving risk. Our GPS-equipped recovery carriers pick up your vehicle from your residence,
+                  society parking, or office anywhere across {cityName} at zero charge.
+                </p>
+              </div>
             </div>
           </div>
         </div>

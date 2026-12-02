@@ -2,6 +2,7 @@
 
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import { MotionCardGrid, MotionCard } from '@/components/MotionCard';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
@@ -29,6 +30,7 @@ export default function LocationsPage() {
       turnaround: 'Same-day doorstep flatbed collection across MMR & Pune within 3 to 4 hours',
       towingFleet: '14 GPS-tracked hydraulic winch flatbeds & heavy carriers',
       helpline: '+91 9873 528 080',
+      image: '/images/hero-flatbed-pickup.jpg',
     },
     {
       city: 'Delhi NCR Hub (Noida & Delhi)',
@@ -37,6 +39,7 @@ export default function LocationsPage() {
       turnaround: 'Same-day doorstep pickup within 3 hours',
       towingFleet: '12 GPS-tracked hydraulic flatbeds',
       helpline: '+91 9873 528 080',
+      image: '/images/flatbed-towing.jpg',
     },
     {
       city: 'Gurgaon & Haryana Hub',
@@ -45,6 +48,7 @@ export default function LocationsPage() {
       turnaround: 'Same-day doorstep flatbed collection',
       towingFleet: '8 Hydraulic winch flatbed carriers',
       helpline: '+91 9873 528 080',
+      image: '/images/tow-truck-flatbed.jpg',
     },
     {
       city: 'Industrial Scrapping Facility 01 (Roorkee)',
@@ -53,6 +57,7 @@ export default function LocationsPage() {
       turnaround: 'Central Heavy Automated Dismantling & Material Recovery Yard',
       towingFleet: 'Industrial heavy tow & multi-car transporters',
       helpline: '+91 9873 528 080',
+      image: '/images/hero-facility.jpg',
     },
     {
       city: 'Uttar Pradesh Central Hub (Lucknow)',
@@ -61,6 +66,7 @@ export default function LocationsPage() {
       turnaround: '24-hour scheduled doorstep collection',
       towingFleet: '6 Flatbed tow units & 2-wheeler ramp carriers',
       helpline: '+91 9873 528 080',
+      image: '/images/commercial-truck.jpg',
     },
     {
       city: 'Rajasthan Hub (Jaipur & Alwar)',
@@ -69,6 +75,7 @@ export default function LocationsPage() {
       turnaround: 'Doorstep pickup within 24 hours of booking',
       towingFleet: '5 Hydraulic recovery carriers',
       helpline: '+91 9873 528 080',
+      image: '/images/scrapyard-industrial.jpg',
     },
     {
       city: 'South India Hub (Bengaluru)',
@@ -77,6 +84,7 @@ export default function LocationsPage() {
       turnaround: 'Same-day / next-day doorstep pickup',
       towingFleet: '7 Flatbed tow trucks',
       helpline: '+91 9873 528 080',
+      image: '/images/inspection-check.jpg',
     },
   ];
 
@@ -89,19 +97,43 @@ export default function LocationsPage() {
         <div className="absolute top-10 right-0 w-96 h-96 bg-emerald-200/40 rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-300 text-xs font-bold text-emerald-800 uppercase tracking-wide mb-4">
-              <MapPin className="w-4 h-4 text-emerald-600" />
-              <span>Pan-India Registered Facility Network</span>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div className="lg:col-span-7">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-300 text-xs font-bold text-emerald-800 uppercase tracking-wide mb-4">
+                <MapPin className="w-4 h-4 text-emerald-600" />
+                <span>Pan-India Registered Facility Network</span>
+              </div>
+              <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-slate-900 tracking-tight leading-tight">
+                Our registered RVSF yards &amp;{' '}
+                <span className="text-[#10b981]">doorstep collection hubs</span>.
+              </h1>
+              <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+                Operating a verified network of Registered Vehicle Scrapping Facilities (RVSFs) with dedicated
+                GPS-tracked hydraulic flatbed tow fleets across Maharashtra (Mumbai &amp; Pune), Delhi NCR, Uttar Pradesh, Haryana, Rajasthan, Uttarakhand, and Karnataka.
+              </p>
             </div>
-            <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-slate-900 tracking-tight leading-tight">
-              Our registered RVSF yards &amp;{' '}
-              <span className="text-[#10b981]">doorstep collection hubs</span>.
-            </h1>
-            <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-              Operating a verified network of Registered Vehicle Scrapping Facilities (RVSFs) with dedicated
-              GPS-tracked hydraulic flatbed tow fleets across Maharashtra (Mumbai &amp; Pune), Delhi NCR, Uttar Pradesh, Haryana, Rajasthan, Uttarakhand, and Karnataka.
-            </p>
+
+            <div className="lg:col-span-5">
+              <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
+                <Image
+                  src="/images/flatbed-towing.jpg"
+                  alt="Pan-India GPS Flatbed Dispatch Fleet"
+                  fill
+                  className="object-cover"
+                  priority
+                  sizes="(min-width: 1024px) 40vw, 100vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent" />
+                <div className="absolute bottom-4 left-4 right-4 text-white">
+                  <div className="text-[10px] font-mono font-bold text-emerald-300 uppercase">
+                    7+ Regional Logistics Hubs
+                  </div>
+                  <div className="text-sm font-bold">
+                    Free Doorstep Recovery Across India&rsquo;s Major Metro Belts
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -113,39 +145,51 @@ export default function LocationsPage() {
             {hubs.map((hub, idx) => (
               <MotionCard
                 key={idx}
-                className="bg-white border border-slate-200/90 rounded-xl p-6 shadow-sm hover:border-emerald-500 hover:shadow-md transition-all flex flex-col justify-between"
+                className="bg-white border border-slate-200/90 rounded-xl overflow-hidden shadow-sm hover:border-emerald-500 hover:shadow-md transition-all flex flex-col justify-between"
               >
-                <div className="space-y-3">
-                  <div className="flex items-center gap-2 text-xs font-bold text-emerald-700 uppercase tracking-wider">
-                    <Building className="w-4 h-4 text-emerald-600" />
-                    <span>Vehicle Recycling Center</span>
+                <div>
+                  <div className="relative h-44 w-full bg-slate-100 overflow-hidden">
+                    <Image
+                      src={hub.image}
+                      alt={hub.city}
+                      fill
+                      className="object-cover"
+                      sizes="(min-width: 1024px) 32vw, (min-width: 768px) 48vw, 100vw"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
+                    <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-600/95 text-[10px] font-bold text-white uppercase tracking-wider">
+                      <Building className="w-3 h-3" />
+                      <span>Active Dispatch Hub</span>
+                    </div>
                   </div>
 
-                  <h2 className="font-heading font-extrabold text-lg text-slate-900">
-                    {hub.city}
-                  </h2>
+                  <div className="p-6 pb-0 space-y-3">
+                    <h2 className="font-heading font-extrabold text-lg text-slate-900">
+                      {hub.city}
+                    </h2>
 
-                  <p className="text-xs text-slate-600 leading-relaxed font-normal">
-                    {hub.address}
-                  </p>
+                    <p className="text-xs text-slate-600 leading-relaxed font-normal">
+                      {hub.address}
+                    </p>
 
-                  <div className="pt-2 border-t border-slate-100 space-y-2 text-xs">
-                    <div>
-                      <span className="font-semibold text-slate-900">Coverage: </span>
-                      <span className="text-slate-600">{hub.coverage}</span>
-                    </div>
-                    <div className="flex items-center gap-2 text-emerald-700 font-semibold">
-                      <Clock className="w-3.5 h-3.5" />
-                      <span>{hub.turnaround}</span>
-                    </div>
-                    <div className="flex items-center gap-2 text-slate-700 font-medium">
-                      <Truck className="w-3.5 h-3.5 text-slate-400" />
-                      <span>{hub.towingFleet}</span>
+                    <div className="pt-2 border-t border-slate-100 space-y-2 text-xs">
+                      <div>
+                        <span className="font-semibold text-slate-900">Coverage: </span>
+                        <span className="text-slate-600">{hub.coverage}</span>
+                      </div>
+                      <div className="flex items-center gap-2 text-emerald-700 font-semibold">
+                        <Clock className="w-3.5 h-3.5 flex-shrink-0" />
+                        <span>{hub.turnaround}</span>
+                      </div>
+                      <div className="flex items-center gap-2 text-slate-700 font-medium">
+                        <Truck className="w-3.5 h-3.5 text-slate-400 flex-shrink-0" />
+                        <span>{hub.towingFleet}</span>
+                      </div>
                     </div>
                   </div>
                 </div>
 
-                <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
+                <div className="p-6 pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
                   <a
                     href={`tel:${hub.helpline.replace(/\s+/g, '')}`}
                     className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1.5 transition-colors"
