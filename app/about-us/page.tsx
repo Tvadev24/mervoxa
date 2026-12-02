@@ -680,8 +680,15 @@ export default function AboutUsPage() {
       {/* ========================================================
           7. CALL TO ACTION: Get Scrap Value
          ======================================================== */}
-      <section className="py-16 bg-[#034435] text-white relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none" />
+      <section className="py-20 bg-[#034435] text-white relative overflow-hidden border-b border-emerald-900/60">
+        <Image
+          src="/images/scrap-cta-facility.jpg"
+          alt="Mervoxa Modern Vehicle Scrapping Facility Yard"
+          fill
+          className="object-cover"
+          sizes="100vw"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#02231b]/90 via-[#03342a]/82 to-[#02231b]/90" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
           <div className="max-w-2xl mx-auto space-y-4">
             <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-white tracking-tight">

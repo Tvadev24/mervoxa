@@ -185,8 +185,16 @@ export default function TeamPage() {
       </section>
 
       {/* RTO Officer Commitment Banner in Deep Forest Teal */}
-      <section className="py-14 bg-[#042f2e] text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative py-20 bg-[#042f2e] text-white overflow-hidden border-b border-emerald-900/60">
+        <Image
+          src="/images/scrap-cta-facility.jpg"
+          alt="Mervoxa Modern Vehicle Scrapping Facility Yard"
+          fill
+          className="object-cover"
+          sizes="100vw"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#02231b]/90 via-[#03342a]/82 to-[#02231b]/90" />
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-8 space-y-2">
               <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-white">
