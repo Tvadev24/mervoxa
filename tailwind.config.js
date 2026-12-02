@@ -45,9 +45,8 @@ module.exports = {
           'sans-serif',
         ],
         devanagari: [
-          'var(--font-devanagari)',
+          '"Noto Sans Devanagari"',
           'Nirmala UI',
-          'Noto Sans Devanagari',
           'sans-serif',
         ],
       },
