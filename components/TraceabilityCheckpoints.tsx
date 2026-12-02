@@ -19,7 +19,7 @@ export default function TraceabilityCheckpoints() {
     {
       title: 'Identity & Handover Verification',
       short: 'Doorstep Form 2B Sign-Off',
-      image: '/images/inspection-check.jpg',
+      image: '/images/scrap-technician-hood.jpg',
       icon: FileCheck2,
       tagline: 'The moment we take your vehicle, it legally stops being your liability.',
       description:
@@ -33,7 +33,7 @@ export default function TraceabilityCheckpoints() {
     {
       title: 'Certificate Created on VAHAN',
       short: 'Direct MoRTH Portal Entry',
-      image: '/images/flatbed-towing.jpg',
+      image: '/images/scrap-flatbed-suv.jpg',
       icon: Cpu,
       tagline: 'Instant legal recognition on the Government of India database.',
       description:
@@ -47,7 +47,7 @@ export default function TraceabilityCheckpoints() {
     {
       title: 'Proof of Chassis Cut Captured',
       short: 'Physical Frame Destruction',
-      image: '/images/car-shredder.jpg',
+      image: '/images/scrap-crane-crush.jpg',
       icon: Scissors,
       tagline: 'Visible, geo-tagged proof that the vehicle can never be re-used.',
       description:
@@ -61,7 +61,7 @@ export default function TraceabilityCheckpoints() {
     {
       title: 'Material Audit Trail Logged',
       short: 'Zero-Landfill Depollution',
-      image: '/images/depollution-tech.jpg',
+      image: '/images/scrap-engine-dismantle.jpg',
       icon: Recycle,
       tagline: 'Hazardous fluids and batteries scientifically neutralized.',
       description:
@@ -75,7 +75,7 @@ export default function TraceabilityCheckpoints() {
     {
       title: 'Record Stays Retrievable Forever',
       short: 'Final VAHAN CVS & Archive',
-      image: '/images/steel-recycling.jpg',
+      image: '/images/scrap-parts-flatlay.jpg',
       icon: Archive,
       tagline: 'Permanent peace of mind. Accessible whenever you need it.',
       description:

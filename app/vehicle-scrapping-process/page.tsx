@@ -26,7 +26,7 @@ export default function ProcessPage() {
     {
       title: 'Digital Verification & Instant Scrap Quotation',
       subtitle: 'Tell Us Your Vehicle Registration Number',
-      image: '/images/inspection-check.jpg',
+      image: '/images/scrap-technician-hood.jpg',
       icon: FileCheck2,
       description:
         'You provide your vehicle registration number online or over a quick phone call. We immediately run an automated verification against national transport databases to check registration tenure (15+ yrs petrol, 10+ yrs diesel NCR), bank hypothecation status, and blacklisting clearance. Within minutes, you receive a guaranteed scrap payout quotation based on real-time steel index rates.',
@@ -39,7 +39,7 @@ export default function ProcessPage() {
     {
       title: 'Doorstep Pickup & Form 2B Legal Handover',
       subtitle: 'Full Payment Credited Before Car Leaves Your Gate',
-      image: '/images/flatbed-towing.jpg',
+      image: '/images/scrap-flatbed-suv.jpg',
       icon: Cpu,
       description:
         'A verified, uniformed Mervoxa logistics crew arrives at your residence with a specialized hydraulic flatbed tow truck. We match the chassis stamp on the engine compartment with your RC details. Before the vehicle is loaded, our officer transfers the 100% agreed payment directly into your bank account via IMPS/NEFT. Both parties sign statutory Form 2B under MV Rules 2021, instantly indemnifying you from all subsequent legal liabilities.',
@@ -52,7 +52,7 @@ export default function ProcessPage() {
     {
       title: 'MoRTH Certificate of Deposit (CoD) Generation',
       subtitle: 'Issued on Day One to Unlock New Car Purchase Discounts',
-      image: '/images/hero-facility.jpg',
+      image: '/images/scrap-doors-warehouse.jpg',
       icon: ShieldCheck,
       description:
         'Once received at the Registered Vehicle Scrapping Facility, our authorized digital certificate manager logs the vehicle onto the VAHAN 4.0 system under our government RVSF credentials. The official Certificate of Deposit (CoD) is generated. This certificate proves the vehicle has been surrendered to the state and is digitally dispatched to your WhatsApp and email. You can present it at any car showroom to claim your road tax rebate or trade it on the open market.',
@@ -65,7 +65,7 @@ export default function ProcessPage() {
     {
       title: 'CPCB-Compliant Scientific Depollution',
       subtitle: 'Zero Toxic Seepage: Extraction of Fluids, Gases & Batteries',
-      image: '/images/depollution-tech.jpg',
+      image: '/images/scrap-engine-dismantle.jpg',
       icon: Recycle,
       description:
         'Before any mechanical cut occurs, the vehicle enters our sealed depollution bay. Certified technicians use pneumatic vacuum pumps to extract all hazardous liquids: engine oil, brake oil, steering fluid, transmission oil, and engine coolants. Air-conditioning refrigerants (CFCs/HFCs) are reclaimed using sealed recovery stations. Fuel tanks are vented and neutralized. Lead-acid and EV lithium-ion battery packs are de-linked for certified metallurgical recovery.',
@@ -78,7 +78,7 @@ export default function ProcessPage() {
     {
       title: 'Physical Chassis Cut & Final VAHAN CVS Closure',
       subtitle: 'Permanent Erasure from the National Vehicle Register',
-      image: '/images/car-shredder.jpg',
+      image: '/images/scrap-crane-crush.jpg',
       icon: Scissors,
       description:
         'At our industrial facility, the structural chassis section carrying the VIN number is physically cut out with heavy hydraulic shears under continuous high-definition CCTV surveillance. The depolluted shell is shredded or compacted into secondary steel bales. The definitive Certificate of Vehicle Scrapping (CVS) is issued on VAHAN 4.0, marking the vehicle status as SCRAPPED permanently in all national police and RTO databases.',
@@ -135,7 +135,7 @@ export default function ProcessPage() {
             <div className="lg:col-span-5">
               <div className="relative h-64 sm:h-72 lg:h-80 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
-                  src="/images/scrapyard-industrial.jpg"
+                  src="/images/scrap-yard-stacks.jpg"
                   alt="CCTV Monitored Industrial Vehicle Scrapping Facility"
                   fill
                   className="object-cover"

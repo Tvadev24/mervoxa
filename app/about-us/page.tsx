@@ -157,8 +157,8 @@ export default function AboutUsPage() {
             <div className="lg:col-span-5">
               <div className="relative h-72 sm:h-80 lg:h-96 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
-                  src="/images/hero-flatbed-pickup.jpg"
-                  alt="Mervoxa Flatbed Recovery & Scrapping Network"
+                  src="/images/scrap-parts-flatlay.jpg"
+                  alt="Sorted Recycled Automotive Components & Vehicle Scrapping"
                   fill
                   className="object-cover"
                   priority
@@ -190,8 +190,8 @@ export default function AboutUsPage() {
             <div className="lg:col-span-6 relative">
               <div className="relative h-80 sm:h-96 lg:h-[460px] rounded-xl overflow-hidden border-2 border-emerald-100 shadow-sm bg-slate-100">
                 <Image
-                  src="/images/hero-facility.jpg"
-                  alt="Mervoxa Vehicle Recycling Facility"
+                  src="/images/scrap-doors-warehouse.jpg"
+                  alt="Mervoxa Automotive Dismantling & Sorted Doors Warehouse"
                   fill
                   className="object-cover"
                   priority
@@ -624,26 +624,26 @@ export default function AboutUsPage() {
               {
                 title: 'GPS Flatbed Towing Fleet',
                 tag: '12-Hour Recovery',
-                image: '/images/flatbed-towing.jpg',
+                image: '/images/scrap-flatbed-suv.jpg',
                 desc: 'Hydraulic winch flatbeds prevent unfit ELVs from being driven on public highways.',
               },
               {
-                title: 'Hermetic Depollution Bays',
+                title: 'Engine & Alloy Dismantling',
                 tag: 'Zero Seepage',
-                image: '/images/depollution-tech.jpg',
-                desc: 'Sealed pneumatic extraction of motor oil, coolants, brake fluids, and refrigerants.',
+                image: '/images/scrap-engine-dismantle.jpg',
+                desc: 'Precision powertrain extraction and sealed evacuation of motor oils, coolants, and refrigerants.',
               },
               {
-                title: 'Automated Yard Baling',
+                title: 'Heavy Grapple Shear & Baling',
                 tag: 'CCTV Monitored',
-                image: '/images/scrapyard-industrial.jpg',
-                desc: 'Controlled chassis shear destruction & material segregation under continuous surveillance.',
+                image: '/images/scrap-crane-crush.jpg',
+                desc: 'Controlled hydraulic chassis destruction & material segregation under continuous surveillance.',
               },
               {
-                title: 'Secondary Steel Circularity',
+                title: 'High-Capacity Salvage Yards',
                 tag: '95%+ Recovery',
-                image: '/images/steel-recycling.jpg',
-                desc: 'Pure ferrous & non-ferrous alloy recovery feeding Indian rail & infrastructure mills.',
+                image: '/images/scrap-yard-stacks.jpg',
+                desc: 'Organized ELV intake yards feeding pure steel bales back into Indian infrastructure mills.',
               },
             ].map((item) => (
               <div

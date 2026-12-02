@@ -58,7 +58,7 @@ export default function CertificatesPage() {
             <div className="lg:col-span-5">
               <div className="relative h-64 sm:h-72 lg:h-80 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
-                  src="/images/inspection-check.jpg"
+                  src="/images/scrap-technician-hood.jpg"
                   alt="Authorized Chassis Inspection and Parivahan Certification"
                   fill
                   className="object-cover"
@@ -104,19 +104,19 @@ export default function CertificatesPage() {
               {
                 title: '1. Doorstep RC & VIN Matching',
                 tag: 'Form 2B Trigger',
-                image: '/images/docs-bg-binders.jpg',
+                image: '/images/scrap-flatbed-suv.jpg',
                 desc: 'Field officer verifies the stamped engine/chassis plate against VAHAN 4.0 records and issues Form 2B.',
               },
               {
-                title: '2. Hermetic Fluid Evacuation',
+                title: '2. Engine & Fluid Extraction',
                 tag: 'CPCB Compliance',
-                image: '/images/depollution-tech.jpg',
+                image: '/images/scrap-engine-dismantle.jpg',
                 desc: 'Full evacuation of oils, coolants, refrigerants, and battery packs prior to mechanical cutting.',
               },
               {
                 title: '3. Physical Chassis Shear Proof',
                 tag: 'CVS Generation',
-                image: '/images/car-shredder.jpg',
+                image: '/images/scrap-crane-crush.jpg',
                 desc: 'VIN plate is physically cut out under HD CCTV and archived permanently in the Parivahan registry.',
               },
             ].map((item) => (

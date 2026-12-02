@@ -99,8 +99,8 @@ export default function CircularEconomySection() {
         <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="relative h-60 rounded-md overflow-hidden border border-slate-200">
             <Image
-              src="/images/scrapyard-industrial.jpg"
-              alt="Automotive Material Baling"
+              src="/images/scrap-yard-stacks.jpg"
+              alt="Automotive Material Baling & Scrapping Yard"
               fill
               className="object-cover"
             />
@@ -113,8 +113,8 @@ export default function CircularEconomySection() {
 
           <div className="relative h-60 rounded-md overflow-hidden border border-slate-200">
             <Image
-              src="/images/steel-recycling.jpg"
-              alt="Secondary Steel Circularity"
+              src="/images/scrap-steel-bales.jpg"
+              alt="Secondary Steel Circularity & Scrap Bales"
               fill
               className="object-cover"
             />

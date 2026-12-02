@@ -57,7 +57,7 @@ export default function HandoverVerificationSection() {
             <div className="lg:col-span-5 relative">
               <div className="relative h-64 sm:h-72 w-full rounded-lg overflow-hidden border border-slate-200 shadow-md bg-slate-100">
                 <Image
-                  src="/images/inspection-check.jpg"
+                  src="/images/scrap-technician-hood.jpg"
                   alt="Mervoxa Authorised Vehicle Inspection"
                   fill
                   className="object-cover"

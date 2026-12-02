@@ -43,7 +43,7 @@ const SERVICES: ServiceCategory[] = [
     shortTitle: 'Private Cars',
     title: 'Private Passenger Car Scrapping',
     subtitle: '15-Year Petrol & 10-Year Diesel Vehicles (NGT Mandate)',
-    image: '/images/sedan-car.jpg',
+    image: '/images/scrap-crane-crush.jpg',
     icon: Car,
     tag: 'Personal Vehicles',
     rebate: 'Up to 25% Road Tax Rebate',
@@ -63,7 +63,7 @@ const SERVICES: ServiceCategory[] = [
     shortTitle: 'Two-Wheelers',
     title: 'Two-Wheeler & Scooter Scrapping',
     subtitle: 'Commuter Bikes, Scooters & Electric Two-Wheelers',
-    image: '/images/motorcycle.jpg',
+    image: '/images/scrap-bike-dismantle.jpg',
     icon: Bike,
     tag: 'Two-Wheelers',
     rebate: 'Registration Fee Waiver',
@@ -83,7 +83,7 @@ const SERVICES: ServiceCategory[] = [
     shortTitle: 'Taxis & LCVs',
     title: 'Commercial Taxis & Light Fleet Vehicles',
     subtitle: 'Yellow-Plate Cabs & Intra-City Logistics LCVs',
-    image: '/images/commercial-truck.jpg',
+    image: '/images/scrap-flatbed-suv.jpg',
     icon: Truck,
     tag: 'Commercial & LCV',
     rebate: '15% Tax Concession',
@@ -103,7 +103,7 @@ const SERVICES: ServiceCategory[] = [
     shortTitle: 'Heavy Trucks',
     title: 'Heavy Commercial Trucks & Buses',
     subtitle: 'Rigid Multi-Axle Trucks, Tippers & Fleet Buses',
-    image: '/images/car-shredder.jpg',
+    image: '/images/scrap-steel-bales.jpg',
     icon: Bus,
     tag: 'Heavy Transport',
     rebate: '15% Commercial Rebate',
@@ -123,7 +123,7 @@ const SERVICES: ServiceCategory[] = [
     shortTitle: 'Corporate Fleets',
     title: 'Corporate & Government Fleet Decommissioning',
     subtitle: 'PSUs, Multinational Corporations & Institutional Fleets',
-    image: '/images/depollution-tech.jpg',
+    image: '/images/scrap-yard-stacks.jpg',
     icon: Building2,
     tag: 'Enterprise & PSUs',
     rebate: 'ESG & GST Compliant',
@@ -144,26 +144,26 @@ const STANDARDS = [
   {
     title: 'Doorstep VIN & Form 2B Indemnity',
     tag: 'Zero Legal Risk',
-    image: '/images/inspection-check.jpg',
+    image: '/images/scrap-technician-hood.jpg',
     desc: 'Field officers match your stamped VIN against VAHAN records and sign Form 2B on-site to terminate your liability immediately.',
   },
   {
-    title: 'Sealed Vacuum Depollution',
+    title: 'Precision Engine & Fluid Evacuation',
     tag: 'CPCB Norms',
-    image: '/images/depollution-tech.jpg',
-    desc: 'Every drop of engine oil, coolant, brake fluid, and AC refrigerant is safely extracted inside closed evacuation bays.',
+    image: '/images/scrap-engine-dismantle.jpg',
+    desc: 'Every drop of engine oil, coolant, brake fluid, and AC refrigerant is safely extracted alongside powertrain metal recovery.',
   },
   {
-    title: 'CCTV Yard Chassis Destruction',
-    tag: 'Permanent Erasure',
-    image: '/images/scrapyard-industrial.jpg',
-    desc: 'Chassis plates are physically sheared under continuous HD CCTV surveillance to prevent illegal cloning or misuse.',
+    title: 'Dismantled Body Panel Inventory',
+    tag: 'Sorted Salvage',
+    image: '/images/scrap-doors-warehouse.jpg',
+    desc: 'Authorized dismantling separates clean steel body shells, doors, and recyclable alloy parts into barcoded warehouse racks.',
   },
   {
-    title: 'Secondary Green Steel Reclaim',
+    title: 'Sorted Spare & Metal Recovery',
     tag: '95%+ Circularity',
-    image: '/images/steel-recycling.jpg',
-    desc: 'Segregated high-grade steel, aluminum, and copper return directly into Indian railways, EV manufacturing, and infrastructure.',
+    image: '/images/scrap-parts-flatlay.jpg',
+    desc: 'Recovered alloy hubs, suspension springs, steel frames, and copper components feed clean secondary manufacturing.',
   },
 ];
 
@@ -256,8 +256,8 @@ export default function ServicesPage() {
             <div className="lg:col-span-6 grid grid-cols-12 gap-3.5 h-[360px] sm:h-[420px]">
               <div className="col-span-7 relative rounded-2xl overflow-hidden border border-emerald-700/40 bg-slate-900">
                 <Image
-                  src="/images/flatbed-towing.jpg"
-                  alt="Hydraulic Flatbed Vehicle Recovery"
+                  src="/images/scrap-crane-crush.jpg"
+                  alt="Hydraulic Grapple Crane Lifting Crushed End-of-Life Car"
                   fill
                   className="object-cover"
                   priority
@@ -266,10 +266,10 @@ export default function ServicesPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent" />
                 <div className="absolute bottom-3.5 left-4 right-4">
                   <div className="text-[10px] font-mono font-bold text-emerald-300 uppercase tracking-wider">
-                    Zero Driving Risk
+                    Certified Yard Operations
                   </div>
                   <div className="text-xs sm:text-sm font-bold text-white">
-                    GPS-Tracked Flatbed Fleet
+                    Industrial Grapple &amp; Crushing Yards
                   </div>
                 </div>
               </div>
@@ -277,8 +277,8 @@ export default function ServicesPage() {
               <div className="col-span-5 grid grid-rows-2 gap-3.5">
                 <div className="relative rounded-2xl overflow-hidden border border-emerald-700/40 bg-slate-900">
                   <Image
-                    src="/images/sedan-car.jpg"
-                    alt="Private Passenger Car Recycling"
+                    src="/images/scrap-flatbed-suv.jpg"
+                    alt="Doorstep Flatbed SUV Pickup"
                     fill
                     className="object-cover"
                     priority
@@ -287,18 +287,18 @@ export default function ServicesPage() {
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
                   <div className="absolute bottom-3 left-3.5 right-3.5">
                     <div className="text-[10px] font-mono font-bold text-emerald-300 uppercase">
-                      Personal Cars
+                      Doorstep Pickup
                     </div>
                     <div className="text-xs font-bold text-white">
-                      25% Tax Rebate CoD
+                      12-Hr Hydraulic Flatbed
                     </div>
                   </div>
                 </div>
 
                 <div className="relative rounded-2xl overflow-hidden border border-emerald-700/40 bg-slate-900">
                   <Image
-                    src="/images/commercial-truck.jpg"
-                    alt="Commercial and Heavy Fleet Scrapping"
+                    src="/images/scrap-parts-flatlay.jpg"
+                    alt="Sorted Recycled Automotive Components"
                     fill
                     className="object-cover"
                     sizes="(min-width: 1024px) 20vw, 40vw"
@@ -306,10 +306,10 @@ export default function ServicesPage() {
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
                   <div className="absolute bottom-3 left-3.5 right-3.5">
                     <div className="text-[10px] font-mono font-bold text-emerald-300 uppercase">
-                      Fleets &amp; Heavy
+                      Resource Recovery
                     </div>
                     <div className="text-xs font-bold text-white">
-                      Bulk VAHAN Closure
+                      95%+ Sorted Parts &amp; Metals
                     </div>
                   </div>
                 </div>

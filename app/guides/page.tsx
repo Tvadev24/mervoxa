@@ -27,7 +27,7 @@ export default function GuidesPage() {
       slug: 'ngt-10-15-year-rule-delhi-ncr',
       title: 'Complete Guide: NGT 10-Yr Diesel & 15-Yr Petrol Ban in Delhi-NCR',
       category: 'Legal Mandates',
-      image: '/images/scrap-car-stack.jpg',
+      image: '/images/scrap-yard-stacks.jpg',
       summary:
         'Understand the National Green Tribunal orders, Delhi Transport Department impounding guidelines, and how to avoid the ₹10,000 towing penalty by opting for authorized RVSF scrappage before the enforcement date.',
       highlights: [
@@ -40,7 +40,7 @@ export default function GuidesPage() {
       slug: 'how-to-scrap-vehicle-without-rc',
       title: 'Can You Scrap a Vehicle If You Lost the Registration Certificate (RC)?',
       category: 'Document Solutions',
-      image: '/images/docs-bg-van.jpg',
+      image: '/images/scrap-technician-hood.jpg',
       summary:
         'Step-by-step statutory process for scrapping vehicles with missing or damaged physical RC cards. Learn how Form 2B legal verification, VAHAN digital ledger search, and an authorized police loss report allow lawful scrapping.',
       highlights: [
@@ -53,7 +53,7 @@ export default function GuidesPage() {
       slug: 'certificate-of-deposit-trade-guide',
       title: 'How to Monetize & Trade Your Certificate of Deposit (CoD)',
       category: 'Financial Rebates',
-      image: '/images/eco-car-white.jpg',
+      image: '/images/scrap-flatbed-suv.jpg',
       summary:
         'A comprehensive investor and owner guide on selling your digital CoD voucher to new car buyers who want to claim the 25% state road tax concession. Learn the legal transfer protocol on VAHAN 4.0.',
       highlights: [
@@ -66,7 +66,7 @@ export default function GuidesPage() {
       slug: 'bank-hypothecation-loan-scrapping',
       title: 'Scrapping a Vehicle with Outstanding Bank Loan or Pending Hypothecation',
       category: 'Banking & NOC',
-      image: '/images/inspection-check.jpg',
+      image: '/images/scrap-doors-warehouse.jpg',
       summary:
         'What to do if your old car still shows HP (Hypothecation) on VAHAN portal despite the loan being paid off years ago. How Mervoxa assists in bank NOC clearances and Form 35 closures.',
       highlights: [
@@ -79,7 +79,7 @@ export default function GuidesPage() {
       slug: 'unauthorized-kabadiwala-vs-rvsf-dangers',
       title: 'The Hidden Criminal Liability of Selling Cars to Local Scrapyards (Mayapuri / Meerut)',
       category: 'Legal Risks',
-      image: '/images/scrapyard-industrial.jpg',
+      image: '/images/scrap-crane-crush.jpg',
       summary:
         'Real case studies of vehicle owners receiving police summons, court notices, and hit-and-run FIRs years after selling their car to local scrap dealers without VAHAN 4.0 deregistration.',
       highlights: [
@@ -118,8 +118,8 @@ export default function GuidesPage() {
             <div className="lg:col-span-5">
               <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
-                  src="/images/docs-bg-binders.jpg"
-                  alt="Statutory Vehicle Scrappage Documentation and Legal Guides"
+                  src="/images/scrap-parts-flatlay.jpg"
+                  alt="Sorted Vehicle Parts & Scrappage Policy Knowledgebase"
                   fill
                   className="object-cover"
                   priority

@@ -61,7 +61,7 @@ export default function ContactUsPage() {
             <div className="lg:col-span-5">
               <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
-                  src="/images/hero-flatbed-pickup.jpg"
+                  src="/images/scrap-flatbed-suv.jpg"
                   alt="24/7 Flatbed Dispatch & RTO Desk"
                   fill
                   className="object-cover"
@@ -134,8 +134,8 @@ export default function ContactUsPage() {
               {/* Yard Dispatch Visual Banner */}
               <div className="relative h-48 w-full rounded-xl overflow-hidden border border-slate-200 shadow-sm bg-slate-100">
                 <Image
-                  src="/images/docs-bg-van.jpg"
-                  alt="Mervoxa Verified Doorstep Pickup Crew"
+                  src="/images/scrap-technician-hood.jpg"
+                  alt="Mervoxa Verified Doorstep Pickup Officer"
                   fill
                   className="object-cover"
                   sizes="(min-width: 1024px) 38vw, 100vw"

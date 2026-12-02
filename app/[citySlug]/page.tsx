@@ -144,7 +144,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
             <div className="lg:col-span-5">
               <div className="relative h-64 sm:h-72 w-full rounded-xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
-                  src={isBike ? '/images/motorcycle.jpg' : '/images/flatbed-towing.jpg'}
+                  src={isBike ? '/images/scrap-bike-dismantle.jpg' : '/images/scrap-flatbed-suv.jpg'}
                   alt={`Scrap ${vehicleType} in ${cityName}`}
                   fill
                   className="object-cover"
@@ -180,7 +180,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
             <div className="bg-[#f8faf9] border border-slate-200/90 rounded-xl overflow-hidden shadow-sm hover:border-emerald-500 transition-all flex flex-col">
               <div className="relative h-44 w-full bg-slate-100">
                 <Image
-                  src="/images/inspection-check.jpg"
+                  src="/images/scrap-technician-hood.jpg"
                   alt={`Form 2B Legal Indemnity in ${cityName}`}
                   fill
                   className="object-cover"
@@ -205,7 +205,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
             <div className="bg-[#f8faf9] border border-slate-200/90 rounded-xl overflow-hidden shadow-sm hover:border-emerald-500 transition-all flex flex-col">
               <div className="relative h-44 w-full bg-slate-100">
                 <Image
-                  src="/images/hero-facility.jpg"
+                  src="/images/scrap-crane-crush.jpg"
                   alt={`Official VAHAN CoD & CVS in ${cityName}`}
                   fill
                   className="object-cover"
@@ -230,7 +230,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
             <div className="bg-[#f8faf9] border border-slate-200/90 rounded-xl overflow-hidden shadow-sm hover:border-emerald-500 transition-all flex flex-col">
               <div className="relative h-44 w-full bg-slate-100">
                 <Image
-                  src="/images/flatbed-towing.jpg"
+                  src="/images/hero-flatbed-pickup.jpg"
                   alt={`Free Doorstep Flatbed Towing in ${cityName}`}
                   fill
                   className="object-cover"

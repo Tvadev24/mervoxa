@@ -30,7 +30,7 @@ export default function LocationsPage() {
       turnaround: 'Same-day doorstep flatbed collection across MMR & Pune within 3 to 4 hours',
       towingFleet: '14 GPS-tracked hydraulic winch flatbeds & heavy carriers',
       helpline: '+91 9873 528 080',
-      image: '/images/hero-flatbed-pickup.jpg',
+      image: '/images/scrap-flatbed-suv.jpg',
     },
     {
       city: 'Delhi NCR Hub (Noida & Delhi)',
@@ -39,7 +39,7 @@ export default function LocationsPage() {
       turnaround: 'Same-day doorstep pickup within 3 hours',
       towingFleet: '12 GPS-tracked hydraulic flatbeds',
       helpline: '+91 9873 528 080',
-      image: '/images/flatbed-towing.jpg',
+      image: '/images/hero-flatbed-pickup.jpg',
     },
     {
       city: 'Gurgaon & Haryana Hub',
@@ -48,7 +48,7 @@ export default function LocationsPage() {
       turnaround: 'Same-day doorstep flatbed collection',
       towingFleet: '8 Hydraulic winch flatbed carriers',
       helpline: '+91 9873 528 080',
-      image: '/images/tow-truck-flatbed.jpg',
+      image: '/images/scrap-doors-warehouse.jpg',
     },
     {
       city: 'Industrial Scrapping Facility 01 (Roorkee)',
@@ -57,7 +57,7 @@ export default function LocationsPage() {
       turnaround: 'Central Heavy Automated Dismantling & Material Recovery Yard',
       towingFleet: 'Industrial heavy tow & multi-car transporters',
       helpline: '+91 9873 528 080',
-      image: '/images/hero-facility.jpg',
+      image: '/images/scrap-yard-stacks.jpg',
     },
     {
       city: 'Uttar Pradesh Central Hub (Lucknow)',
@@ -66,7 +66,7 @@ export default function LocationsPage() {
       turnaround: '24-hour scheduled doorstep collection',
       towingFleet: '6 Flatbed tow units & 2-wheeler ramp carriers',
       helpline: '+91 9873 528 080',
-      image: '/images/commercial-truck.jpg',
+      image: '/images/scrap-bike-dismantle.jpg',
     },
     {
       city: 'Rajasthan Hub (Jaipur & Alwar)',
@@ -75,7 +75,7 @@ export default function LocationsPage() {
       turnaround: 'Doorstep pickup within 24 hours of booking',
       towingFleet: '5 Hydraulic recovery carriers',
       helpline: '+91 9873 528 080',
-      image: '/images/scrapyard-industrial.jpg',
+      image: '/images/scrap-crane-crush.jpg',
     },
     {
       city: 'South India Hub (Bengaluru)',
@@ -84,7 +84,7 @@ export default function LocationsPage() {
       turnaround: 'Same-day / next-day doorstep pickup',
       towingFleet: '7 Flatbed tow trucks',
       helpline: '+91 9873 528 080',
-      image: '/images/inspection-check.jpg',
+      image: '/images/scrap-steel-bales.jpg',
     },
   ];
 
@@ -116,8 +116,8 @@ export default function LocationsPage() {
             <div className="lg:col-span-5">
               <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
-                  src="/images/flatbed-towing.jpg"
-                  alt="Pan-India GPS Flatbed Dispatch Fleet"
+                  src="/images/scrap-yard-stacks.jpg"
+                  alt="Pan-India Scrapping Yards & Flatbed Collection Fleet"
                   fill
                   className="object-cover"
                   priority

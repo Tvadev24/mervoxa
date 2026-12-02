@@ -65,7 +65,7 @@ export default function DocumentsRequiredSection() {
       {/* --- Photographic edges, washed out so the content stays readable --- */}
       <div className="pointer-events-none absolute inset-y-0 left-0 w-[30%] hidden lg:block">
         <Image
-          src="/images/docs-bg-van.jpg"
+          src="/images/scrap-flatbed-suv.jpg"
           alt=""
           aria-hidden="true"
           fill

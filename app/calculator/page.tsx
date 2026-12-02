@@ -48,8 +48,8 @@ export default function CalculatorPage() {
             <div className="lg:col-span-5">
               <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
-                  src="/images/sedan-car.jpg"
-                  alt="Passenger Vehicle Scrap Valuation and Road Tax Rebate"
+                  src="/images/scrap-parts-flatlay.jpg"
+                  alt="Sorted Metal Parts and Vehicle Scrap Valuation"
                   fill
                   className="object-cover"
                   priority
@@ -91,25 +91,25 @@ export default function CalculatorPage() {
               {
                 title: 'Hatchbacks & Sedans',
                 weight: '900 – 1,450 kg kerb weight',
-                image: '/images/eco-car-white.jpg',
+                image: '/images/scrap-doors-warehouse.jpg',
                 benefit: 'Up to 25% Road Tax Rebate + CoD Resale',
               },
               {
                 title: 'Motorcycles & Scooters',
                 weight: '105 – 210 kg kerb weight',
-                image: '/images/motorcycle.jpg',
+                image: '/images/scrap-bike-dismantle.jpg',
                 benefit: 'Instant IMPS Credit + VAHAN Cancellation',
               },
               {
-                title: 'Electric Vehicles & Hybrids',
-                weight: 'High Copper & Cell Recovery',
-                image: '/images/modern-ev.jpg',
-                benefit: 'Lithium & Alloy Yield Bonus',
+                title: 'Powertrain & Alloy Recovery',
+                weight: 'High Aluminum & Copper Content',
+                image: '/images/scrap-engine-dismantle.jpg',
+                benefit: 'Precision Alloy & Copper Yield Bonus',
               },
               {
                 title: 'LCVs, Buses & Trucks',
                 weight: '2,500 – 16,000+ kg weight',
-                image: '/images/commercial-truck.jpg',
+                image: '/images/scrap-steel-bales.jpg',
                 benefit: '15% Commercial Motor Tax Concession',
               },
             ].map((item) => (
