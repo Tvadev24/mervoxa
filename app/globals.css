@@ -69,5 +69,67 @@ button, .btn, [role="button"], a.btn {
 }
 
 .animate-spin-slow {
-  animation: spinSlow 12s linear infinite;
+  animation: spinSlow 18s linear infinite;
+}
+
+@keyframes spinReverseSlow {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+.animate-spin-reverse-slow {
+  animation: spinReverseSlow 12s linear infinite;
+}
+
+@keyframes floatLeaf {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg) scale(1);
+  }
+  50% {
+    transform: translateY(-9px) rotate(6deg) scale(1.04);
+  }
+}
+
+.animate-float-leaf {
+  animation: floatLeaf 4.2s ease-in-out infinite;
+}
+
+@keyframes floatLeafAlt {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(8px) rotate(-7deg);
+  }
+}
+
+.animate-float-leaf-alt {
+  animation: floatLeafAlt 5s ease-in-out infinite;
+}
+
+@keyframes earthPan {
+  0% {
+    transform: translateX(0px);
+  }
+  100% {
+    transform: translateX(-84px);
+  }
+}
+
+.animate-earth-pan {
+  animation: earthPan 18s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-spin-slow,
+  .animate-spin-reverse-slow,
+  .animate-float-leaf,
+  .animate-float-leaf-alt,
+  .animate-earth-pan {
+    animation: none !important;
+  }
 }
