@@ -54,53 +54,21 @@ function FloatingLeaf({
 function AnimatedRecyclingVisual() {
   return (
     <div
-      className="relative w-full h-full min-h-[300px] sm:min-h-[340px] rounded-xl overflow-hidden border border-emerald-200/80 shadow-sm bg-gradient-to-b from-[#bae6fd] via-[#e0f2fe] to-[#dcfce7] select-none flex items-center justify-center"
+      className="relative w-full h-full min-h-[300px] sm:min-h-[340px] rounded-xl overflow-hidden border border-emerald-200/80 shadow-sm bg-slate-900 select-none flex items-center justify-center"
       aria-label="Animated Earth and Vehicle Recycling Visual"
     >
-      {/* Left Scrapyard Photo Blended Seamlessly into Atmospheric Sky */}
-      <div
-        className="absolute inset-y-0 left-0 w-[68%] sm:w-[62%] pointer-events-none"
-        style={{
-          WebkitMaskImage:
-            'linear-gradient(to right, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.65) 48%, rgba(0,0,0,0) 92%)',
-          maskImage:
-            'linear-gradient(to right, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.65) 48%, rgba(0,0,0,0) 92%)',
-        }}
-      >
-        <Image
-          src="/images/scrap-yard-stacks.jpg"
-          alt="Vehicle scrapyard metal recycling backdrop"
-          fill
-          className="object-cover object-left-bottom opacity-90"
-          sizes="(max-width: 1024px) 100vw, 35vw"
-          priority
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-emerald-950/35 via-transparent to-sky-100/45" />
-      </div>
+      {/* Full-Card Clear Vehicle Scrapyard Background */}
+      <Image
+        src="/images/scrap-yard-stacks.jpg"
+        alt="Vehicle scrapyard metal recycling backdrop"
+        fill
+        className="object-cover object-center"
+        sizes="(max-width: 1024px) 100vw, 50vw"
+        priority
+      />
 
-      {/* Right Eco-City Skyline Silhouette */}
-      <svg
-        viewBox="0 0 260 180"
-        className="absolute bottom-6 right-0 w-56 sm:w-64 h-40 text-emerald-700/20 pointer-events-none"
-        fill="currentColor"
-        aria-hidden="true"
-      >
-        <rect x="40" y="95" width="22" height="85" rx="2" />
-        <rect x="68" y="65" width="26" height="115" rx="2" />
-        <rect x="100" y="45" width="30" height="135" rx="2" />
-        <rect x="136" y="75" width="24" height="105" rx="2" />
-        <rect x="166" y="32" width="32" height="148" rx="2" />
-        <rect x="204" y="58" width="24" height="122" rx="2" />
-        <rect x="234" y="88" width="22" height="92" rx="2" />
-      </svg>
-
-      {/* Soft Sky Clouds */}
-      <div className="absolute top-5 right-8 w-24 h-7 rounded-full bg-white/75 blur-[1px] pointer-events-none" />
-      <div className="absolute top-3 right-16 w-14 h-7 rounded-full bg-white/85 blur-[1px] pointer-events-none" />
-      <div className="absolute top-8 left-1/3 w-20 h-6 rounded-full bg-white/60 blur-[1px] pointer-events-none" />
-
-      {/* Center Ambient Glow */}
-      <div className="absolute w-64 h-64 sm:w-72 sm:h-72 rounded-full bg-emerald-300/35 blur-2xl pointer-events-none" />
+      {/* Subtle Center Halo Only Behind Globe & Recycling Arrows for Crisp Readability */}
+      <div className="absolute w-64 h-64 sm:w-72 sm:h-72 rounded-full bg-emerald-950/30 blur-2xl pointer-events-none" />
 
       {/* Centerpiece: Earth + Counter-Rotating Energy Arcs + Rotating 3D Recycling Ring + Floating Leaves */}
       <div className="relative z-10 w-[236px] h-[236px] sm:w-[272px] sm:h-[272px] flex items-center justify-center -mt-3">
