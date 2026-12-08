@@ -6,7 +6,6 @@ import Image from 'next/image';
 import {
   CheckCircle2,
 } from 'lucide-react';
-import Logo from './Logo';
 
 export default function HandoverVerificationSection() {
   return (
@@ -53,7 +52,7 @@ export default function HandoverVerificationSection() {
               </div>
             </div>
 
-            {/* Right Column: Inspection Photograph with Mervoxa Logo Tag */}
+            {/* Right Column: Inspection Photograph */}
             <div className="lg:col-span-5 relative">
               <div className="relative h-64 sm:h-72 w-full rounded-lg overflow-hidden border border-slate-200 shadow-md bg-slate-100">
                 <Image
@@ -62,16 +61,7 @@ export default function HandoverVerificationSection() {
                   fill
                   className="object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent" />
-                
-                {/* Mervoxa Official Facility Watermark Tag in Bottom Right */}
-                <div className="absolute bottom-3 right-3 bg-white/90 backdrop-blur-sm px-3 py-1.5 rounded-md border border-slate-200/80 shadow flex items-center gap-2">
-                  <Logo size="sm" variant="mark" />
-                  <div className="text-[10px] font-bold text-slate-900 leading-tight">
-                    MERVOXA RVSF<br />
-                    <span className="text-[8px] text-emerald-700 uppercase font-mono">Government Verified</span>
-                  </div>
-                </div>
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/30 via-transparent to-transparent" />
               </div>
             </div>
 
