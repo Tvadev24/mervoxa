@@ -68,7 +68,7 @@ export default function Home() {
       <CircularEconomySection />
 
       {/* 9. Parallax pledge band */}
-      <ScrapPledgeBand onOpenQuoteModal={handleOpenQuoteModal} />
+      <ScrapPledgeBand />
 
       {/* 10. Doorstep Pickup & Quotation Booking Form */}
       <QuoteFormSection />

@@ -1,12 +1,5 @@
-'use client';
-
 import React from 'react';
-import Link from 'next/link';
-import { Recycle, ArrowRight, ShieldCheck } from 'lucide-react';
-
-interface ScrapPledgeBandProps {
-  onOpenQuoteModal?: () => void;
-}
+import { Recycle } from 'lucide-react';
 
 /**
  * Full-bleed parallax band. The photo is a fixed-attachment background, so it
@@ -16,7 +9,7 @@ interface ScrapPledgeBandProps {
  * `bg-fixed` is applied from md up only: iOS Safari ignores fixed attachment
  * and mobile browsers repaint the whole background on every scroll frame.
  */
-export default function ScrapPledgeBand({ onOpenQuoteModal }: ScrapPledgeBandProps) {
+export default function ScrapPledgeBand() {
   return (
     <section
       className="relative bg-scroll md:bg-fixed bg-cover bg-center bg-no-repeat"
@@ -36,31 +29,6 @@ export default function ScrapPledgeBand({ onOpenQuoteModal }: ScrapPledgeBandPro
           <h2 className="font-heading font-extrabold text-2xl sm:text-4xl tracking-tight leading-tight">
             Your vehicle&rsquo;s last journey should be a legal one.
           </h2>
-
-          <p className="mt-4 text-sm sm:text-base text-emerald-50/85 leading-relaxed">
-            An unfit vehicle handed to an unregistered scrapyard can resurface in a challan, a toll
-            evasion or a police case &mdash; still registered in your name. Through an authorised
-            RVSF it is depolluted, shredded and closed on VAHAN, with the certificates to prove it.
-          </p>
-
-          <div className="mt-7 flex flex-wrap items-center gap-3">
-            <button
-              type="button"
-              onClick={onOpenQuoteModal}
-              className="inline-flex items-center gap-1.5 px-6 py-3 rounded-full text-xs font-bold text-white bg-[#10b981] hover:bg-[#059669] transition-colors cursor-pointer group/cta"
-            >
-              <span>Get Your Scrap Value</span>
-              <ArrowRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover/cta:translate-x-0.5 motion-reduce:transition-none" />
-            </button>
-
-            <Link
-              href="/vehicle-scrapping-process"
-              className="inline-flex items-center gap-1.5 px-6 py-3 rounded-full text-xs font-bold text-white border border-white/35 hover:border-emerald-300 hover:text-emerald-200 transition-colors"
-            >
-              <ShieldCheck className="w-3.5 h-3.5" />
-              <span>See the 5-step process</span>
-            </Link>
-          </div>
 
         </div>
       </div>
