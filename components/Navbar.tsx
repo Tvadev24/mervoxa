@@ -142,7 +142,7 @@ export default function Navbar({ onOpenQuoteModal }: NavbarProps) {
               <button
                 type="button"
                 className={`text-xs font-bold uppercase tracking-wider transition-colors py-1 inline-flex items-center gap-1 cursor-pointer ${
-                  pathname.startsWith('/vehicle-scrapping-process') || pathname.startsWith('/certificates') || pathname.startsWith('/calculator')
+                  pathname.startsWith('/vehicle-scrapping-process') || pathname.startsWith('/certificates') || pathname.startsWith('/calculator') || pathname.startsWith('/rc-status')
                     ? 'text-emerald-600 font-extrabold'
                     : 'text-slate-700 hover:text-emerald-600'
                 }`}
@@ -168,6 +168,13 @@ export default function Navbar({ onOpenQuoteModal }: NavbarProps) {
                     className="px-3 py-2 rounded-md text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
                   >
                     CoD &amp; CVS Certificates
+                  </Link>
+
+                  <Link
+                    href="/rc-status"
+                    className="px-3 py-2 rounded-md text-xs font-bold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
+                  >
+                    Check RC &amp; Paper Status
                   </Link>
 
                   <Link
@@ -372,6 +379,13 @@ export default function Navbar({ onOpenQuoteModal }: NavbarProps) {
                     className="block px-3 py-1.5 text-xs text-slate-700 font-medium hover:text-emerald-700"
                   >
                     CoD &amp; CVS Certificates
+                  </Link>
+                  <Link
+                    href="/rc-status"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="block px-3 py-1.5 text-xs text-slate-700 font-medium hover:text-emerald-700"
+                  >
+                    Check RC &amp; Paper Status
                   </Link>
                   <Link
                     href="/calculator"

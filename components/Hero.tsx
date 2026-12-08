@@ -76,9 +76,9 @@ export default function Hero({ onCheckVehicle, onOpenQuoteModal }: HeroProps) {
               </div>
               <button
                 type="submit"
-                className="px-5 py-2.5 rounded-full text-xs font-bold text-white bg-[#059669] hover:bg-[#047857] transition-all flex items-center gap-1.5 flex-shrink-0 cursor-pointer whitespace-nowrap"
+                className="px-5 py-2.5 rounded-full text-xs font-bold text-white bg-[#059669] hover:bg-[#047857] transition-all flex items-center gap-1.5 flex-shrink-0 cursor-pointer whitespace-nowrap shadow-none"
               >
-                <span>Check Scrap Value</span>
+                <span>Check Paper Status</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
             </form>

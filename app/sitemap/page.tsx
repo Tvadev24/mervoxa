@@ -62,6 +62,7 @@ export default function SitemapPage() {
                 { name: 'Comprehensive Services', href: '/services' },
                 { name: '5-Step Scrapping Process', href: '/vehicle-scrapping-process' },
                 { name: 'Scrap Value & Tax Calculator', href: '/calculator' },
+                { name: 'Check RC & Paper Status', href: '/rc-status' },
                 { name: 'CoD & CVS Certificates', href: '/certificates' },
                 { name: 'Pan-India RVSF Network', href: '/locations' },
                 { name: 'Policy Guides & NGT Rules', href: '/guides' },

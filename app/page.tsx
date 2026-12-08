@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import { useRouter } from 'next/navigation';
 import Navbar from '@/components/Navbar';
 import Hero from '@/components/Hero';
 import ServicesSection from '@/components/ServicesSection';
@@ -16,6 +17,7 @@ import Footer from '@/components/Footer';
 import InstantQuoteModal from '@/components/InstantQuoteModal';
 
 export default function Home() {
+  const router = useRouter();
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [selectedReg, setSelectedReg] = useState('');
 
@@ -24,7 +26,12 @@ export default function Home() {
   };
 
   const handleCheckVehicle = (regNo: string) => {
-    setSelectedReg(regNo);
+    const clean = regNo.trim().toUpperCase();
+    if (clean) {
+      router.push(`/rc-status?reg=${encodeURIComponent(clean)}`);
+      return;
+    }
+    setSelectedReg('');
     setIsModalOpen(true);
   };
 

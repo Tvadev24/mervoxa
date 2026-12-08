@@ -1,7 +1,7 @@
 'use client';
 
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { X, CheckCircle2, ShieldCheck, ArrowRight, Lock } from 'lucide-react';
 import LocationSelect, {
   EMPTY_LOCATION,
@@ -26,6 +26,13 @@ export default function InstantQuoteModal({
   const [regNo, setRegNo] = useState(initialRegNo || prefilledReg);
   const [phone, setPhone] = useState('');
   const [location, setLocation] = useState<LocationValue>(EMPTY_LOCATION);
+
+  useEffect(() => {
+    const incoming = (initialRegNo || prefilledReg || '').trim().toUpperCase();
+    if (incoming) {
+      setRegNo(incoming);
+    }
+  }, [initialRegNo, prefilledReg]);
 
   if (!isOpen) return null;
 

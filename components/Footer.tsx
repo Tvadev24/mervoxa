@@ -118,6 +118,11 @@ export default function Footer() {
             </div>
             <ul className="space-y-2 text-xs">
               <li>
+                <Link href="/rc-status" className="hover:text-emerald-400 transition-colors">
+                  Check RC &amp; Paper Status
+                </Link>
+              </li>
+              <li>
                 <Link href="/vehicle-scrapping-process" className="hover:text-emerald-400 transition-colors">
                   5-Step Scrapping Timeline
                 </Link>
