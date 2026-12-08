@@ -32,10 +32,10 @@ export default function Footer() {
   return (
     <footer className="bg-[#042621] border-t border-emerald-950/60 text-slate-300 text-xs">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-12">
-        
+
         {/* Top 4-Column Main Section matching UI Theme */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10 pb-12 border-b border-emerald-900/40">
-          
+
           {/* Column 1: Brand & Contact Info */}
           <div className="lg:col-span-4 space-y-4">
             <Link href="/" className="inline-block">
@@ -118,18 +118,8 @@ export default function Footer() {
             </div>
             <ul className="space-y-2 text-xs">
               <li>
-                <Link href="/rc-status" className="hover:text-emerald-400 transition-colors">
-                  Check RC &amp; Paper Status
-                </Link>
-              </li>
-              <li>
                 <Link href="/vehicle-scrapping-process" className="hover:text-emerald-400 transition-colors">
                   5-Step Scrapping Timeline
-                </Link>
-              </li>
-              <li>
-                <Link href="/calculator" className="hover:text-emerald-400 transition-colors">
-                  Scrap Value &amp; 25% Tax Calculator
                 </Link>
               </li>
               <li>
