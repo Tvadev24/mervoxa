@@ -85,32 +85,6 @@ button, .btn, [role="button"], a.btn {
   animation: spinReverseSlow 12s linear infinite;
 }
 
-@keyframes floatLeaf {
-  0%, 100% {
-    transform: translateY(0px) rotate(0deg) scale(1);
-  }
-  50% {
-    transform: translateY(-9px) rotate(6deg) scale(1.04);
-  }
-}
-
-.animate-float-leaf {
-  animation: floatLeaf 4.2s ease-in-out infinite;
-}
-
-@keyframes floatLeafAlt {
-  0%, 100% {
-    transform: translateY(0px) rotate(0deg);
-  }
-  50% {
-    transform: translateY(8px) rotate(-7deg);
-  }
-}
-
-.animate-float-leaf-alt {
-  animation: floatLeafAlt 5s ease-in-out infinite;
-}
-
 @keyframes globeFloat {
   0%, 100% {
     transform: translateY(0px) scale(1);
@@ -127,8 +101,6 @@ button, .btn, [role="button"], a.btn {
 @media (prefers-reduced-motion: reduce) {
   .animate-spin-slow,
   .animate-spin-reverse-slow,
-  .animate-float-leaf,
-  .animate-float-leaf-alt,
   .animate-globe-float {
     animation: none !important;
   }

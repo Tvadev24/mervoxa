@@ -13,44 +13,6 @@ interface DualFeatureSectionProps {
   onOpenQuoteModal?: () => void;
 }
 
-function FloatingLeaf({
-  className,
-  flip = false,
-}: {
-  className: string;
-  flip?: boolean;
-}) {
-  const gradId = React.useId();
-  return (
-    <svg
-      viewBox="0 0 64 48"
-      className={className}
-      style={flip ? { transform: 'scaleX(-1)' } : undefined}
-      aria-hidden="true"
-    >
-      <defs>
-        <linearGradient id={gradId} x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#bef264" />
-          <stop offset="45%" stopColor="#22c55e" />
-          <stop offset="100%" stopColor="#15803d" />
-        </linearGradient>
-      </defs>
-      <path
-        d="M6 40 C12 16, 36 4, 58 8 C52 30, 32 44, 6 40 Z"
-        fill={`url(#${gradId})`}
-      />
-      <path
-        d="M8 38 C24 28, 39 18, 55 10"
-        fill="none"
-        stroke="#ecfccb"
-        strokeWidth="1.8"
-        strokeLinecap="round"
-        strokeOpacity="0.85"
-      />
-    </svg>
-  );
-}
-
 function AnimatedRecyclingVisual() {
   return (
     <div
@@ -156,35 +118,6 @@ function AnimatedRecyclingVisual() {
             </g>
           ))}
         </svg>
-
-        {/* Orbiting / Floating Green Leaves Around the Recycling Symbol */}
-        <div className="absolute -top-2 left-4 z-30 animate-float-leaf pointer-events-none">
-          <FloatingLeaf className="w-10 h-8 sm:w-12 sm:h-9 drop-shadow-md" />
-        </div>
-        <div
-          className="absolute top-6 -right-4 z-30 animate-float-leaf-alt pointer-events-none"
-          style={{ animationDelay: '0.6s' }}
-        >
-          <FloatingLeaf className="w-9 h-7 sm:w-11 sm:h-8 drop-shadow-md rotate-12" flip />
-        </div>
-        <div
-          className="absolute top-1/2 -left-6 z-30 animate-float-leaf-alt pointer-events-none"
-          style={{ animationDelay: '1.1s' }}
-        >
-          <FloatingLeaf className="w-8 h-6 sm:w-10 sm:h-7 drop-shadow-md -rotate-12" />
-        </div>
-        <div
-          className="absolute bottom-6 -right-3 z-30 animate-float-leaf pointer-events-none"
-          style={{ animationDelay: '1.6s' }}
-        >
-          <FloatingLeaf className="w-9 h-7 sm:w-11 sm:h-8 drop-shadow-md rotate-[25deg]" />
-        </div>
-        <div
-          className="absolute -bottom-2 left-8 z-30 animate-float-leaf pointer-events-none"
-          style={{ animationDelay: '0.9s' }}
-        >
-          <FloatingLeaf className="w-8 h-6 sm:w-9 sm:h-7 drop-shadow-md -rotate-[18deg]" flip />
-        </div>
       </div>
 
       {/* Foreground Green Hills & Flowing Grass Wave Ribbon at Bottom */}
@@ -223,12 +156,6 @@ function AnimatedRecyclingVisual() {
           strokeOpacity="0.85"
         />
       </svg>
-
-      {/* Clean Corner Micro-Badge */}
-      <div className="absolute top-3.5 left-3.5 z-30 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/90 border border-emerald-200 text-[10px] font-bold text-emerald-900 tracking-wide uppercase">
-        <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-        Circular Vehicle Recycling
-      </div>
     </div>
   );
 }
