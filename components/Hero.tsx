@@ -87,7 +87,7 @@ export default function Hero({ onCheckVehicle, onOpenQuoteModal }: HeroProps) {
             <div className="grid grid-cols-3 gap-3 pt-1 text-slate-700">
               {[
                 { icon: ShieldCheck, a: 'Free Doorstep', b: 'Flatbed Towing' },
-                { icon: CheckCircle2, a: '100% Uptime', b: 'RVSF/NEFT Payout' },
+                { icon: CheckCircle2, a: '100% Upfront', b: 'IMPS Bank Payout' },
                 { icon: Truck, a: 'Direct VAHAN', b: 'E-Registration' },
               ].map(({ icon: Icon, a, b }) => (
                 <div key={a} className="flex items-center gap-2">
