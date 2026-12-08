@@ -209,7 +209,6 @@ export default function CircularEconomySection() {
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 40vw"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#053c2c]/70 via-transparent to-transparent lg:bg-gradient-to-r lg:from-[#053c2c] lg:via-[#053c2c]/25 lg:to-transparent" />
           </div>
 
         </div>
