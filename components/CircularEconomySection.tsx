@@ -87,15 +87,6 @@ function BharatSloganLogo() {
           भारत
         </text>
       </svg>
-
-      <div className="border-l border-slate-200 pl-3 leading-tight">
-        <div className="font-devanagari text-[11px] font-bold text-[#06038D]">
-          भारत सरकार वाहन स्क्रैप नीति (MoRTH)
-        </div>
-        <div className="text-[10px] font-extrabold text-emerald-700 uppercase tracking-wider mt-0.5">
-          Swachh Bharat &bull; Authorised RVSF
-        </div>
-      </div>
     </div>
   );
 }
