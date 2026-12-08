@@ -140,84 +140,18 @@ function AnimatedRecyclingVisual() {
           />
         </svg>
 
-        {/* Center 3D Earth Globe */}
-        <svg
-          viewBox="0 0 160 160"
-          className="relative z-10 w-[114px] h-[114px] sm:w-[132px] sm:h-[132px] drop-shadow-[0_10px_22px_rgba(6,78,59,0.35)]"
-          aria-hidden="true"
-        >
-          <defs>
-            <radialGradient id="oceanGrad" cx="35%" cy="30%" r="72%">
-              <stop offset="0%" stopColor="#7dd3fc" />
-              <stop offset="45%" stopColor="#0284c7" />
-              <stop offset="85%" stopColor="#075985" />
-              <stop offset="100%" stopColor="#082f49" />
-            </radialGradient>
-            <linearGradient id="landGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#a3e635" />
-              <stop offset="55%" stopColor="#22c55e" />
-              <stop offset="100%" stopColor="#15803d" />
-            </linearGradient>
-            <radialGradient id="globeShade" cx="32%" cy="28%" r="70%">
-              <stop offset="0%" stopColor="#ffffff" stopOpacity="0.32" />
-              <stop offset="55%" stopColor="#000000" stopOpacity="0" />
-              <stop offset="100%" stopColor="#022c22" stopOpacity="0.45" />
-            </radialGradient>
-            <clipPath id="earthSphereClip">
-              <circle cx="80" cy="80" r="66" />
-            </clipPath>
-          </defs>
-
-          {/* Atmosphere Halo */}
-          <circle cx="80" cy="80" r="71" fill="#38bdf8" fillOpacity="0.22" />
-          {/* Ocean Sphere */}
-          <circle cx="80" cy="80" r="66" fill="url(#oceanGrad)" />
-
-          {/* Slowly Panning Continents */}
-          <g clipPath="url(#earthSphereClip)">
-            <g className="animate-earth-pan">
-              {/* First set of continents */}
-              <path
-                d="M28 42 C38 30, 56 28, 66 38 C74 46, 68 60, 58 64 C52 66, 56 76, 66 82 C74 88, 70 110, 56 120 C44 126, 36 112, 34 98 C32 82, 20 68, 22 54 Z"
-                fill="url(#landGrad)"
-              />
-              <path
-                d="M84 30 C98 24, 118 32, 124 46 C128 58, 114 66, 108 74 C104 82, 120 90, 116 106 C112 120, 96 124, 88 112 C82 102, 92 86, 84 74 C76 62, 74 36, 84 30 Z"
-                fill="url(#landGrad)"
-              />
-              {/* Seamless repeat shifted +84px */}
-              <path
-                d="M112 42 C122 30, 140 28, 150 38 C158 46, 152 60, 142 64 C136 66, 140 76, 150 82 C158 88, 154 110, 140 120 C128 126, 120 112, 118 98 C116 82, 104 68, 106 54 Z"
-                fill="url(#landGrad)"
-              />
-              <path
-                d="M168 30 C182 24, 202 32, 208 46 C212 58, 198 66, 192 74 C188 82, 204 90, 200 106 C196 120, 180 124, 172 112 C166 102, 176 86, 168 74 C160 62, 158 36, 168 30 Z"
-                fill="url(#landGrad)"
-              />
-            </g>
-          </g>
-
-          {/* 3D Spherical Shading & Glossy Specular Highlight */}
-          <circle cx="80" cy="80" r="66" fill="url(#globeShade)" />
-          <ellipse
-            cx="56"
-            cy="46"
-            rx="22"
-            ry="11"
-            transform="rotate(-28 56 46)"
-            fill="#ffffff"
-            fillOpacity="0.28"
+        {/* Center Photorealistic 3D Earth Globe */}
+        <div className="relative z-10 w-[116px] h-[116px] sm:w-[136px] sm:h-[136px] rounded-full overflow-hidden shadow-[0_12px_28px_rgba(6,78,59,0.42)] ring-2 ring-sky-200/75 animate-globe-float pointer-events-none">
+          <Image
+            src="/images/real-earth-globe.png"
+            alt="Planet Earth"
+            fill
+            className="object-cover scale-[1.03]"
+            sizes="(max-width: 640px) 116px, 136px"
+            priority
           />
-          <circle
-            cx="80"
-            cy="80"
-            r="66"
-            fill="none"
-            stroke="#a7f3d0"
-            strokeWidth="1.5"
-            strokeOpacity="0.7"
-          />
-        </svg>
+          <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-sky-950/20 via-transparent to-white/20 pointer-events-none" />
+        </div>
 
         {/* Smoothly Rotating 3D Green Recycling Arrows Ring */}
         <svg
