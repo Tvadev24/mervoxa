@@ -400,7 +400,7 @@ export default function ServicesPage() {
                     </div>
                     <span>{activeService.subtitle}</span>
                   </div>
-                  <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-600 bg-slate-100 px-3 py-1 rounded-full">
+                  <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-800 bg-slate-100 px-3 py-1 rounded-full">
                     <Clock className="w-3.5 h-3.5 text-emerald-600" />
                     {activeService.turnaround}
                   </span>
@@ -410,12 +410,12 @@ export default function ServicesPage() {
                   {activeService.title}
                 </h3>
 
-                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+                <p className="text-xs sm:text-sm text-slate-800 leading-relaxed font-normal">
                   {activeService.description}
                 </p>
 
                 <div className="pt-2">
-                  <div className="text-[11px] font-mono font-bold text-slate-500 uppercase tracking-wider mb-3">
+                  <div className="text-[11px] font-mono font-bold text-slate-700 uppercase tracking-wider mb-3">
                     Included Statutory Deliverables
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -433,7 +433,7 @@ export default function ServicesPage() {
               </div>
 
               <div className="mt-8 pt-6 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
-                <div className="flex items-center gap-2 text-xs font-semibold text-slate-600">
+                <div className="flex items-center gap-2 text-xs font-semibold text-slate-800">
                   <Banknote className="w-4 h-4 text-emerald-600" />
                   <span>100% IMPS Transfer Before Vehicle Dispatch</span>
                 </div>
@@ -473,7 +473,7 @@ export default function ServicesPage() {
             <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight">
               Every Vehicle Category Covered Under One Desk
             </h2>
-            <p className="mt-3 text-xs sm:text-sm text-slate-600 leading-relaxed">
+            <p className="mt-3 text-xs sm:text-sm text-slate-800 leading-relaxed">
               Dedicated logistics carriers, calibrated weighbridges, and transparent digital certification across personal and commercial fleets.
             </p>
           </MotionReveal>
@@ -517,7 +517,7 @@ export default function ServicesPage() {
                     </div>
 
                     <div className="p-6 space-y-4">
-                      <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                      <p className="text-xs sm:text-sm text-slate-800 leading-relaxed">
                         {svc.description}
                       </p>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
@@ -586,7 +586,7 @@ export default function ServicesPage() {
                     </div>
 
                     <div className="p-5 space-y-3">
-                      <p className="text-xs text-slate-600 leading-relaxed">
+                      <p className="text-xs text-slate-800 leading-relaxed">
                         {svc.description}
                       </p>
                       <div className="space-y-1.5 pt-1">
@@ -601,7 +601,7 @@ export default function ServicesPage() {
                   </div>
 
                   <div className="px-5 py-3.5 bg-[#f8faf9] border-t border-slate-100 flex items-center justify-between gap-2">
-                    <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-600">
+                    <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-800">
                       <Icon className="w-3.5 h-3.5 text-emerald-600" />
                       <span>{svc.turnaround}</span>
                     </span>
@@ -634,7 +634,7 @@ export default function ServicesPage() {
             <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight">
               What Happens After Your Vehicle Leaves Your Gate
             </h2>
-            <p className="mt-3 text-xs sm:text-sm text-slate-600 leading-relaxed">
+            <p className="mt-3 text-xs sm:text-sm text-slate-800 leading-relaxed">
               Every service tier follows strict MoRTH &amp; CPCB protocols — shielding registered owners permanently from chassis misuse or RTO penalties.
             </p>
           </div>
@@ -662,7 +662,7 @@ export default function ServicesPage() {
                   <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">
                     {item.title}
                   </h3>
-                  <p className="text-xs text-slate-600 leading-relaxed">
+                  <p className="text-xs text-slate-800 leading-relaxed">
                     {item.desc}
                   </p>
                 </div>

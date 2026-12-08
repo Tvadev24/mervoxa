@@ -56,7 +56,7 @@ export default function FaqSection() {
           <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight">
             Everything you need to know about vehicle scrapping.
           </h2>
-          <p className="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+          <p className="mt-3 text-slate-800 text-sm sm:text-base leading-relaxed">
             Clear, transparent legal answers to help you navigate RTO rules, NGT policies, and CoD tax benefits.
           </p>
         </div>
@@ -84,7 +84,7 @@ export default function FaqSection() {
                 </button>
 
                 {isOpen && (
-                  <div className="px-4 pb-4 pt-1 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+                  <div className="px-4 pb-4 pt-1 text-xs sm:text-sm text-slate-800 leading-relaxed border-t border-slate-100">
                     {faq.a}
                   </div>
                 )}
@@ -95,7 +95,7 @@ export default function FaqSection() {
 
         {/* Still have questions banner */}
         <div className="mt-10 text-center">
-          <p className="text-xs text-slate-500">
+          <p className="text-xs text-slate-700">
             Have a specific scenario like commercial permit cancellation, duplicate RC, or company fleet write-off?
           </p>
           <div className="mt-2.5">

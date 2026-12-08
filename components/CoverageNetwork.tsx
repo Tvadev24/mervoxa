@@ -106,7 +106,7 @@ export default function CoverageNetwork() {
           <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight">
             One seamless Mervoxa standard across every state.
           </h2>
-          <p className="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+          <p className="mt-3 text-slate-800 text-sm sm:text-base leading-relaxed">
             From Delhi NCR's dense urban centers to state industrial zones, our fleet of GPS-equipped
             flatbed tow trucks provides hassle-free doorstep recovery.
           </p>
@@ -146,7 +146,7 @@ export default function CoverageNetwork() {
                 <div className="flex items-start gap-3">
                   <Truck className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <div>
-                    <div className="text-xs text-slate-500">Main Facility &amp; Yard:</div>
+                    <div className="text-xs text-slate-700">Main Facility &amp; Yard:</div>
                     <div className="text-xs sm:text-sm font-semibold text-slate-800">
                       {regions[selectedRegion].yards}
                     </div>
@@ -156,7 +156,7 @@ export default function CoverageNetwork() {
                 <div className="flex items-start gap-3">
                   <Clock className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <div>
-                    <div className="text-xs text-slate-500">Typical Doorstep Dispatch:</div>
+                    <div className="text-xs text-slate-700">Typical Doorstep Dispatch:</div>
                     <div className="text-xs sm:text-sm font-bold text-emerald-700">
                       {regions[selectedRegion].turnaround}
                     </div>
@@ -166,7 +166,7 @@ export default function CoverageNetwork() {
                 <div className="flex items-start gap-3">
                   <ShieldCheck className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <div>
-                    <div className="text-xs text-slate-500">Towing Cost:</div>
+                    <div className="text-xs text-slate-700">Towing Cost:</div>
                     <div className="text-xs sm:text-sm font-bold text-slate-900">
                       100% Free Doorstep Flatbed (Zero Deduction)
                     </div>
@@ -196,7 +196,7 @@ export default function CoverageNetwork() {
                 ))}
               </div>
 
-              <div className="mt-4 pt-3 border-t border-slate-200 text-[11px] text-slate-600 flex items-center justify-between">
+              <div className="mt-4 pt-3 border-t border-slate-200 text-[11px] text-slate-800 flex items-center justify-between">
                 <span>Outside these areas? We also arrange pan-India inter-state transport.</span>
                 <Link href="/locations" className="text-emerald-700 hover:underline font-bold">
                   View Full Network &rarr;

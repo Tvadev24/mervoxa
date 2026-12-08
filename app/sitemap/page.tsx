@@ -39,7 +39,7 @@ export default function SitemapPage() {
             <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-slate-900 tracking-tight leading-tight">
               Website Structure &amp; Directory
             </h1>
-            <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
+            <p className="mt-4 text-base sm:text-lg text-slate-800 leading-relaxed">
               Explore all portals, vehicle scrapping services, legal guides, and city facility hubs of Mervoxa Ventures.
             </p>
           </div>

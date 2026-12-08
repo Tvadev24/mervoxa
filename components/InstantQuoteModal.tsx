@@ -69,7 +69,7 @@ export default function InstantQuoteModal({
             <h3 className="font-heading font-extrabold text-xl text-slate-900">
               Valuation Request Logged!
             </h3>
-            <p className="text-xs text-slate-600 leading-relaxed max-w-sm mx-auto font-normal">
+            <p className="text-xs text-slate-800 leading-relaxed max-w-sm mx-auto font-normal">
               Registration <strong className="text-emerald-700 font-mono">{regNo}</strong> has been
               submitted to our RTO inspection desk. Our officer will call you at{' '}
               <strong className="text-slate-900">{phone}</strong> with the guaranteed cash payout &amp; pickup time for{' '}
@@ -95,7 +95,7 @@ export default function InstantQuoteModal({
               <h3 className="font-heading font-extrabold text-xl text-slate-900">
                 Get Guaranteed Scrap Value
               </h3>
-              <p className="text-xs text-slate-600 mt-0.5 font-normal">
+              <p className="text-xs text-slate-800 mt-0.5 font-normal">
                 Enter your vehicle registration to pull current RTO status and maximum scrap payout.
               </p>
             </div>
@@ -141,7 +141,7 @@ export default function InstantQuoteModal({
                 </button>
               </div>
 
-              <div className="flex items-center justify-center gap-1.5 text-[11px] text-slate-500 pt-1">
+              <div className="flex items-center justify-center gap-1.5 text-[11px] text-slate-700 pt-1">
                 <Lock className="w-3 h-3 text-emerald-600" />
                 <span>100% Privacy Protected &bull; Zero Spam Guarantee</span>
               </div>

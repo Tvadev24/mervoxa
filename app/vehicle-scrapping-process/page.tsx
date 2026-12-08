@@ -109,7 +109,7 @@ export default function ProcessPage() {
                 5-Step transparent vehicle{' '}
                 <span className="text-[#10b981]">scrapping journey</span>.
               </h1>
-              <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+              <p className="mt-4 text-sm sm:text-base text-slate-800 leading-relaxed font-normal">
                 Every step from your doorstep handover to final VAHAN deregistration is recorded,
                 digitally verified, and backed by statutory Form 2B legal immunity under MoRTH MV Rules 2021.
               </p>
@@ -183,7 +183,7 @@ export default function ProcessPage() {
                       {st.title}
                     </h2>
 
-                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+                    <p className="text-xs sm:text-sm text-slate-800 leading-relaxed font-normal">
                       {st.description}
                     </p>
 

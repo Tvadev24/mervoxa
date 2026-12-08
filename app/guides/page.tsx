@@ -109,7 +109,7 @@ export default function GuidesPage() {
                 Vehicle scrappage guides &amp;{' '}
                 <span className="text-[#10b981]">statutory policies</span>.
               </h1>
-              <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+              <p className="mt-4 text-sm sm:text-base text-slate-800 leading-relaxed font-normal">
                 In-depth legal guides authored by our transport advocates and RTO specialists to help you navigate
                 NGT bans, lost RC scrapping, 25% road tax rebates, and complete criminal liability protection.
               </p>
@@ -172,7 +172,7 @@ export default function GuidesPage() {
                     {g.title}
                   </h2>
 
-                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+                  <p className="text-xs sm:text-sm text-slate-800 leading-relaxed font-normal">
                     {g.summary}
                   </p>
 

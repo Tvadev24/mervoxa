@@ -59,7 +59,7 @@ export default function Logo({
           </div>
           <span
             className={`text-[9px] sm:text-[10px] tracking-[0.22em] uppercase font-bold mt-1 ${
-              lightText ? 'text-emerald-400' : 'text-slate-600'
+              lightText ? 'text-emerald-400' : 'text-slate-800'
             }`}
           >
             Ventures Private Limited

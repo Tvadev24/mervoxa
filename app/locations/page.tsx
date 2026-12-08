@@ -107,7 +107,7 @@ export default function LocationsPage() {
                 Our registered RVSF yards &amp;{' '}
                 <span className="text-[#10b981]">doorstep collection hubs</span>.
               </h1>
-              <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+              <p className="mt-4 text-sm sm:text-base text-slate-800 leading-relaxed font-normal">
                 Operating a verified network of Registered Vehicle Scrapping Facilities (RVSFs) with dedicated
                 GPS-tracked hydraulic flatbed tow fleets across Maharashtra (Mumbai &amp; Pune), Delhi NCR, Uttar Pradesh, Haryana, Rajasthan, Uttarakhand, and Karnataka.
               </p>
@@ -168,14 +168,14 @@ export default function LocationsPage() {
                       {hub.city}
                     </h2>
 
-                    <p className="text-xs text-slate-600 leading-relaxed font-normal">
+                    <p className="text-xs text-slate-800 leading-relaxed font-normal">
                       {hub.address}
                     </p>
 
                     <div className="pt-2 border-t border-slate-100 space-y-2 text-xs">
                       <div>
                         <span className="font-semibold text-slate-900">Coverage: </span>
-                        <span className="text-slate-600">{hub.coverage}</span>
+                        <span className="text-slate-800">{hub.coverage}</span>
                       </div>
                       <div className="flex items-center gap-2 text-emerald-700 font-semibold">
                         <Clock className="w-3.5 h-3.5 flex-shrink-0" />

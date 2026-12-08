@@ -55,7 +55,7 @@ export default function LegalIndemnityRisk() {
           <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight">
             The hidden legal dangers of unauthorised scrap dealers.
           </h2>
-          <p className="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+          <p className="mt-3 text-slate-800 text-sm sm:text-base leading-relaxed">
             In India, selling an old car to an informal kabadiwala does not cancel your RC. If that chassis or engine
             is used in illegal activities, the law holds the registered owner accountable.
           </p>

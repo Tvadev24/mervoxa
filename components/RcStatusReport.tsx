@@ -152,8 +152,8 @@ export default function RcStatusReport({
           </div>
 
           {/* Sample quick-test numbers */}
-          <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
-            <span className="font-semibold text-slate-600">Try sample number:</span>
+          <div className="flex flex-wrap items-center gap-2 text-xs text-slate-700">
+            <span className="font-semibold text-slate-800">Try sample number:</span>
             {SAMPLE_PLATES.map((plate) => (
               <button
                 key={plate}
@@ -182,7 +182,7 @@ export default function RcStatusReport({
           <div className="font-heading font-bold text-base text-slate-900">
             Retrieving Vehicle Registration &amp; Statutory Paper Status...
           </div>
-          <p className="text-xs text-slate-500">
+          <p className="text-xs text-slate-700">
             Checking RC validity, Fitness, Insurance, PUCC, Road Tax, and Hypothecation records.
           </p>
         </div>
@@ -286,7 +286,7 @@ export default function RcStatusReport({
                   <ShieldCheck className="w-3.5 h-3.5 text-emerald-700" />
                   <span>{record.scrappingEligibility.badge}</span>
                 </div>
-                <p className="text-xs text-slate-600 leading-relaxed">
+                <p className="text-xs text-slate-800 leading-relaxed">
                   {record.scrappingEligibility.reason}
                 </p>
                 <div className="text-xs font-bold text-emerald-800 bg-emerald-50 border border-emerald-200 rounded-lg px-3 py-2">
@@ -334,7 +334,7 @@ export default function RcStatusReport({
                     tone={record.rcStatus === 'ACTIVE' ? 'good' : 'bad'}
                   />
                 </div>
-                <div className="text-xs text-slate-600 space-y-1">
+                <div className="text-xs text-slate-800 space-y-1">
                   <div>
                     <strong>Valid Upto:</strong> {record.rcValidUpto}
                   </div>
@@ -356,7 +356,7 @@ export default function RcStatusReport({
                     tone={record.fitnessStatus === 'VALID' ? 'good' : 'bad'}
                   />
                 </div>
-                <div className="text-xs text-slate-600 space-y-1">
+                <div className="text-xs text-slate-800 space-y-1">
                   <div>
                     <strong>Fitness Upto:</strong> {record.fitnessValidUpto}
                   </div>
@@ -378,7 +378,7 @@ export default function RcStatusReport({
                     tone={record.insuranceStatus === 'ACTIVE' ? 'good' : 'bad'}
                   />
                 </div>
-                <div className="text-xs text-slate-600 space-y-1">
+                <div className="text-xs text-slate-800 space-y-1">
                   <div className="truncate">
                     <strong>Insurer:</strong> {record.insuranceCompany}
                   </div>
@@ -400,7 +400,7 @@ export default function RcStatusReport({
                     tone={record.puccStatus === 'VALID' ? 'good' : 'bad'}
                   />
                 </div>
-                <div className="text-xs text-slate-600 space-y-1">
+                <div className="text-xs text-slate-800 space-y-1">
                   <div>
                     <strong>PUCC No:</strong> <span className="font-mono">{record.puccNumber}</span>
                   </div>
@@ -422,7 +422,7 @@ export default function RcStatusReport({
                     tone={record.roadTaxStatus === 'DUE' ? 'warn' : 'good'}
                   />
                 </div>
-                <div className="text-xs text-slate-600 space-y-1">
+                <div className="text-xs text-slate-800 space-y-1">
                   <div>
                     <strong>Tax Paid Upto:</strong> {record.roadTaxPaidUpto}
                   </div>
@@ -444,7 +444,7 @@ export default function RcStatusReport({
                     tone={record.hypothecationStatus === 'NONE' ? 'good' : 'warn'}
                   />
                 </div>
-                <div className="text-xs text-slate-600 space-y-1">
+                <div className="text-xs text-slate-800 space-y-1">
                   <div className="truncate">
                     <strong>Financier:</strong> {record.financierName}
                   </div>
@@ -479,7 +479,7 @@ export default function RcStatusReport({
                     />
                   </div>
                 </div>
-                <p className="text-xs text-slate-600 leading-relaxed">
+                <p className="text-xs text-slate-800 leading-relaxed">
                   {record.pendingChallans > 0
                     ? 'Pending traffic e-challans detected. Mervoxa’s RTO desk helps settle virtual court challans prior to VAHAN de-registration.'
                     : 'No theft/blacklist hold recorded. Vehicle is clear for Form 2B doorstep transfer, upfront IMPS payout, and instant CoD generation.'}

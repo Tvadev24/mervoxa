@@ -135,7 +135,7 @@ export default function CircularEconomySection() {
           <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight">
             Your old car doesn’t disappear. It builds a cleaner India.
           </h2>
-          <p className="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+          <p className="mt-3 text-slate-800 text-sm sm:text-base leading-relaxed">
             By recycling an unfit vehicle through an authorized RVSF instead of an unregulated scrapyard,
             you eradicate harmful tailpipe emissions and channel tons of clean industrial steel back into the economy.
           </p>
@@ -159,7 +159,7 @@ export default function CircularEconomySection() {
                 <h3 className="font-heading font-bold text-base text-slate-900 mb-2 transition-colors duration-300 group-hover:text-emerald-700">
                   {step.title}
                 </h3>
-                <p className="text-xs text-slate-600 leading-relaxed">
+                <p className="text-xs text-slate-800 leading-relaxed">
                   {step.description}
                 </p>
               </div>

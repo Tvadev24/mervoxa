@@ -53,7 +53,7 @@ export default function TraceabilityBar() {
                 <h3 className="font-heading font-extrabold text-base sm:text-lg text-slate-900 leading-snug">
                   Traceability Checkpoints that protect you.
                 </h3>
-                <p className="text-xs text-slate-500 leading-relaxed font-normal">
+                <p className="text-xs text-slate-800 leading-relaxed font-normal">
                   From doorstep handover to final VAHAN disposal details, every official milestone is verified, documented, and permanently registered so you never receive an unexpected RTO notice or police inquiry.
                 </p>
               </div>

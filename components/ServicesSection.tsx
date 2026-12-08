@@ -67,7 +67,7 @@ export default function ServicesSection({ onSelectService }: ServicesProps) {
           <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900 tracking-tight mb-2 uppercase">
             Our Services
           </h2>
-          <p className="text-xs sm:text-sm text-slate-500 font-medium">
+          <p className="text-xs sm:text-sm text-slate-800 font-medium">
             Comprehensive vehicle scrappage and recycling services
           </p>
         </MotionReveal>
@@ -95,7 +95,7 @@ export default function ServicesSection({ onSelectService }: ServicesProps) {
                   <h3 className="font-heading font-extrabold text-sm sm:text-base text-slate-900 mb-1 group-hover:text-emerald-700 transition-colors leading-snug">
                     {card.title}
                   </h3>
-                  <p className="text-xs text-slate-500 leading-relaxed font-normal">
+                  <p className="text-xs text-slate-800 leading-relaxed font-normal">
                     {card.description}
                   </p>
                 </div>
@@ -180,7 +180,7 @@ export default function ServicesSection({ onSelectService }: ServicesProps) {
                     </div>
                   </div>
                   <div className="p-4 flex items-center justify-between gap-2 bg-white">
-                    <p className="text-xs text-slate-600 leading-relaxed line-clamp-2">
+                    <p className="text-xs text-slate-800 leading-relaxed line-clamp-2">
                       {cat.desc}
                     </p>
                     <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 flex-shrink-0 transition-colors" />

@@ -81,7 +81,7 @@ export default function QuoteFormSection() {
                 <h3 className="font-heading font-extrabold text-2xl text-slate-900">
                   Request Registered Successfully!
                 </h3>
-                <p className="text-slate-600 text-sm max-w-lg mx-auto leading-relaxed">
+                <p className="text-slate-800 text-sm max-w-lg mx-auto leading-relaxed">
                   Thank you, <strong className="text-slate-900">{formData.fullName || 'Vehicle Owner'}</strong>.
                   Our RTO Officer has initiated the VAHAN check for registration{' '}
                   <span className="font-mono text-emerald-700 font-bold">{formData.regNumber}</span>.
@@ -108,7 +108,7 @@ export default function QuoteFormSection() {
                   <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900 tracking-tight">
                     Schedule free doorstep inspection &amp; instant payout.
                   </h2>
-                  <p className="mt-2 text-xs sm:text-sm text-slate-600">
+                  <p className="mt-2 text-xs sm:text-sm text-slate-800">
                     Zero advance fees &bull; 100% IMPS payment prior to pickup &bull; Immediate Form 2B legal handover
                   </p>
                 </div>
@@ -198,7 +198,7 @@ export default function QuoteFormSection() {
                 </div>
 
                 {/* Assurance row */}
-                <div className="pt-1.5 flex flex-wrap items-center justify-between text-xs text-slate-500 gap-2">
+                <div className="pt-1.5 flex flex-wrap items-center justify-between text-xs text-slate-700 gap-2">
                   <span className="flex items-center gap-1.5">
                     <Lock className="w-3.5 h-3.5 text-emerald-600" />
                     Encrypted submission. Your details are never shared with third parties.

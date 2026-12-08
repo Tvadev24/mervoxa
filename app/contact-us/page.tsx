@@ -52,7 +52,7 @@ export default function ContactUsPage() {
                 Contact our vehicle scrapping &amp;{' '}
                 <span className="text-[#10b981]">RTO desk</span>.
               </h1>
-              <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+              <p className="mt-4 text-sm sm:text-base text-slate-800 leading-relaxed font-normal">
                 Book free doorstep flatbed recovery, inquire about lost RC scrappage, or consult our legal officers
                 regarding VAHAN Certificate of Deposit (CoD) and 25% road tax rebates.
               </p>
@@ -184,7 +184,7 @@ export default function ContactUsPage() {
                   <h2 className="font-heading font-extrabold text-xl sm:text-2xl text-slate-900">
                     Schedule Doorstep Pickup &amp; Valuation
                   </h2>
-                  <p className="text-xs sm:text-sm text-slate-600 mt-1 font-normal">
+                  <p className="text-xs sm:text-sm text-slate-800 mt-1 font-normal">
                     Fill out the form below. An authorized officer will call you back within 15 minutes.
                   </p>
                 </div>

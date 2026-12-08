@@ -46,7 +46,7 @@ function RcStatusContent() {
                 Check vehicle <span className="text-[#059669]">RC &amp; all paper status</span> online.
               </h1>
 
-              <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-normal max-w-2xl">
+              <p className="mt-4 text-sm sm:text-base text-slate-800 leading-relaxed font-normal max-w-2xl">
                 Enter your car, bike, or commercial vehicle registration number to inspect RC validity, Fitness (FC),
                 Insurance, PUCC, Road Tax, Bank Hypothecation, e-Challan clearance, and MoRTH scrappage eligibility.
               </p>
@@ -109,7 +109,7 @@ function RcStatusContent() {
             <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900">
               Why Check Vehicle Papers Before Scrapping?
             </h2>
-            <p className="mt-2 text-xs sm:text-sm text-slate-600">
+            <p className="mt-2 text-xs sm:text-sm text-slate-800">
               Clearing small RTO flags beforehand guarantees same-day Certificate of Deposit (CoD) issuance and zero payout delays.
             </p>
           </div>
@@ -137,7 +137,7 @@ function RcStatusContent() {
                   <ShieldCheck className="w-5 h-5" />
                 </div>
                 <h3 className="font-heading font-bold text-base text-slate-900">{item.title}</h3>
-                <p className="text-xs text-slate-600 leading-relaxed">{item.desc}</p>
+                <p className="text-xs text-slate-800 leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>

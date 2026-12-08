@@ -145,7 +145,7 @@ export default function DualFeatureSection({
                   </h3>
 
                   {/* Description */}
-                  <p className="text-xs sm:text-[13px] text-slate-600 leading-relaxed font-normal">
+                  <p className="text-xs sm:text-[13px] text-slate-800 leading-relaxed font-normal">
                     At Mervoxa, we are committed to building a cleaner, greener India by promoting responsible vehicle recycling. Our RVSF network ensures a seamless, transparent and legally compliant scrapping process.
                   </p>
                 </div>

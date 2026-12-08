@@ -126,7 +126,7 @@ export default function AboutUsPage() {
                 About <span className="text-[#059669]">Mervoxa</span>: Transforming Vehicle Recycling Across India.
               </h1>
 
-              <p className="mt-5 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+              <p className="mt-5 text-sm sm:text-base text-slate-800 leading-relaxed font-normal">
                 Mervoxa Ventures Private Limited is a modern vehicle recycling and scrappage platform backed by its prominent parent companies{' '}
                 <strong className="text-slate-900 font-semibold">EagleBulls Realty Pvt Ltd</strong> and{' '}
                 <strong className="text-slate-900 font-semibold">J S Enterprises</strong>. 
@@ -238,7 +238,7 @@ export default function AboutUsPage() {
                 Building India’s Most Reliable Automotive Scrappage &amp; Resource Recovery Network.
               </h2>
 
-              <p className="text-sm text-slate-600 leading-relaxed font-normal">
+              <p className="text-sm text-slate-800 leading-relaxed font-normal">
                 Under the Indian Motor Vehicles Act and National Green Tribunal (NGT) mandates, private petrol vehicles 
                 older than 15 years and diesel vehicles older than 10 years are legally deemed unfit for public roads. 
                 However, millions of vehicle owners face severe risks when turning to unorganized local scrapyards 
@@ -246,7 +246,7 @@ export default function AboutUsPage() {
                 the original RC is never deregistered.
               </p>
 
-              <p className="text-sm text-slate-600 leading-relaxed font-normal">
+              <p className="text-sm text-slate-800 leading-relaxed font-normal">
                 <strong>MERVOXA VENTURES PRIVATE LIMITED</strong> operates under the visionary backing and industrial leadership of its parent companies, <strong>EagleBulls Realty Pvt Ltd</strong> and <strong>J S Enterprises</strong>. We facilitate certified vehicle recycling, end-to-end legal de-registration, and resource recovery under the{' '}
                 <strong>Ministry of Road Transport and Highways (MoRTH) Motor Vehicles Rules 2021</strong>.
               </p>
@@ -268,7 +268,7 @@ export default function AboutUsPage() {
 
               {/* Parent Companies Showcase Block */}
               <div className="pt-5 border-t border-slate-200">
-                <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500 mb-3">
+                <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-700 mb-3">
                   Parent Companies &amp; Corporate Heritage
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
@@ -283,7 +283,7 @@ export default function AboutUsPage() {
                       <div className="font-heading font-extrabold text-sm text-slate-900 mt-0.5">
                         EagleBulls Realty Pvt Ltd
                       </div>
-                      <div className="text-[11px] text-slate-600 mt-1 leading-relaxed">
+                      <div className="text-[11px] text-slate-800 mt-1 leading-relaxed">
                         Anchor parent organization providing strategic corporate governance, land infrastructure, and enterprise stability.
                       </div>
                     </div>
@@ -300,7 +300,7 @@ export default function AboutUsPage() {
                       <div className="font-heading font-extrabold text-sm text-slate-900 mt-0.5">
                         J S Enterprises
                       </div>
-                      <div className="text-[11px] text-slate-600 mt-1 leading-relaxed">
+                      <div className="text-[11px] text-slate-800 mt-1 leading-relaxed">
                         Industry parent enterprise powering nationwide supply chain networks, material logistics, and operational execution.
                       </div>
                     </div>
@@ -336,7 +336,7 @@ export default function AboutUsPage() {
             <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight">
               Our Vision &amp; Mission
             </h2>
-            <p className="mt-3 text-xs sm:text-sm text-slate-600 leading-relaxed">
+            <p className="mt-3 text-xs sm:text-sm text-slate-800 leading-relaxed">
               Driving sustainable industrial circularity while ensuring total legal peace of mind for every citizen.
             </p>
           </div>
@@ -366,7 +366,7 @@ export default function AboutUsPage() {
                   circular economy for future generations.
                 </p>
 
-                <div className="pt-4 border-t border-slate-100 space-y-2.5 text-xs text-slate-600">
+                <div className="pt-4 border-t border-slate-100 space-y-2.5 text-xs text-slate-800">
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0" />
                     <span>Nationwide Pan-India collection &amp; dismantling coverage</span>
@@ -451,7 +451,7 @@ export default function AboutUsPage() {
             <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight">
               Why Choose Mervoxa Over Local Scrapyards?
             </h2>
-            <p className="mt-3 text-xs sm:text-sm text-slate-600 leading-relaxed">
+            <p className="mt-3 text-xs sm:text-sm text-slate-800 leading-relaxed">
               Understand why thousands of vehicle owners, corporate fleets, and institutions trust Mervoxa over unauthorized scrapyards.
             </p>
           </div>
@@ -462,7 +462,7 @@ export default function AboutUsPage() {
               <table className="w-full text-left border-collapse min-w-[640px]">
                 <thead>
                   <tr className="border-b border-slate-200 bg-slate-50">
-                    <th className="py-4 px-6 text-xs font-bold text-slate-500 uppercase tracking-wider w-1/4">
+                    <th className="py-4 px-6 text-xs font-bold text-slate-700 uppercase tracking-wider w-1/4">
                       Key Parameter
                     </th>
                     <th className="py-4 px-6 text-xs font-bold text-emerald-800 bg-emerald-50/70 uppercase tracking-wider w-3/8">
@@ -511,7 +511,7 @@ export default function AboutUsPage() {
                 <FileCheck2 className="w-5 h-5" />
               </div>
               <h4 className="font-heading font-bold text-slate-900 text-sm">Form 2B Legal Indemnity</h4>
-              <p className="text-xs text-slate-600 leading-relaxed">
+              <p className="text-xs text-slate-800 leading-relaxed">
                 Zero post-handover liability. The law treats vehicle transfer as absolute the moment it is loaded.
               </p>
             </div>
@@ -521,7 +521,7 @@ export default function AboutUsPage() {
                 <Banknote className="w-5 h-5" />
               </div>
               <h4 className="font-heading font-bold text-slate-900 text-sm">Guaranteed Bank Payout</h4>
-              <p className="text-xs text-slate-600 leading-relaxed">
+              <p className="text-xs text-slate-800 leading-relaxed">
                 Direct IMPS/NEFT transfer directly to your account. No cash uncertainties, no bargaining tricks.
               </p>
             </div>
@@ -531,7 +531,7 @@ export default function AboutUsPage() {
                 <Truck className="w-5 h-5" />
               </div>
               <h4 className="font-heading font-bold text-slate-900 text-sm">Free Doorstep Towing</h4>
-              <p className="text-xs text-slate-600 leading-relaxed">
+              <p className="text-xs text-slate-800 leading-relaxed">
                 Modern hydraulic flatbed trucks pick up your vehicle from your parking slot across all operational hubs.
               </p>
             </div>
@@ -541,7 +541,7 @@ export default function AboutUsPage() {
                 <Award className="w-5 h-5" />
               </div>
               <h4 className="font-heading font-bold text-slate-900 text-sm">25% Road Tax Rebate</h4>
-              <p className="text-xs text-slate-600 leading-relaxed">
+              <p className="text-xs text-slate-800 leading-relaxed">
                 Use your official Certificate of Deposit (CoD) to claim up to 25% discount on road tax for your next new car.
               </p>
             </div>
@@ -563,7 +563,7 @@ export default function AboutUsPage() {
             <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight">
               Our Core Values
             </h2>
-            <p className="mt-3 text-xs sm:text-sm text-slate-600 leading-relaxed">
+            <p className="mt-3 text-xs sm:text-sm text-slate-800 leading-relaxed">
               Every process at Mervoxa is governed by six fundamental commitments to legal compliance, client transparency, and eco-sustainability.
             </p>
           </div>
@@ -585,7 +585,7 @@ export default function AboutUsPage() {
                       {val.title}
                     </h3>
 
-                    <p className="text-xs sm:text-[13px] text-slate-600 leading-relaxed font-normal">
+                    <p className="text-xs sm:text-[13px] text-slate-800 leading-relaxed font-normal">
                       {val.description}
                     </p>
                   </div>
@@ -614,7 +614,7 @@ export default function AboutUsPage() {
             <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight">
               Inside Our Recycling Yards &amp; Logistics Fleet
             </h2>
-            <p className="mt-3 text-xs sm:text-sm text-slate-600 leading-relaxed">
+            <p className="mt-3 text-xs sm:text-sm text-slate-800 leading-relaxed">
               From GPS-monitored doorstep pickup carriers to CPCB-certified hermetic depollution bays and green steel recovery.
             </p>
           </div>
@@ -667,7 +667,7 @@ export default function AboutUsPage() {
                   <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">
                     {item.title}
                   </h3>
-                  <p className="text-xs text-slate-600 leading-relaxed">
+                  <p className="text-xs text-slate-800 leading-relaxed">
                     {item.desc}
                   </p>
                 </div>

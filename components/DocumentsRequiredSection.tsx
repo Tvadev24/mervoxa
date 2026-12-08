@@ -130,7 +130,7 @@ export default function DocumentsRequiredSection() {
             Keep these ready. We handle the rest.
           </h2>
 
-          <p className="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+          <p className="mt-3 text-slate-800 text-sm sm:text-base leading-relaxed">
             Scrapping a vehicle under MoRTH MV Rules 2021 needs far less paperwork than most owners
             expect. Here is the complete list &mdash; our RTO desk files everything else on your behalf.
           </p>
@@ -172,7 +172,7 @@ export default function DocumentsRequiredSection() {
                 <h3 className="font-heading font-extrabold text-base sm:text-[17px] text-slate-900 leading-snug mb-2 group-hover:text-emerald-700 transition-colors motion-reduce:transition-none">
                   {doc.title}
                 </h3>
-                <p className="text-[13px] text-slate-600 leading-relaxed">{doc.note}</p>
+                <p className="text-[13px] text-slate-800 leading-relaxed">{doc.note}</p>
 
                 {/* bottom accent bar, widens on hover */}
                 <span

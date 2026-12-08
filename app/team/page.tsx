@@ -91,7 +91,7 @@ export default function TeamPage() {
                 The experts safeguarding your vehicle’s{' '}
                 <span className="text-[#10b981]">legal closure</span>.
               </h1>
-              <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+              <p className="mt-4 text-sm sm:text-base text-slate-800 leading-relaxed font-normal">
                 Meet the leadership, automotive engineers, legal advocates, and logistics professionals
                 ensuring 100% statutory compliance, zero liability, and transparent bank payouts at Mervoxa.
               </p>
@@ -156,11 +156,11 @@ export default function TeamPage() {
                     <div className="text-xs font-bold text-emerald-700 mb-1">
                       {member.role}
                     </div>
-                    <div className="text-[11px] font-semibold text-slate-500 mb-3 flex items-center gap-1.5">
+                    <div className="text-[11px] font-semibold text-slate-700 mb-3 flex items-center gap-1.5">
                       <Briefcase className="w-3.5 h-3.5 text-slate-400" />
                       <span>{member.experience}</span>
                     </div>
-                    <p className="text-xs text-slate-600 leading-relaxed font-normal">
+                    <p className="text-xs text-slate-800 leading-relaxed font-normal">
                       {member.bio}
                     </p>
                   </div>
@@ -172,7 +172,7 @@ export default function TeamPage() {
                     </span>
                     <a
                       href="tel:+919873528080"
-                      className="text-slate-600 hover:text-emerald-700 font-bold transition-colors"
+                      className="text-slate-800 hover:text-emerald-700 font-bold transition-colors"
                     >
                       Desk Support &rarr;
                     </a>

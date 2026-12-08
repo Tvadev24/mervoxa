@@ -39,7 +39,7 @@ export default function CalculatorPage() {
                 Scrap value &amp; road tax rebate{' '}
                 <span className="text-[#10b981]">calculator</span>.
               </h1>
-              <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+              <p className="mt-4 text-sm sm:text-base text-slate-800 leading-relaxed font-normal">
                 Estimate your guaranteed scrap payout based on live automotive steel index rates, plus the official
                 25% state road tax concession unlocked via the Certificate of Deposit (CoD).
               </p>
@@ -151,7 +151,7 @@ export default function CalculatorPage() {
             <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900">
               How state governments calculate your 25% motor tax concession.
             </h2>
-            <p className="mt-2 text-slate-600 text-xs sm:text-sm">
+            <p className="mt-2 text-slate-800 text-xs sm:text-sm">
               Under the MoRTH Scrappage Policy, state transport departments extend concessions on the One-Time Motor Vehicle Tax
               payable when registering a newly purchased car against an authorized CoD.
             </p>
@@ -163,7 +163,7 @@ export default function CalculatorPage() {
                 DELHI &bull; NCR
               </div>
               <h3 className="font-heading font-bold text-lg text-slate-900 mb-2">Delhi NCT &amp; Gurgaon</h3>
-              <p className="text-xs text-slate-600 leading-relaxed mb-4 font-normal">
+              <p className="text-xs text-slate-800 leading-relaxed mb-4 font-normal">
                 Delhi Transport Department offers up to a 25% concession on road tax for private non-transport vehicles,
                 plus a waiver of the new registration certificate fee.
               </p>
@@ -177,7 +177,7 @@ export default function CalculatorPage() {
                 UTTAR PRADESH
               </div>
               <h3 className="font-heading font-bold text-lg text-slate-900 mb-2">Noida, Lucknow &amp; Meerut</h3>
-              <p className="text-xs text-slate-600 leading-relaxed mb-4 font-normal">
+              <p className="text-xs text-slate-800 leading-relaxed mb-4 font-normal">
                 Under the UP Motor Vehicles Taxation Act amendments, producing a valid VAHAN CoD entitles buyers to
                 a 25% road tax rebate (15% for commercial fleets).
               </p>
@@ -191,7 +191,7 @@ export default function CalculatorPage() {
                 HARYANA &bull; RAJASTHAN
               </div>
               <h3 className="font-heading font-bold text-lg text-slate-900 mb-2">Faridabad, Jaipur &amp; Alwar</h3>
-              <p className="text-xs text-slate-600 leading-relaxed mb-4 font-normal">
+              <p className="text-xs text-slate-800 leading-relaxed mb-4 font-normal">
                 Haryana and Rajasthan transport authorities extend road tax rebate along with zero inspection fees at
                 Automated Testing Stations (ATS) for replacement vehicles.
               </p>

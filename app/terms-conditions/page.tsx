@@ -13,7 +13,7 @@ export default function TermsConditionsPage() {
         <h1 className="font-heading font-extrabold text-3xl sm:text-4xl text-slate-900">
           Terms &amp; Conditions
         </h1>
-        <p className="text-xs text-slate-500">Last Updated: November 2026</p>
+        <p className="text-xs text-slate-700">Last Updated: November 2026</p>
         <div className="prose prose-slate max-w-none text-xs sm:text-sm leading-relaxed space-y-4 text-slate-700">
           <p>
             These Terms &amp; Conditions govern the vehicle inspection, evaluation, towing, handover, and scrapping services

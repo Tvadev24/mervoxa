@@ -173,7 +173,7 @@ export default function LocationSelect({
       </div>
 
       {loading && (
-        <p className="flex items-center gap-1.5 text-[11px] text-slate-500">
+        <p className="flex items-center gap-1.5 text-[11px] text-slate-700">
           <Loader2 className="w-3 h-3 animate-spin" />
           Loading all Indian states, districts &amp; cities…
         </p>

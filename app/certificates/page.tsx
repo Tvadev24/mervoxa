@@ -39,7 +39,7 @@ export default function CertificatesPage() {
                 Certificate of Deposit (CoD) &amp;{' '}
                 <span className="text-[#10b981]">Vehicle Scrapping (CVS)</span>.
               </h1>
-              <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+              <p className="mt-4 text-sm sm:text-base text-slate-800 leading-relaxed font-normal">
                 Understand the two critical statutory instruments generated under the Motor Vehicles (RVSF) Rules 2021.
                 Each certificate is cryptographically secured, logged on the Parivahan VAHAN 4.0 database, and verifiable via dynamic QR code.
               </p>
@@ -94,7 +94,7 @@ export default function CertificatesPage() {
             <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900">
               How Every CoD &amp; CVS Is Verified On-Ground
             </h2>
-            <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
+            <p className="mt-2 text-xs sm:text-sm text-slate-800 leading-relaxed">
               Every certificate issued on Parivahan is backed by geo-tagged doorstep inspection, sealed depollution, and video-logged chassis shearing.
             </p>
           </div>
@@ -141,7 +141,7 @@ export default function CertificatesPage() {
                   <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">
                     {item.title}
                   </h3>
-                  <p className="text-xs text-slate-600 leading-relaxed">
+                  <p className="text-xs text-slate-800 leading-relaxed">
                     {item.desc}
                   </p>
                 </div>
@@ -165,7 +165,7 @@ export default function CertificatesPage() {
               <h3 className="font-heading font-bold text-base text-slate-900 mb-2">
                 Can I sell my Certificate of Deposit (CoD) to another person?
               </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+              <p className="text-xs sm:text-sm text-slate-800 leading-relaxed font-normal">
                 Yes! Under the Central Motor Vehicles Rules, the Certificate of Deposit (CoD) is an electronically tradeable instrument.
                 If you scrap an old car but do not wish to buy a new car yourself, you can legally transfer or sell your CoD voucher to anyone
                 purchasing a new vehicle who wants to claim the 25% road tax discount. Mervoxa helps you monetize your CoD directly.
@@ -176,7 +176,7 @@ export default function CertificatesPage() {
               <h3 className="font-heading font-bold text-base text-slate-900 mb-2">
                 How do I verify the authenticity of a Mervoxa CoD or CVS?
               </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+              <p className="text-xs sm:text-sm text-slate-800 leading-relaxed font-normal">
                 Every certificate issued by Mervoxa includes an encrypted Government Parivahan QR code and our statutory RVSF license number.
                 Scanning the QR code opens the live verification page on <span className="font-mono text-emerald-700 font-bold">parivahan.gov.in</span>,
                 confirming that the certificate was digitally signed and logged by an authorized facility.
@@ -187,7 +187,7 @@ export default function CertificatesPage() {
               <h3 className="font-heading font-bold text-base text-slate-900 mb-2">
                 What is the timeline between receiving CoD and CVS?
               </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+              <p className="text-xs sm:text-sm text-slate-800 leading-relaxed font-normal">
                 The <strong>Certificate of Deposit (CoD)</strong> is issued on <strong>Day 1</strong> upon vehicle handover.
                 The <strong>Certificate of Vehicle Scrapping (CVS)</strong> is generated typically within <strong>15 to 30 days</strong>,
                 following complete mechanical depollution, fluid evacuation, and the physical cutting of the structural chassis frame under CCTV.

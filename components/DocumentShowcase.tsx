@@ -23,7 +23,7 @@ export default function DocumentShowcase() {
           <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight">
             Two documents. Two distinct legal protections.
           </h2>
-          <p className="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+          <p className="mt-3 text-slate-800 text-sm sm:text-base leading-relaxed">
             One proves we received your vehicle and transfers all liability. The other proves it no
             longer exists on the Indian National Transport Register (VAHAN).
           </p>
@@ -38,7 +38,7 @@ export default function DocumentShowcase() {
               className={`px-4 py-2 rounded text-xs sm:text-sm font-bold transition-colors cursor-pointer border ${
                 activeDoc === 'cod'
                   ? 'bg-emerald-600 border-emerald-600 text-white'
-                  : 'bg-white border-transparent text-slate-600 hover:text-slate-900'
+                  : 'bg-white border-transparent text-slate-800 hover:text-slate-900'
               }`}
             >
               Certificate of Deposit (CoD)
@@ -49,7 +49,7 @@ export default function DocumentShowcase() {
               className={`px-4 py-2 rounded text-xs sm:text-sm font-bold transition-colors cursor-pointer border ${
                 activeDoc === 'cvs'
                   ? 'bg-emerald-600 border-emerald-600 text-white'
-                  : 'bg-white border-transparent text-slate-600 hover:text-slate-900'
+                  : 'bg-white border-transparent text-slate-800 hover:text-slate-900'
               }`}
             >
               Certificate of Vehicle Scrapping (CVS)
@@ -69,7 +69,7 @@ export default function DocumentShowcase() {
                 <h3 className="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900">
                   Certificate of Deposit (CoD)
                 </h3>
-                <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+                <p className="text-slate-800 text-sm sm:text-base leading-relaxed">
                   Issued immediately once your vehicle is handed over to our verified pickup crew.
                   This is the official government document required to unlock cash savings on your next new car.
                 </p>
@@ -79,7 +79,7 @@ export default function DocumentShowcase() {
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                     <div>
                       <div className="text-xs font-bold text-slate-900">Up to 25% State Motor Tax Discount</div>
-                      <div className="text-xs text-slate-600">
+                      <div className="text-xs text-slate-800">
                         Presents direct rebate on registration of a new personal vehicle (15% for commercial).
                       </div>
                     </div>
@@ -89,7 +89,7 @@ export default function DocumentShowcase() {
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                     <div>
                       <div className="text-xs font-bold text-slate-900">Waiver of New Registration Fee</div>
-                      <div className="text-xs text-slate-600">
+                      <div className="text-xs text-slate-800">
                         RTO completely waives the mandatory registration charges for the newly purchased car.
                       </div>
                     </div>
@@ -99,7 +99,7 @@ export default function DocumentShowcase() {
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                     <div>
                       <div className="text-xs font-bold text-slate-900">Legally Tradeable Instrument</div>
-                      <div className="text-xs text-slate-600">
+                      <div className="text-xs text-slate-800">
                         Not planning to buy a new car right now? You can legally sell your CoD voucher to any other buyer on the VAHAN portal!
                       </div>
                     </div>
@@ -114,7 +114,7 @@ export default function DocumentShowcase() {
                 <h3 className="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900">
                   Certificate of Vehicle Scrapping (CVS)
                 </h3>
-                <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+                <p className="text-slate-800 text-sm sm:text-base leading-relaxed">
                   Issued following comprehensive depollution and physical chassis destruction at the
                   registered facility. This permanently erases the vehicle in RTO records under Section 55 of the Motor Vehicles Act.
                 </p>
@@ -124,7 +124,7 @@ export default function DocumentShowcase() {
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                     <div>
                       <div className="text-xs font-bold text-slate-900">Permanent VAHAN De-Registration</div>
-                      <div className="text-xs text-slate-600">
+                      <div className="text-xs text-slate-800">
                         The vehicle registration status is marked as officially SCRAPPED in government records.
                       </div>
                     </div>
@@ -134,7 +134,7 @@ export default function DocumentShowcase() {
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                     <div>
                       <div className="text-xs font-bold text-slate-900">End of All Recurring Tax &amp; Fitness Liabilities</div>
-                      <div className="text-xs text-slate-600">
+                      <div className="text-xs text-slate-800">
                         Guarantees no future fines, road tax notices, green cess, or summons will ever be sent to you.
                       </div>
                     </div>
@@ -144,7 +144,7 @@ export default function DocumentShowcase() {
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                     <div>
                       <div className="text-xs font-bold text-slate-900">Proof of Physical Chassis Cut</div>
-                      <div className="text-xs text-slate-600">
+                      <div className="text-xs text-slate-800">
                         Backed by CCTV footage and high-resolution photo archives of the sliced vehicle chassis.
                       </div>
                     </div>
@@ -171,30 +171,30 @@ export default function DocumentShowcase() {
 
               {/* Certificate Mockup Body */}
               <div className="mt-4 space-y-3 text-slate-700">
-                <div className="flex justify-between text-[11px] text-slate-500">
+                <div className="flex justify-between text-[11px] text-slate-700">
                   <span>FACILITY REG NO: <strong className="text-slate-900">RVSF-DL-2022-004</strong></span>
                   <span>DATE: <strong className="text-slate-900">12-NOV-2026</strong></span>
                 </div>
 
                 <div className="p-3 bg-white rounded border border-slate-200 space-y-1.5 shadow-sm">
                   <div className="flex justify-between">
-                    <span className="text-slate-500">Vehicle Reg No:</span>
+                    <span className="text-slate-700">Vehicle Reg No:</span>
                     <span className="font-bold text-slate-900">DL 01 AB 4471</span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="text-slate-500">Chassis No:</span>
+                    <span className="text-slate-700">Chassis No:</span>
                     <span className="font-bold text-slate-700">MA3EJB41S00******</span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="text-slate-500">Engine No:</span>
+                    <span className="text-slate-700">Engine No:</span>
                     <span className="font-bold text-slate-700">K12MN764****</span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="text-slate-500">Class &amp; Make:</span>
+                    <span className="text-slate-700">Class &amp; Make:</span>
                     <span className="font-bold text-slate-700">LMV Passenger (Maruti Swift Dzire)</span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="text-slate-500">Registered Owner:</span>
+                    <span className="text-slate-700">Registered Owner:</span>
                     <span className="font-bold text-slate-900">SANJEEV SHARMA</span>
                   </div>
                 </div>
@@ -208,12 +208,12 @@ export default function DocumentShowcase() {
                 <div className="flex items-center justify-between pt-2">
                   <div className="flex items-center gap-2">
                     <QrCode className="w-10 h-10 text-emerald-700" />
-                    <div className="text-[9px] text-slate-500 leading-tight">
+                    <div className="text-[9px] text-slate-700 leading-tight">
                       <div>Scan to verify on</div>
                       <div className="text-emerald-700 font-bold">parivahan.gov.in</div>
                     </div>
                   </div>
-                  <div className="text-right text-[10px] text-slate-600">
+                  <div className="text-right text-[10px] text-slate-800">
                     <div className="text-slate-900 font-bold">Authorized Signatory</div>
                     <div>Mervoxa Ventures Pvt Ltd</div>
                   </div>

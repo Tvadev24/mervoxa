@@ -100,7 +100,7 @@ export default function TraceabilityCheckpoints() {
           <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight">
             Traceability Checkpoints that protect you.
           </h2>
-          <p className="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+          <p className="mt-3 text-slate-800 text-sm sm:text-base leading-relaxed">
             From doorstep handover to final VAHAN de-registration, every critical milestone is verified,
             documented, and permanently retained so you never receive an unexpected RTO notice or police inquiry.
           </p>
@@ -119,7 +119,7 @@ export default function TraceabilityCheckpoints() {
                 className={`p-3.5 rounded text-left transition-colors cursor-pointer border ${
                   isActive
                     ? 'bg-emerald-50 border-emerald-600 text-slate-900'
-                    : 'bg-slate-50 border-slate-200 text-slate-600 hover:border-slate-300'
+                    : 'bg-slate-50 border-slate-200 text-slate-800 hover:border-slate-300'
                 }`}
               >
                 <div className="flex items-center justify-between mb-1.5">
@@ -147,7 +147,7 @@ export default function TraceabilityCheckpoints() {
               <p className="text-emerald-700 text-sm sm:text-base font-semibold mb-4">
                 &ldquo;{checkpoints[activeStep].tagline}&rdquo;
               </p>
-              <p className="text-slate-600 text-sm leading-relaxed mb-6">
+              <p className="text-slate-800 text-sm leading-relaxed mb-6">
                 {checkpoints[activeStep].description}
               </p>
 

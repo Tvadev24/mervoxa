@@ -109,7 +109,7 @@ export default function ScrapCalculator({
           <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight">
             Calculate your vehicle scrap value &amp; tax rebate.
           </h2>
-          <p className="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+          <p className="mt-3 text-slate-800 text-sm sm:text-base leading-relaxed">
             Get an instant estimate combining real steel market scrap payouts plus the official 25%
             state road tax concession under the National Vehicle Scrappage Policy.
           </p>
@@ -148,7 +148,7 @@ export default function ScrapCalculator({
                     }`}
                   >
                     <div className="font-semibold text-xs sm:text-sm">{item.label}</div>
-                    <div className="text-[11px] text-slate-500 mt-0.5">{item.sub}</div>
+                    <div className="text-[11px] text-slate-700 mt-0.5">{item.sub}</div>
                   </button>
                 ))}
               </div>
@@ -175,7 +175,7 @@ export default function ScrapCalculator({
                       className={`px-2.5 py-1.5 rounded text-xs font-medium border text-center transition-colors cursor-pointer ${
                         fuelType === f.id
                           ? 'bg-emerald-50 border-emerald-600 text-emerald-800 font-bold'
-                          : 'bg-white border-slate-200 text-slate-600 hover:border-slate-300'
+                          : 'bg-white border-slate-200 text-slate-800 hover:border-slate-300'
                       }`}
                     >
                       {f.label}
@@ -202,7 +202,7 @@ export default function ScrapCalculator({
                       className={`px-2.5 py-1 rounded text-xs font-medium border text-left transition-colors cursor-pointer ${
                         condition === c.id
                           ? 'bg-emerald-50 border-emerald-600 text-emerald-800 font-bold'
-                          : 'bg-white border-slate-200 text-slate-600 hover:border-slate-300'
+                          : 'bg-white border-slate-200 text-slate-800 hover:border-slate-300'
                       }`}
                     >
                       {c.label}
@@ -231,7 +231,7 @@ export default function ScrapCalculator({
                   onChange={(e) => setYear(parseInt(e.target.value))}
                   className="w-full accent-emerald-600 bg-slate-200 h-2 rounded cursor-pointer"
                 />
-                <div className="flex justify-between text-[10px] text-slate-500 mt-1">
+                <div className="flex justify-between text-[10px] text-slate-700 mt-1">
                   <span>2000 (26 yrs)</span>
                   <span>2008</span>
                   <span>2016 (10 yrs)</span>

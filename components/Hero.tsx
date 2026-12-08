@@ -52,7 +52,7 @@ export default function Hero({ onCheckVehicle, onOpenQuoteModal }: HeroProps) {
               <span className="text-[#059669]">complete peace of mind</span> and guaranteed bank payout.
             </h1>
 
-            <p className="text-sm sm:text-[15px] text-slate-600 leading-relaxed max-w-xl">
+            <p className="text-sm sm:text-[15px] text-slate-800 leading-relaxed max-w-xl">
               Mervoxa facilitates vehicle scrapping and recycling in accordance with MoRTH MV Rules 2021.
               Get instant VAHAN 4.0 CoD &amp; CVS certificates, 100% legal indemnity against vehicle misuse,
               and up to 25% road tax rebate on your next car purchase.

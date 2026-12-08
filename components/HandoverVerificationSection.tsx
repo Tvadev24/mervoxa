@@ -29,7 +29,7 @@ export default function HandoverVerificationSection() {
                 &ldquo;The moment we take your vehicle, it legally stops being your liability.&rdquo;
               </p>
 
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+              <p className="text-xs sm:text-sm text-slate-800 leading-relaxed font-normal">
                 A verified, authorised Mervoxa pickup officer arrives at your premises. We verify vehicle details against your RC, and indemnify you. If any dispute arises, we handle the process with complete transparency.
               </p>
 

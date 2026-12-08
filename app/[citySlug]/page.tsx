@@ -96,7 +96,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
                 <span className="text-[#10b981]">{cityName}</span>
               </h1>
 
-              <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl font-normal">
+              <p className="text-sm sm:text-base text-slate-800 leading-relaxed max-w-2xl font-normal">
                 Looking to scrap your old {vehicleType.toLowerCase()} legally in {cityName}?
                 Mervoxa facilitates vehicle scrapping and recycling under MoRTH MV Rules 2021.
                 Get free doorstep flatbed towing in {cityName}, instant upfront IMPS bank payout, and official VAHAN CoD &amp; CVS certificates.
@@ -122,7 +122,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
               </div>
 
               {/* Assurance points */}
-              <div className="flex flex-wrap items-center gap-4 text-xs font-medium text-slate-600 pt-2">
+              <div className="flex flex-wrap items-center gap-4 text-xs font-medium text-slate-800 pt-2">
                 <span className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600" />
                   Free Doorstep Towing across {cityName}
@@ -171,7 +171,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
             <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900">
               Why vehicle owners in {cityName} trust Mervoxa over local scrap dealers
             </h2>
-            <p className="mt-2 text-slate-600 text-xs sm:text-sm font-normal">
+            <p className="mt-2 text-slate-800 text-xs sm:text-sm font-normal">
               Unregulated kabadiwalas in {cityName} cannot cancel your Registration Certificate (RC), leaving you liable for police cases or automated traffic fines.
             </p>
           </div>
@@ -195,7 +195,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
                 <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">
                   100% Legal Indemnity (Form 2B)
                 </h3>
-                <p className="text-xs text-slate-600 leading-relaxed font-normal">
+                <p className="text-xs text-slate-800 leading-relaxed font-normal">
                   Before your vehicle is winched onto our tow truck in {cityName}, we execute statutory Form 2B.
                   Your liability is immediately and permanently terminated.
                 </p>
@@ -220,7 +220,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
                 <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">
                   Official VAHAN CoD &amp; CVS
                 </h3>
-                <p className="text-xs text-slate-600 leading-relaxed font-normal">
+                <p className="text-xs text-slate-800 leading-relaxed font-normal">
                   Generated directly on the Ministry of Road Transport Parivahan database, unlocking up to
                   25% state road tax concession when registering your next vehicle in {cityName}.
                 </p>
@@ -245,7 +245,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
                 <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">
                   Free Doorstep Flatbed Towing
                 </h3>
-                <p className="text-xs text-slate-600 leading-relaxed font-normal">
+                <p className="text-xs text-slate-800 leading-relaxed font-normal">
                   Zero driving risk. Our GPS-equipped recovery carriers pick up your vehicle from your residence,
                   society parking, or office anywhere across {cityName} at zero charge.
                 </p>
