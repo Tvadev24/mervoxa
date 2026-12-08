@@ -2,6 +2,7 @@
 import React from 'react';
 import Image from 'next/image';
 import { MotionCardGrid, MotionCard, MotionReveal } from '@/components/MotionCard';
+import AnimatedCounter from '@/components/AnimatedCounter';
 import {
   RotateCcw,
   CheckCircle2,
@@ -130,7 +131,7 @@ export default function CircularEconomySection() {
         <div className="mt-8 bg-slate-900 text-white rounded-md p-6 sm:p-8 grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
           <div className="border-r border-slate-800 pr-3">
             <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-emerald-400">
-              500+
+              <AnimatedCounter target={500} suffix="+" durationMs={1400} />
             </div>
             <div className="text-xs font-semibold text-white mt-1">Vehicles Legally Scrapped</div>
             <div className="text-[11px] text-slate-400 mt-0.5">Zero legal disputes, 100% VAHAN closures</div>
@@ -138,7 +139,7 @@ export default function CircularEconomySection() {
 
           <div className="lg:border-r border-slate-800 lg:pr-3">
             <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-emerald-400">
-              900+ MT
+              <AnimatedCounter target={900} suffix="+ MT" durationMs={1600} />
             </div>
             <div className="text-xs font-semibold text-white mt-1">CO₂ Emissions Avoided</div>
             <div className="text-[11px] text-slate-400 mt-0.5">Equivalent to planting 16,000 mature trees</div>
@@ -146,7 +147,7 @@ export default function CircularEconomySection() {
 
           <div className="border-r border-slate-800 pr-3">
             <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-emerald-400">
-              ₹75+ Lakh
+              <AnimatedCounter target={75} prefix="₹" suffix="+ Lakh" durationMs={1400} />
             </div>
             <div className="text-xs font-semibold text-white mt-1">Scrap Revenue Disbursed</div>
             <div className="text-[11px] text-slate-400 mt-0.5">Direct fair-market value paid to owners</div>
@@ -154,7 +155,7 @@ export default function CircularEconomySection() {
 
           <div>
             <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-emerald-400">
-              100%
+              <AnimatedCounter target={100} suffix="%" durationMs={1500} />
             </div>
             <div className="text-xs font-semibold text-white mt-1">Upfront Bank Payouts</div>
             <div className="text-[11px] text-slate-400 mt-0.5">IMPS transfers completed prior to towing</div>
