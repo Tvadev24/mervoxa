@@ -19,14 +19,18 @@ export default function AnimatedCounter({
   durationMs = 1500,
 }: AnimatedCounterProps) {
   const ref = useRef<HTMLSpanElement>(null);
-  const inView = useInView(ref, { once: true, amount: 0.35 });
+  const inView = useInView(ref, { once: false, amount: 0.25 });
   const reduceMotion = useReducedMotion();
   const [count, setCount] = useState<number>(start);
 
   useEffect(() => {
-    if (!inView) return;
     if (reduceMotion) {
       setCount(target);
+      return;
+    }
+
+    if (!inView) {
+      setCount(start);
       return;
     }
 
