@@ -6,12 +6,99 @@ import AnimatedCounter from '@/components/AnimatedCounter';
 import {
   RotateCcw,
   CheckCircle2,
-  Leaf,
   Droplets,
   Wrench,
   Magnet,
   Recycle,
 } from 'lucide-react';
+
+function BharatSloganLogo() {
+  return (
+    <div className="inline-flex flex-wrap items-center gap-3 bg-white rounded-md px-3.5 py-2.5 w-fit mb-5 border border-emerald-200/80">
+      {/* 24-Spoke Ashoka Chakra Emblem */}
+      <svg
+        viewBox="0 0 48 48"
+        className="w-9 h-9 flex-shrink-0"
+        aria-label="Ashoka Chakra"
+      >
+        <circle cx="24" cy="24" r="21" fill="none" stroke="#FF9933" strokeWidth="1.5" strokeDasharray="32 34" strokeDashoffset="8" />
+        <circle cx="24" cy="24" r="21" fill="none" stroke="#138808" strokeWidth="1.5" strokeDasharray="32 34" strokeDashoffset="-26" />
+        <circle cx="24" cy="24" r="16.5" fill="none" stroke="#06038D" strokeWidth="2.2" />
+        <circle cx="24" cy="24" r="3.2" fill="#06038D" />
+        {Array.from({ length: 24 }).map((_, i) => (
+          <line
+            key={i}
+            x1="24"
+            y1="24"
+            x2="24"
+            y2="7.8"
+            stroke="#06038D"
+            strokeWidth="1.15"
+            transform={`rotate(${i * 15} 24 24)`}
+          />
+        ))}
+      </svg>
+
+      <div className="h-7 w-px bg-slate-200 hidden sm:block" aria-hidden="true" />
+
+      {/* Swachh Bharat Mission Spectacles Logo */}
+      <svg
+        viewBox="0 0 132 46"
+        className="w-[96px] h-9 flex-shrink-0"
+        aria-label="Swachh Bharat Abhiyan Logo"
+      >
+        {/* Tricolor temple arms */}
+        <path d="M4 22 H14" stroke="#FF9933" strokeWidth="3.5" strokeLinecap="round" />
+        <path d="M118 22 H128" stroke="#138808" strokeWidth="3.5" strokeLinecap="round" />
+        {/* Spectacle bridge */}
+        <path
+          d="M54 20 Q66 11 78 20"
+          fill="none"
+          stroke="#06038D"
+          strokeWidth="3"
+          strokeLinecap="round"
+        />
+        {/* Left lens */}
+        <circle cx="34" cy="23" r="18.5" fill="#FFF7ED" stroke="#FF9933" strokeWidth="2.8" />
+        <circle cx="34" cy="23" r="15.5" fill="none" stroke="#06038D" strokeWidth="1" strokeOpacity="0.35" />
+        <text
+          x="34"
+          y="26.5"
+          textAnchor="middle"
+          fill="#06038D"
+          fontSize="10.5"
+          fontWeight="800"
+          fontFamily="Noto Sans Devanagari, sans-serif"
+        >
+          स्वच्छ
+        </text>
+        {/* Right lens */}
+        <circle cx="98" cy="23" r="18.5" fill="#ECFDF5" stroke="#138808" strokeWidth="2.8" />
+        <circle cx="98" cy="23" r="15.5" fill="none" stroke="#06038D" strokeWidth="1" strokeOpacity="0.35" />
+        <text
+          x="98"
+          y="26.5"
+          textAnchor="middle"
+          fill="#06038D"
+          fontSize="10.5"
+          fontWeight="800"
+          fontFamily="Noto Sans Devanagari, sans-serif"
+        >
+          भारत
+        </text>
+      </svg>
+
+      <div className="border-l border-slate-200 pl-3 leading-tight">
+        <div className="font-devanagari text-[11px] font-bold text-[#06038D]">
+          भारत सरकार वाहन स्क्रैप नीति (MoRTH)
+        </div>
+        <div className="text-[10px] font-extrabold text-emerald-700 uppercase tracking-wider mt-0.5">
+          Swachh Bharat &bull; Authorised RVSF
+        </div>
+      </div>
+    </div>
+  );
+}
 
 export default function CircularEconomySection() {
   const steps = [
@@ -163,54 +250,70 @@ export default function CircularEconomySection() {
         </div>
 
         {/* Clean & Green India Banner */}
-        <div className="mt-8 rounded-md overflow-hidden border border-emerald-200 grid grid-cols-1 lg:grid-cols-5">
+        <div className="mt-8 rounded-md overflow-hidden border border-emerald-200">
+          {/* Indian Tricolor Top Ribbon */}
+          <div className="grid grid-cols-3 h-1.5 w-full" aria-hidden="true">
+            <div className="bg-[#FF9933]" />
+            <div className="bg-white" />
+            <div className="bg-[#138808]" />
+          </div>
 
-          {/* Message panel */}
-          <div className="lg:col-span-3 bg-gradient-to-br from-[#053c2c] via-[#065f46] to-[#047857] text-white p-7 sm:p-9 flex flex-col justify-center order-2 lg:order-1">
-            <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-white/10 border border-emerald-300/40 text-[11px] font-bold text-emerald-200 uppercase tracking-wider w-fit mb-4">
-              <Leaf className="w-3.5 h-3.5" />
-              Nature-First Vehicle Recycling
-            </div>
+          <div className="grid grid-cols-1 lg:grid-cols-5">
+            {/* Message panel */}
+            <div className="lg:col-span-3 bg-gradient-to-br from-[#053c2c] via-[#065f46] to-[#047857] text-white p-7 sm:p-9 flex flex-col justify-center order-2 lg:order-1">
+              <BharatSloganLogo />
 
-            <h3 className="font-devanagari font-bold text-[26px] sm:text-4xl leading-tight tracking-tight">
-              स्वच्छ भारत <span className="text-emerald-300">&middot;</span> हरित भारत
-            </h3>
-            <p className="mt-2 font-heading font-extrabold text-base sm:text-xl text-emerald-200 tracking-tight">
-              Clean India &middot; Green India
-            </p>
-
-            <p className="mt-4 text-sm text-emerald-50/85 leading-relaxed max-w-xl">
-              Every unfit vehicle retired through an authorised RVSF &mdash; instead of an illegal
-              roadside scrapyard &mdash; means less tailpipe smog over our cities, no toxic oil or
-              coolant seeping into groundwater, and clean recycled steel going straight back into
-              Indian infrastructure.
-            </p>
-
-            <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-[11px] font-semibold text-emerald-100">
-              {['Zero landfill standard', 'CPCB-compliant depollution', '900+ MT CO₂ avoided'].map((t) => (
-                <span key={t} className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-300 flex-shrink-0" />
-                  {t}
+              <h3 className="font-devanagari font-bold text-[26px] sm:text-4xl leading-tight tracking-tight">
+                स्वच्छ भारत <span className="text-[#FF9933]">&middot;</span> हरित भारत
+              </h3>
+              <p className="mt-2 flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                <span className="font-devanagari font-bold text-sm sm:text-base text-[#FFCC80]">
+                  &ldquo;एक कदम स्वच्छता एवं हरित भविष्य की ओर&rdquo;
                 </span>
-              ))}
+                <span className="text-emerald-300/70">&bull;</span>
+                <span className="font-heading font-extrabold text-sm sm:text-base text-emerald-200 tracking-tight">
+                  Clean India &middot; Green India
+                </span>
+              </p>
+
+              <p className="mt-4 text-sm text-emerald-50/85 leading-relaxed max-w-xl">
+                Every unfit vehicle retired through an authorised RVSF &mdash; instead of an illegal
+                roadside scrapyard &mdash; means less tailpipe smog over our cities, no toxic oil or
+                coolant seeping into groundwater, and clean recycled steel going straight back into
+                Indian infrastructure.
+              </p>
+
+              <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-[11px] font-semibold text-emerald-100">
+                {['Zero landfill standard', 'CPCB-compliant depollution', '900+ MT CO₂ avoided'].map((t) => (
+                  <span key={t} className="flex items-center gap-1.5">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-300 flex-shrink-0" />
+                    {t}
+                  </span>
+                ))}
+              </div>
+
+              <div className="mt-5 pt-4 border-t border-white/15 flex items-center gap-2.5 text-[11px] text-emerald-100/90 leading-relaxed">
+                <span
+                  className="inline-flex w-1 h-4 rounded-full bg-gradient-to-b from-[#FF9933] via-white to-[#138808] flex-shrink-0"
+                  aria-hidden="true"
+                />
+                <span className="font-devanagari">
+                  भारत सरकार के सड़क परिवहन एवं राजमार्ग मंत्रालय (MoRTH MV Rules 2021) के अनुरूप अधिकृत RVSF अभियान।
+                </span>
+              </div>
             </div>
 
-            <p className="mt-5 pt-4 border-t border-white/15 text-[11px] text-emerald-200/70 leading-relaxed">
-              Carried out in line with India&rsquo;s Vehicle Scrappage Policy under MoRTH MV Rules 2021.
-            </p>
+            {/* Greenery */}
+            <div className="lg:col-span-2 relative min-h-[200px] sm:min-h-[240px] lg:min-h-full order-1 lg:order-2">
+              <Image
+                src="/images/green-india-canopy.jpg"
+                alt="Dense green tree canopy representing cleaner, greener Indian cities"
+                fill
+                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 40vw"
+              />
+            </div>
           </div>
-
-          {/* Greenery */}
-          <div className="lg:col-span-2 relative min-h-[200px] sm:min-h-[240px] lg:min-h-full order-1 lg:order-2">
-            <Image
-              src="/images/green-india-canopy.jpg"
-              alt="Dense green tree canopy representing cleaner, greener Indian cities"
-              fill
-              className="object-cover"
-              sizes="(max-width: 1024px) 100vw, 40vw"
-            />
-          </div>
-
         </div>
       </div>
     </section>
