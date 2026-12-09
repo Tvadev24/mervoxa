@@ -44,7 +44,7 @@ export default function LegalIndemnityRisk() {
   ];
 
   return (
-    <section id="legal" className="py-16 md:py-24 bg-slate-50 border-t border-b border-slate-200">
+    <section id="legal" className="py-16 md:py-24 bg-slate-50 border-t border-b border-slate-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center mb-12">
@@ -62,9 +62,9 @@ export default function LegalIndemnityRisk() {
         </div>
 
         {/* Comparison Grid Table - Minimal radius */}
-        <div className="bg-white border border-slate-200 rounded-md overflow-hidden shadow-sm">
+        <div className="bg-white border border-slate-300 rounded-md overflow-hidden shadow-sm">
           {/* Table Header */}
-          <div className="grid grid-cols-1 md:grid-cols-12 bg-slate-100/80 border-b border-slate-200 p-4 sm:p-5 text-sm font-bold">
+          <div className="grid grid-cols-1 md:grid-cols-12 bg-slate-100/80 border-b border-slate-300 p-4 sm:p-5 text-sm font-bold">
             <div className="md:col-span-4 text-slate-700 uppercase tracking-wider text-xs">
               Key Compliance Parameter
             </div>
@@ -120,7 +120,7 @@ export default function LegalIndemnityRisk() {
         </div>
 
         {/* Legal Advisory Callout - Minimal radius */}
-        <div className="mt-6 bg-white border border-slate-200 p-5 rounded-md flex flex-col sm:flex-row items-center justify-between gap-4 shadow-sm">
+        <div className="mt-6 bg-white border border-slate-300 p-5 rounded-md flex flex-col sm:flex-row items-center justify-between gap-4 shadow-sm">
           <div className="flex items-start gap-3">
             <Lock className="w-5 h-5 text-emerald-700 flex-shrink-0 mt-0.5" />
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">

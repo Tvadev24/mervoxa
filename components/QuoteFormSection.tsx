@@ -30,9 +30,9 @@ export default function QuoteFormSection() {
   };
 
   return (
-    <section id="quote-form" className="py-16 md:py-24 bg-white border-t border-b border-slate-200">
+    <section id="quote-form" className="py-16 md:py-24 bg-white border-t border-b border-slate-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden shadow-sm grid grid-cols-1 lg:grid-cols-12">
+        <div className="bg-slate-50 border border-slate-300 rounded-md overflow-hidden shadow-sm grid grid-cols-1 lg:grid-cols-12">
           {/* Left Visual Showcase Column */}
           <div className="lg:col-span-5 relative min-h-[260px] lg:min-h-full bg-[#034435]">
             <Image

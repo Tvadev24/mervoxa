@@ -29,7 +29,7 @@ export default function SitemapPage() {
     <div className="min-h-screen bg-white text-slate-900 flex flex-col">
       <Navbar />
 
-      <section className="pt-36 pb-16 bg-gradient-to-b from-emerald-50/60 via-white to-slate-50 border-b border-slate-200">
+      <section className="pt-36 pb-16 bg-gradient-to-b from-emerald-50/60 via-white to-slate-50 border-b border-slate-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-xs font-semibold text-emerald-800 tracking-wide uppercase mb-4">
@@ -73,7 +73,7 @@ export default function SitemapPage() {
                 <Link
                   key={idx}
                   href={item.href}
-                  className="p-4 rounded-md bg-slate-50 border border-slate-200 hover:border-emerald-600 hover:bg-emerald-50/50 text-slate-800 text-xs sm:text-sm font-semibold transition-colors"
+                  className="p-4 rounded-md bg-slate-50 border border-slate-300 hover:border-emerald-600 hover:bg-emerald-50/50 text-slate-800 text-xs sm:text-sm font-semibold transition-colors"
                 >
                   {item.name} &rarr;
                 </Link>
@@ -92,7 +92,7 @@ export default function SitemapPage() {
                 <Link
                   key={idx}
                   href={`/${city.carSlug}`}
-                  className="p-3 rounded bg-slate-50 border border-slate-200 hover:border-emerald-600 hover:text-emerald-800 text-slate-700 text-xs font-medium transition-colors truncate"
+                  className="p-3 rounded bg-slate-50 border border-slate-300 hover:border-emerald-600 hover:text-emerald-800 text-slate-700 text-xs font-medium transition-colors truncate"
                 >
                   Car Scrap in {city.name}
                 </Link>
@@ -111,7 +111,7 @@ export default function SitemapPage() {
                 <Link
                   key={idx}
                   href={`/${city.bikeSlug}`}
-                  className="p-3 rounded bg-slate-50 border border-slate-200 hover:border-emerald-600 hover:text-emerald-800 text-slate-700 text-xs font-medium transition-colors truncate"
+                  className="p-3 rounded bg-slate-50 border border-slate-300 hover:border-emerald-600 hover:text-emerald-800 text-slate-700 text-xs font-medium transition-colors truncate"
                 >
                   Bike Scrap in {city.name}
                 </Link>

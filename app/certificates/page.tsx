@@ -25,7 +25,7 @@ export default function CertificatesPage() {
       <Navbar onOpenQuoteModal={() => setModalOpen(true)} />
 
       {/* Hero Header matching Mockup UI Theme */}
-      <section className="relative pt-36 pb-16 md:pt-40 md:pb-20 bg-gradient-to-b from-[#f0fdf4]/70 via-white to-white overflow-hidden border-b border-slate-100">
+      <section className="relative pt-36 pb-16 md:pt-40 md:pb-20 bg-gradient-to-b from-[#f0fdf4]/70 via-white to-white overflow-hidden border-b border-slate-200">
         <div className="absolute top-10 right-0 w-96 h-96 bg-emerald-200/40 rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -56,7 +56,7 @@ export default function CertificatesPage() {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative h-64 sm:h-72 lg:h-80 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
+              <div className="relative h-64 sm:h-72 lg:h-80 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
                   src="/images/scrap-technician-hood.jpg"
                   alt="Authorized Chassis Inspection and Parivahan Certification"
@@ -84,7 +84,7 @@ export default function CertificatesPage() {
       <DocumentShowcase />
 
       {/* Physical Audit & Statutory Proof Gallery */}
-      <section className="py-16 bg-white border-t border-slate-100">
+      <section className="py-16 bg-white border-t border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-xs font-bold text-emerald-800 uppercase tracking-wide mb-3">
@@ -122,7 +122,7 @@ export default function CertificatesPage() {
             ].map((item) => (
               <div
                 key={item.title}
-                className="group bg-[#f8faf9] border border-slate-200/90 hover:border-emerald-500 rounded-xl overflow-hidden transition-all hover:shadow-md flex flex-col"
+                className="group bg-[#f8faf9] border border-slate-300 hover:border-emerald-500 rounded-md overflow-hidden transition-all hover:shadow-md flex flex-col"
               >
                 <div className="relative h-48 w-full bg-slate-100 overflow-hidden">
                   <Image
@@ -152,7 +152,7 @@ export default function CertificatesPage() {
       </section>
 
       {/* Deep-Dive FAQ on Certificates */}
-      <section className="py-16 bg-[#f8faf9] border-t border-slate-200">
+      <section className="py-16 bg-[#f8faf9] border-t border-slate-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900">
@@ -161,7 +161,7 @@ export default function CertificatesPage() {
           </div>
 
           <div className="max-w-3xl mx-auto space-y-4">
-            <div className="bg-white border border-slate-200/90 p-6 rounded-xl shadow-sm hover:border-emerald-500 transition-all">
+            <div className="bg-white border border-slate-300 p-6 rounded-md shadow-sm hover:border-emerald-500 transition-all">
               <h3 className="font-heading font-bold text-base text-slate-900 mb-2">
                 Can I sell my Certificate of Deposit (CoD) to another person?
               </h3>
@@ -172,7 +172,7 @@ export default function CertificatesPage() {
               </p>
             </div>
 
-            <div className="bg-white border border-slate-200/90 p-6 rounded-xl shadow-sm hover:border-emerald-500 transition-all">
+            <div className="bg-white border border-slate-300 p-6 rounded-md shadow-sm hover:border-emerald-500 transition-all">
               <h3 className="font-heading font-bold text-base text-slate-900 mb-2">
                 How do I verify the authenticity of a Mervoxa CoD or CVS?
               </h3>
@@ -183,7 +183,7 @@ export default function CertificatesPage() {
               </p>
             </div>
 
-            <div className="bg-white border border-slate-200/90 p-6 rounded-xl shadow-sm hover:border-emerald-500 transition-all">
+            <div className="bg-white border border-slate-300 p-6 rounded-md shadow-sm hover:border-emerald-500 transition-all">
               <h3 className="font-heading font-bold text-base text-slate-900 mb-2">
                 What is the timeline between receiving CoD and CVS?
               </h3>

@@ -38,7 +38,7 @@ export default function ContactUsPage() {
       <Navbar onOpenQuoteModal={() => setModalOpen(true)} />
 
       {/* Hero Header matching Mockup UI Theme */}
-      <section className="relative pt-36 pb-16 md:pt-40 md:pb-20 bg-gradient-to-b from-[#f0fdf4]/70 via-white to-white overflow-hidden border-b border-slate-100">
+      <section className="relative pt-36 pb-16 md:pt-40 md:pb-20 bg-gradient-to-b from-[#f0fdf4]/70 via-white to-white overflow-hidden border-b border-slate-200">
         <div className="absolute top-10 right-0 w-96 h-96 bg-emerald-200/40 rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -59,7 +59,7 @@ export default function ContactUsPage() {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
+              <div className="relative h-60 sm:h-72 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
                   src="/images/scrap-flatbed-suv.jpg"
                   alt="24/7 Flatbed Dispatch & RTO Desk"
@@ -89,7 +89,7 @@ export default function ContactUsPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
             {/* Left: Contact Info Cards */}
             <div className="lg:col-span-5 space-y-4">
-              <div className="bg-[#042f2e] text-white p-6 sm:p-8 rounded-xl shadow-md space-y-4">
+              <div className="bg-[#042f2e] text-white p-6 sm:p-8 rounded-md shadow-md space-y-4">
                 <div className="flex items-center gap-2 text-emerald-300 text-xs font-bold uppercase tracking-wider">
                   <ShieldCheck className="w-4 h-4 text-emerald-400" />
                   <span>Statutory RVSF Registered Office</span>
@@ -132,7 +132,7 @@ export default function ContactUsPage() {
               </div>
 
               {/* Yard Dispatch Visual Banner */}
-              <div className="relative h-48 w-full rounded-xl overflow-hidden border border-slate-200 shadow-sm bg-slate-100">
+              <div className="relative h-48 w-full rounded-md overflow-hidden border border-slate-300 shadow-sm bg-slate-100">
                 <Image
                   src="/images/scrap-technician-hood.jpg"
                   alt="Mervoxa Verified Doorstep Pickup Officer"
@@ -152,7 +152,7 @@ export default function ContactUsPage() {
               </div>
 
               {/* Guarantees Box */}
-              <div className="bg-[#f8faf9] border border-slate-200 p-6 rounded-xl space-y-3">
+              <div className="bg-[#f8faf9] border border-slate-300 p-6 rounded-md space-y-3">
                 <div className="font-heading font-bold text-sm text-slate-900">
                   What Happens When You Reach Out?
                 </div>
@@ -179,7 +179,7 @@ export default function ContactUsPage() {
 
             {/* Right: Booking & Inquiry Form */}
             <div className="lg:col-span-7">
-              <div className="bg-white border border-slate-200/90 p-6 sm:p-10 rounded-xl shadow-sm">
+              <div className="bg-white border border-slate-300 p-6 sm:p-10 rounded-md shadow-sm">
                 <div className="mb-6">
                   <h2 className="font-heading font-extrabold text-xl sm:text-2xl text-slate-900">
                     Schedule Doorstep Pickup &amp; Valuation
@@ -190,7 +190,7 @@ export default function ContactUsPage() {
                 </div>
 
                 {formSubmitted ? (
-                  <div className="p-8 text-center bg-emerald-50 border border-emerald-200 rounded-lg space-y-3">
+                  <div className="p-8 text-center bg-emerald-50 border border-emerald-200 rounded-md space-y-3">
                     <div className="w-12 h-12 rounded-full bg-emerald-600 text-white flex items-center justify-center mx-auto">
                       <CheckCircle2 className="w-6 h-6" />
                     </div>
@@ -214,7 +214,7 @@ export default function ContactUsPage() {
                           placeholder="e.g. Rahul Sharma"
                           value={formData.name}
                           onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                          className="w-full bg-slate-50 border border-slate-200 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-semibold rounded-full px-4 py-2.5 outline-none transition-colors"
+                          className="w-full bg-slate-50 border border-slate-300 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-semibold rounded-full px-4 py-2.5 outline-none transition-colors"
                         />
                       </div>
 
@@ -228,7 +228,7 @@ export default function ContactUsPage() {
                           placeholder="e.g. 9876543210"
                           value={formData.phone}
                           onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                          className="w-full bg-slate-50 border border-slate-200 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-semibold rounded-full px-4 py-2.5 outline-none transition-colors"
+                          className="w-full bg-slate-50 border border-slate-300 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-semibold rounded-full px-4 py-2.5 outline-none transition-colors"
                         />
                       </div>
                     </div>
@@ -244,7 +244,7 @@ export default function ContactUsPage() {
                           placeholder="e.g. DL 03 CC 4471"
                           value={formData.vehicleNo}
                           onChange={(e) => setFormData({ ...formData, vehicleNo: e.target.value.toUpperCase() })}
-                          className="w-full bg-slate-50 border border-slate-200 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-semibold rounded-full px-4 py-2.5 outline-none uppercase tracking-wider transition-colors"
+                          className="w-full bg-slate-50 border border-slate-300 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-semibold rounded-full px-4 py-2.5 outline-none uppercase tracking-wider transition-colors"
                         />
                       </div>
 
@@ -255,7 +255,7 @@ export default function ContactUsPage() {
                         <select
                           value={formData.city}
                           onChange={(e) => setFormData({ ...formData, city: e.target.value })}
-                          className="w-full bg-slate-50 border border-slate-200 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-semibold rounded-full px-4 py-2.5 outline-none transition-colors"
+                          className="w-full bg-slate-50 border border-slate-300 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-semibold rounded-full px-4 py-2.5 outline-none transition-colors"
                         >
                           <option value="Delhi NCR">Delhi (All Zones)</option>
                           <option value="Noida">Noida &amp; Greater Noida</option>
@@ -280,7 +280,7 @@ export default function ContactUsPage() {
                         placeholder="e.g. 2010 Diesel Swift Dzire, running condition, RC available, tyres good..."
                         value={formData.message}
                         onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                        className="w-full bg-slate-50 border border-slate-200 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-medium rounded-lg p-4 outline-none transition-colors"
+                        className="w-full bg-slate-50 border border-slate-300 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-medium rounded-md p-4 outline-none transition-colors"
                       />
                     </div>
 

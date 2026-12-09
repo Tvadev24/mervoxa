@@ -80,7 +80,7 @@ export default function ServicesSection({ onSelectService }: ServicesProps) {
               <MotionCard key={card.id} className="h-full">
                 <Link
                   href={card.href}
-                  className="group h-full bg-white border border-slate-200/90 hover:border-emerald-500 p-5 rounded-lg flex flex-col justify-between transition-[border-color,box-shadow] duration-300 hover:shadow-md cursor-pointer relative"
+                  className="group h-full bg-white border border-slate-300 hover:border-emerald-500 p-5 rounded-md flex flex-col justify-between transition-[border-color,box-shadow] duration-300 hover:shadow-md cursor-pointer relative"
                 >
                 {/* Top Row: Icon Container + Small Chevron Arrow in Top-Right */}
                 <div className="flex items-start justify-between mb-4">
@@ -106,7 +106,7 @@ export default function ServicesSection({ onSelectService }: ServicesProps) {
         </MotionCardGrid>
 
         {/* Vehicle Categories Photographic Strip */}
-        <div className="mt-14 pt-12 border-t border-slate-100">
+        <div className="mt-14 pt-12 border-t border-slate-200">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-7">
             <div>
               <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-emerald-700 mb-1">
@@ -159,7 +159,7 @@ export default function ServicesSection({ onSelectService }: ServicesProps) {
               <MotionCard key={cat.title} className="h-full">
                 <Link
                   href={cat.href}
-                  className="group h-full bg-white border border-slate-200/90 hover:border-emerald-500 rounded-xl overflow-hidden flex flex-col justify-between transition-all hover:shadow-md"
+                  className="group h-full bg-white border border-slate-300 hover:border-emerald-500 rounded-md overflow-hidden flex flex-col justify-between transition-all hover:shadow-md"
                 >
                   <div className="relative h-44 w-full bg-slate-100 overflow-hidden">
                     <Image

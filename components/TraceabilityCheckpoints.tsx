@@ -119,7 +119,7 @@ export default function TraceabilityCheckpoints() {
                 className={`p-3.5 rounded text-left transition-colors cursor-pointer border ${
                   isActive
                     ? 'bg-emerald-50 border-emerald-600 text-slate-900'
-                    : 'bg-slate-50 border-slate-200 text-slate-800 hover:border-slate-300'
+                    : 'bg-slate-50 border-slate-300 text-slate-800 hover:border-slate-300'
                 }`}
               >
                 <div className="flex items-center justify-between mb-1.5">
@@ -137,7 +137,7 @@ export default function TraceabilityCheckpoints() {
         </div>
 
         {/* Active Step Detailed Card - Minimal Radius, Numbering removed */}
-        <div className="bg-white border border-slate-200 rounded-md p-6 sm:p-8">
+        <div className="bg-white border border-slate-300 rounded-md p-6 sm:p-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             {/* Left Content */}
             <div className="lg:col-span-7">
@@ -163,7 +163,7 @@ export default function TraceabilityCheckpoints() {
 
             {/* Right Photo Preview - Minimal Radius */}
             <div className="lg:col-span-5">
-              <div className="relative h-64 sm:h-72 w-full rounded border border-slate-200 overflow-hidden bg-slate-100">
+              <div className="relative h-64 sm:h-72 w-full rounded border border-slate-300 overflow-hidden bg-slate-100">
                 <Image
                   src={checkpoints[activeStep].image}
                   alt={checkpoints[activeStep].title}

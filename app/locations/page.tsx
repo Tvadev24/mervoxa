@@ -93,7 +93,7 @@ export default function LocationsPage() {
       <Navbar onOpenQuoteModal={() => setModalOpen(true)} />
 
       {/* Hero Header matching Mockup UI Theme */}
-      <section className="relative pt-36 pb-16 md:pt-40 md:pb-20 bg-gradient-to-b from-[#f0fdf4]/70 via-white to-white overflow-hidden border-b border-slate-100">
+      <section className="relative pt-36 pb-16 md:pt-40 md:pb-20 bg-gradient-to-b from-[#f0fdf4]/70 via-white to-white overflow-hidden border-b border-slate-200">
         <div className="absolute top-10 right-0 w-96 h-96 bg-emerald-200/40 rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -114,7 +114,7 @@ export default function LocationsPage() {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
+              <div className="relative h-60 sm:h-72 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
                   src="/images/scrap-yard-stacks.jpg"
                   alt="Pan-India Scrapping Yards & Flatbed Collection Fleet"
@@ -145,7 +145,7 @@ export default function LocationsPage() {
             {hubs.map((hub, idx) => (
               <MotionCard
                 key={idx}
-                className="bg-white border border-slate-200/90 rounded-xl overflow-hidden shadow-sm hover:border-emerald-500 hover:shadow-md transition-all flex flex-col justify-between"
+                className="bg-white border border-slate-300 rounded-md overflow-hidden shadow-sm hover:border-emerald-500 hover:shadow-md transition-all flex flex-col justify-between"
               >
                 <div>
                   <div className="relative h-44 w-full bg-slate-100 overflow-hidden">
@@ -172,7 +172,7 @@ export default function LocationsPage() {
                       {hub.address}
                     </p>
 
-                    <div className="pt-2 border-t border-slate-100 space-y-2 text-xs">
+                    <div className="pt-2 border-t border-slate-200 space-y-2 text-xs">
                       <div>
                         <span className="font-semibold text-slate-900">Coverage: </span>
                         <span className="text-slate-800">{hub.coverage}</span>
@@ -189,7 +189,7 @@ export default function LocationsPage() {
                   </div>
                 </div>
 
-                <div className="p-6 pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
+                <div className="p-6 pt-4 mt-4 border-t border-slate-200 flex items-center justify-between">
                   <a
                     href={`tel:${hub.helpline.replace(/\s+/g, '')}`}
                     className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1.5 transition-colors"

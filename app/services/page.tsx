@@ -254,7 +254,7 @@ export default function ServicesPage() {
 
             {/* Right Asymmetric 3-Photo Bento Collage */}
             <div className="lg:col-span-6 grid grid-cols-12 gap-3.5 h-[360px] sm:h-[420px]">
-              <div className="col-span-7 relative rounded-2xl overflow-hidden border border-emerald-700/40 bg-slate-900">
+              <div className="col-span-7 relative rounded-md overflow-hidden border border-emerald-700/40 bg-slate-900">
                 <Image
                   src="/images/scrap-crane-crush.jpg"
                   alt="Hydraulic Grapple Crane Lifting Crushed End-of-Life Car"
@@ -275,7 +275,7 @@ export default function ServicesPage() {
               </div>
 
               <div className="col-span-5 grid grid-rows-2 gap-3.5">
-                <div className="relative rounded-2xl overflow-hidden border border-emerald-700/40 bg-slate-900">
+                <div className="relative rounded-md overflow-hidden border border-emerald-700/40 bg-slate-900">
                   <Image
                     src="/images/scrap-flatbed-suv.jpg"
                     alt="Doorstep Flatbed SUV Pickup"
@@ -295,7 +295,7 @@ export default function ServicesPage() {
                   </div>
                 </div>
 
-                <div className="relative rounded-2xl overflow-hidden border border-emerald-700/40 bg-slate-900">
+                <div className="relative rounded-md overflow-hidden border border-emerald-700/40 bg-slate-900">
                   <Image
                     src="/images/scrap-parts-flatlay.jpg"
                     alt="Sorted Recycled Automotive Components"
@@ -322,7 +322,7 @@ export default function ServicesPage() {
       {/* ========================================================
           2. INTERACTIVE SERVICE SPOTLIGHT EXPLORER
          ======================================================== */}
-      <section className="py-16 md:py-20 bg-white border-b border-slate-100">
+      <section className="py-16 md:py-20 bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
             <div>
@@ -347,7 +347,7 @@ export default function ServicesPage() {
                     className={`px-4 py-2 rounded-full text-xs font-bold transition-colors flex items-center gap-1.5 cursor-pointer border shadow-none ${
                       isActive
                         ? 'bg-[#034435] border-[#034435] text-white'
-                        : 'bg-[#f8faf9] border-slate-200 text-slate-700 hover:border-emerald-500 hover:text-emerald-800'
+                        : 'bg-[#f8faf9] border-slate-300 text-slate-700 hover:border-emerald-500 hover:text-emerald-800'
                     }`}
                   >
                     <Icon className="w-3.5 h-3.5" />
@@ -359,7 +359,7 @@ export default function ServicesPage() {
           </div>
 
           {/* Spotlight Card */}
-          <div className="bg-[#f8faf9] border border-slate-200 rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 shadow-sm">
+          <div className="bg-[#f8faf9] border border-slate-300 rounded-md overflow-hidden grid grid-cols-1 lg:grid-cols-12 shadow-sm">
             {/* Left Feature Photography */}
             <div className="lg:col-span-5 relative min-h-[280px] lg:min-h-[420px] bg-slate-900">
               <Image
@@ -395,7 +395,7 @@ export default function ServicesPage() {
               <div className="space-y-4">
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <div className="inline-flex items-center gap-2 text-xs font-bold text-emerald-700">
-                    <div className="w-8 h-8 rounded-lg bg-emerald-50 border border-emerald-200 flex items-center justify-center">
+                    <div className="w-8 h-8 rounded-md bg-emerald-50 border border-emerald-200 flex items-center justify-center">
                       <ActiveIcon className="w-4 h-4 text-emerald-700" />
                     </div>
                     <span>{activeService.subtitle}</span>
@@ -422,7 +422,7 @@ export default function ServicesPage() {
                     {activeService.process.map((step, i) => (
                       <div
                         key={i}
-                        className="p-3 rounded-xl bg-[#f8faf9] border border-slate-200/80 flex items-start gap-2.5 text-xs font-medium text-slate-800"
+                        className="p-3 rounded-md bg-[#f8faf9] border border-slate-300 flex items-start gap-2.5 text-xs font-medium text-slate-800"
                       >
                         <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                         <span>{step}</span>
@@ -432,7 +432,7 @@ export default function ServicesPage() {
                 </div>
               </div>
 
-              <div className="mt-8 pt-6 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
+              <div className="mt-8 pt-6 border-t border-slate-200 flex flex-wrap items-center justify-between gap-4">
                 <div className="flex items-center gap-2 text-xs font-semibold text-slate-800">
                   <Banknote className="w-4 h-4 text-emerald-600" />
                   <span>100% IMPS Transfer Before Vehicle Dispatch</span>
@@ -463,7 +463,7 @@ export default function ServicesPage() {
       {/* ========================================================
           3. ALL VEHICLE CATEGORIES — BENTO PHOTOGRAPHY GRID
          ======================================================== */}
-      <section className="py-16 md:py-20 bg-[#f8faf9] border-b border-slate-200">
+      <section className="py-16 md:py-20 bg-[#f8faf9] border-b border-slate-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <MotionReveal className="max-w-3xl mx-auto text-center mb-12">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-xs font-bold text-emerald-800 uppercase tracking-wide mb-3">
@@ -486,7 +486,7 @@ export default function ServicesPage() {
                 <MotionCard
                   key={svc.id}
                   id={svc.id}
-                  className="scroll-mt-28 bg-white border border-slate-200/90 hover:border-emerald-500 rounded-2xl overflow-hidden shadow-sm transition-all flex flex-col justify-between group"
+                  className="scroll-mt-28 bg-white border border-slate-300 hover:border-emerald-500 rounded-md overflow-hidden shadow-sm transition-all flex flex-col justify-between group"
                 >
                   <div>
                     <div className="relative h-60 w-full bg-slate-100 overflow-hidden">
@@ -531,7 +531,7 @@ export default function ServicesPage() {
                     </div>
                   </div>
 
-                  <div className="px-6 py-4 bg-[#f8faf9] border-t border-slate-100 flex items-center justify-between gap-3">
+                  <div className="px-6 py-4 bg-[#f8faf9] border-t border-slate-200 flex items-center justify-between gap-3">
                     <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-800">
                       <Icon className="w-4 h-4 text-emerald-600" />
                       <span>{svc.turnaround}</span>
@@ -558,7 +558,7 @@ export default function ServicesPage() {
                 <MotionCard
                   key={svc.id}
                   id={svc.id}
-                  className="scroll-mt-28 bg-white border border-slate-200/90 hover:border-emerald-500 rounded-2xl overflow-hidden shadow-sm transition-all flex flex-col justify-between group"
+                  className="scroll-mt-28 bg-white border border-slate-300 hover:border-emerald-500 rounded-md overflow-hidden shadow-sm transition-all flex flex-col justify-between group"
                 >
                   <div>
                     <div className="relative h-48 w-full bg-slate-100 overflow-hidden">
@@ -600,7 +600,7 @@ export default function ServicesPage() {
                     </div>
                   </div>
 
-                  <div className="px-5 py-3.5 bg-[#f8faf9] border-t border-slate-100 flex items-center justify-between gap-2">
+                  <div className="px-5 py-3.5 bg-[#f8faf9] border-t border-slate-200 flex items-center justify-between gap-2">
                     <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-800">
                       <Icon className="w-3.5 h-3.5 text-emerald-600" />
                       <span>{svc.turnaround}</span>
@@ -643,7 +643,7 @@ export default function ServicesPage() {
             {STANDARDS.map((item) => (
               <div
                 key={item.title}
-                className="group bg-[#f8faf9] border border-slate-200/90 hover:border-emerald-500 rounded-2xl overflow-hidden transition-all hover:shadow-md flex flex-col"
+                className="group bg-[#f8faf9] border border-slate-300 hover:border-emerald-500 rounded-md overflow-hidden transition-all hover:shadow-md flex flex-col"
               >
                 <div className="relative h-44 w-full bg-slate-100 overflow-hidden">
                   <Image

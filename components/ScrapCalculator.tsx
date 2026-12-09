@@ -98,7 +98,7 @@ export default function ScrapCalculator({
   };
 
   return (
-    <section id="calculator" className="py-16 md:py-24 bg-slate-50 border-t border-b border-slate-200">
+    <section id="calculator" className="py-16 md:py-24 bg-slate-50 border-t border-b border-slate-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
@@ -118,7 +118,7 @@ export default function ScrapCalculator({
         {/* Interactive Calculator Grid - Minimal radius */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           {/* Controls Panel (Left) */}
-          <div className="lg:col-span-7 bg-white border border-slate-200 p-5 sm:p-7 rounded-md shadow-sm">
+          <div className="lg:col-span-7 bg-white border border-slate-300 p-5 sm:p-7 rounded-md shadow-sm">
             <h3 className="font-heading font-bold text-base text-slate-900 mb-5">
               Vehicle Specifications
             </h3>
@@ -144,7 +144,7 @@ export default function ScrapCalculator({
                     className={`p-2.5 rounded text-left transition-colors cursor-pointer border ${
                       vehicleType === item.id
                         ? 'bg-emerald-50 border-emerald-600 text-emerald-950 font-bold'
-                        : 'bg-white border-slate-200 text-slate-700 hover:border-slate-300'
+                        : 'bg-white border-slate-300 text-slate-700 hover:border-slate-300'
                     }`}
                   >
                     <div className="font-semibold text-xs sm:text-sm">{item.label}</div>
@@ -175,7 +175,7 @@ export default function ScrapCalculator({
                       className={`px-2.5 py-1.5 rounded text-xs font-medium border text-center transition-colors cursor-pointer ${
                         fuelType === f.id
                           ? 'bg-emerald-50 border-emerald-600 text-emerald-800 font-bold'
-                          : 'bg-white border-slate-200 text-slate-800 hover:border-slate-300'
+                          : 'bg-white border-slate-300 text-slate-800 hover:border-slate-300'
                       }`}
                     >
                       {f.label}
@@ -202,7 +202,7 @@ export default function ScrapCalculator({
                       className={`px-2.5 py-1 rounded text-xs font-medium border text-left transition-colors cursor-pointer ${
                         condition === c.id
                           ? 'bg-emerald-50 border-emerald-600 text-emerald-800 font-bold'
-                          : 'bg-white border-slate-200 text-slate-800 hover:border-slate-300'
+                          : 'bg-white border-slate-300 text-slate-800 hover:border-slate-300'
                       }`}
                     >
                       {c.label}
@@ -259,7 +259,7 @@ export default function ScrapCalculator({
             </div>
 
             {/* Planned New Car Purchase Budget */}
-            <div className="pt-3.5 border-t border-slate-200">
+            <div className="pt-3.5 border-t border-slate-300">
               <div className="flex justify-between items-center mb-1.5">
                 <label htmlFor={budgetInputId} className="text-xs font-semibold text-slate-700">
                   Planning to buy a new car? (For 25% Road Tax Savings)

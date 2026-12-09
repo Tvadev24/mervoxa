@@ -80,7 +80,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
       <Navbar onOpenQuoteModal={() => setModalOpen(true)} />
 
       {/* Hero Header for City matching Mockup UI Theme */}
-      <section className="relative pt-36 pb-16 md:pt-40 md:pb-20 bg-gradient-to-b from-[#f0fdf4]/70 via-white to-white overflow-hidden border-b border-slate-100">
+      <section className="relative pt-36 pb-16 md:pt-40 md:pb-20 bg-gradient-to-b from-[#f0fdf4]/70 via-white to-white overflow-hidden border-b border-slate-200">
         <div className="absolute top-10 right-0 w-96 h-96 bg-emerald-200/40 rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -142,7 +142,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
 
             {/* Right Photo Column */}
             <div className="lg:col-span-5">
-              <div className="relative h-64 sm:h-72 w-full rounded-xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
+              <div className="relative h-64 sm:h-72 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
                   src={isBike ? '/images/scrap-bike-dismantle.jpg' : '/images/scrap-flatbed-suv.jpg'}
                   alt={`Scrap ${vehicleType} in ${cityName}`}
@@ -177,7 +177,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-[#f8faf9] border border-slate-200/90 rounded-xl overflow-hidden shadow-sm hover:border-emerald-500 transition-all flex flex-col">
+            <div className="bg-[#f8faf9] border border-slate-300 rounded-md overflow-hidden shadow-sm hover:border-emerald-500 transition-all flex flex-col">
               <div className="relative h-44 w-full bg-slate-100">
                 <Image
                   src="/images/scrap-technician-hood.jpg"
@@ -202,7 +202,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
               </div>
             </div>
 
-            <div className="bg-[#f8faf9] border border-slate-200/90 rounded-xl overflow-hidden shadow-sm hover:border-emerald-500 transition-all flex flex-col">
+            <div className="bg-[#f8faf9] border border-slate-300 rounded-md overflow-hidden shadow-sm hover:border-emerald-500 transition-all flex flex-col">
               <div className="relative h-44 w-full bg-slate-100">
                 <Image
                   src="/images/scrap-crane-crush.jpg"
@@ -227,7 +227,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
               </div>
             </div>
 
-            <div className="bg-[#f8faf9] border border-slate-200/90 rounded-xl overflow-hidden shadow-sm hover:border-emerald-500 transition-all flex flex-col">
+            <div className="bg-[#f8faf9] border border-slate-300 rounded-md overflow-hidden shadow-sm hover:border-emerald-500 transition-all flex flex-col">
               <div className="relative h-44 w-full bg-slate-100">
                 <Image
                   src="/images/hero-flatbed-pickup.jpg"

@@ -77,7 +77,7 @@ export default function TeamPage() {
       <Navbar onOpenQuoteModal={() => setModalOpen(true)} />
 
       {/* Hero Header matching Mockup UI Theme */}
-      <section className="relative pt-36 pb-16 md:pt-40 md:pb-20 bg-gradient-to-b from-[#f0fdf4]/70 via-white to-white overflow-hidden border-b border-slate-100">
+      <section className="relative pt-36 pb-16 md:pt-40 md:pb-20 bg-gradient-to-b from-[#f0fdf4]/70 via-white to-white overflow-hidden border-b border-slate-200">
         <div className="absolute top-10 right-0 w-96 h-96 bg-emerald-200/40 rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -98,7 +98,7 @@ export default function TeamPage() {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
+              <div className="relative h-60 sm:h-72 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
                   src="/images/scrap-technician-hood.jpg"
                   alt="Mervoxa Automotive Scrappage & RTO Engineering Team"
@@ -129,7 +129,7 @@ export default function TeamPage() {
             {team.map((member, idx) => (
               <MotionCard
                 key={idx}
-                className="bg-white border border-slate-200/90 rounded-xl overflow-hidden hover:border-emerald-500 hover:shadow-md transition-all flex flex-col justify-between"
+                className="bg-white border border-slate-300 rounded-md overflow-hidden hover:border-emerald-500 hover:shadow-md transition-all flex flex-col justify-between"
               >
                 {/* Photo Header */}
                 <div className="relative h-56 w-full bg-slate-100">
@@ -165,7 +165,7 @@ export default function TeamPage() {
                     </p>
                   </div>
 
-                  <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+                  <div className="pt-3 border-t border-slate-200 flex items-center justify-between text-xs">
                     <span className="flex items-center gap-1 text-emerald-600 font-semibold">
                       <CheckCircle2 className="w-3.5 h-3.5" />
                       <span>MoRTH Certified</span>

@@ -110,7 +110,7 @@ export default function AboutUsPage() {
       {/* ========================================================
           1. HERO SECTION: Corporate Introduction
          ======================================================== */}
-      <section className="relative pt-36 pb-16 md:pt-40 md:pb-24 bg-gradient-to-b from-[#f0fdf4]/80 via-white to-white overflow-hidden border-b border-slate-100">
+      <section className="relative pt-36 pb-16 md:pt-40 md:pb-24 bg-gradient-to-b from-[#f0fdf4]/80 via-white to-white overflow-hidden border-b border-slate-200">
         <div className="absolute top-10 right-0 w-96 h-96 bg-emerald-200/40 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute -bottom-10 left-0 w-72 h-72 bg-emerald-100/30 rounded-full blur-2xl pointer-events-none" />
 
@@ -155,7 +155,7 @@ export default function AboutUsPage() {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative h-72 sm:h-80 lg:h-96 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
+              <div className="relative h-72 sm:h-80 lg:h-96 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
                   src="/images/scrap-parts-flatlay.jpg"
                   alt="Sorted Recycled Automotive Components & Vehicle Scrapping"
@@ -188,7 +188,7 @@ export default function AboutUsPage() {
             
             {/* Left Column: Visual Industrial Showcase */}
             <div className="lg:col-span-6 relative">
-              <div className="relative h-80 sm:h-96 lg:h-[460px] rounded-xl overflow-hidden border-2 border-emerald-100 shadow-sm bg-slate-100">
+              <div className="relative h-80 sm:h-96 lg:h-[460px] rounded-md overflow-hidden border-2 border-emerald-100 shadow-sm bg-slate-100">
                 <Image
                   src="/images/scrap-doors-warehouse.jpg"
                   alt="Mervoxa Automotive Dismantling & Sorted Doors Warehouse"
@@ -212,7 +212,7 @@ export default function AboutUsPage() {
               </div>
 
               {/* Floating Stat Badge */}
-              <div className="absolute -bottom-6 -right-4 sm:right-6 bg-[#034435] text-white p-5 rounded-lg border-2 border-emerald-400 shadow-xl hidden sm:block max-w-xs">
+              <div className="absolute -bottom-6 -right-4 sm:right-6 bg-[#034435] text-white p-5 rounded-md border-2 border-emerald-400 shadow-xl hidden sm:block max-w-xs">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-md bg-emerald-500/20 flex items-center justify-center text-emerald-400">
                     <Building2 className="w-5 h-5" />
@@ -267,12 +267,12 @@ export default function AboutUsPage() {
               </div>
 
               {/* Parent Companies Showcase Block */}
-              <div className="pt-5 border-t border-slate-200">
+              <div className="pt-5 border-t border-slate-300">
                 <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-700 mb-3">
                   Parent Companies &amp; Corporate Heritage
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                  <div className="bg-[#f8faf9] border border-slate-200 rounded-lg p-4 flex items-start gap-3">
+                  <div className="bg-[#f8faf9] border border-slate-300 rounded-md p-4 flex items-start gap-3">
                     <div className="w-9 h-9 rounded-md bg-emerald-100 text-emerald-800 flex items-center justify-center flex-shrink-0">
                       <Building2 className="w-5 h-5 text-emerald-700" />
                     </div>
@@ -289,7 +289,7 @@ export default function AboutUsPage() {
                     </div>
                   </div>
 
-                  <div className="bg-[#f8faf9] border border-slate-200 rounded-lg p-4 flex items-start gap-3">
+                  <div className="bg-[#f8faf9] border border-slate-300 rounded-md p-4 flex items-start gap-3">
                     <div className="w-9 h-9 rounded-md bg-emerald-100 text-emerald-800 flex items-center justify-center flex-shrink-0">
                       <Building2 className="w-5 h-5 text-emerald-700" />
                     </div>
@@ -326,7 +326,7 @@ export default function AboutUsPage() {
       {/* ========================================================
           3. VISION & MISSION: Strategic Roadmap
          ======================================================== */}
-      <section className="py-16 md:py-20 bg-[#f8faf9] border-t border-b border-slate-200">
+      <section className="py-16 md:py-20 bg-[#f8faf9] border-t border-b border-slate-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <div className="max-w-3xl mx-auto text-center mb-14">
@@ -344,11 +344,11 @@ export default function AboutUsPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
             
             {/* Vision Card */}
-            <div className="bg-white border-2 border-emerald-200/80 rounded-xl p-8 sm:p-10 shadow-sm flex flex-col justify-between relative overflow-hidden group hover:border-emerald-500 transition-all">
+            <div className="bg-white border-2 border-emerald-200/80 rounded-md p-8 sm:p-10 shadow-sm flex flex-col justify-between relative overflow-hidden group hover:border-emerald-500 transition-all">
               <div className="absolute top-0 right-0 w-36 h-36 bg-emerald-50 rounded-bl-full -z-0 pointer-events-none transition-transform group-hover:scale-110" />
 
               <div className="relative z-10 space-y-4">
-                <div className="w-14 h-14 rounded-lg bg-[#034435] text-white flex items-center justify-center shadow-md">
+                <div className="w-14 h-14 rounded-md bg-[#034435] text-white flex items-center justify-center shadow-md">
                   <Compass className="w-7 h-7 text-emerald-400 stroke-[2.2]" />
                 </div>
 
@@ -366,7 +366,7 @@ export default function AboutUsPage() {
                   circular economy for future generations.
                 </p>
 
-                <div className="pt-4 border-t border-slate-100 space-y-2.5 text-xs text-slate-800">
+                <div className="pt-4 border-t border-slate-200 space-y-2.5 text-xs text-slate-800">
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0" />
                     <span>Nationwide Pan-India collection &amp; dismantling coverage</span>
@@ -382,18 +382,18 @@ export default function AboutUsPage() {
                 </div>
               </div>
 
-              <div className="mt-8 pt-4 border-t border-slate-100 text-xs font-bold text-emerald-700 flex items-center gap-1.5">
+              <div className="mt-8 pt-4 border-t border-slate-200 text-xs font-bold text-emerald-700 flex items-center gap-1.5">
                 <span>Aiming for Greener Indian Highways</span>
                 <Sparkles className="w-3.5 h-3.5 text-emerald-500" />
               </div>
             </div>
 
             {/* Mission Card */}
-            <div className="bg-[#034435] text-white rounded-xl p-8 sm:p-10 shadow-sm flex flex-col justify-between relative overflow-hidden group">
+            <div className="bg-[#034435] text-white rounded-md p-8 sm:p-10 shadow-sm flex flex-col justify-between relative overflow-hidden group">
               <div className="absolute top-0 right-0 w-36 h-36 bg-emerald-500/10 rounded-bl-full -z-0 pointer-events-none transition-transform group-hover:scale-110" />
 
               <div className="relative z-10 space-y-4">
-                <div className="w-14 h-14 rounded-lg bg-white/10 border border-white/20 text-white flex items-center justify-center shadow-md">
+                <div className="w-14 h-14 rounded-md bg-white/10 border border-white/20 text-white flex items-center justify-center shadow-md">
                   <Target className="w-7 h-7 text-emerald-300 stroke-[2.2]" />
                 </div>
 
@@ -457,11 +457,11 @@ export default function AboutUsPage() {
           </div>
 
           {/* Detailed Feature Comparison Table */}
-          <div className="bg-white border border-slate-200/90 rounded-xl overflow-hidden shadow-sm">
+          <div className="bg-white border border-slate-300 rounded-md overflow-hidden shadow-sm">
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse min-w-[640px]">
                 <thead>
-                  <tr className="border-b border-slate-200 bg-slate-50">
+                  <tr className="border-b border-slate-300 bg-slate-50">
                     <th className="py-4 px-6 text-xs font-bold text-slate-700 uppercase tracking-wider w-1/4">
                       Key Parameter
                     </th>
@@ -506,7 +506,7 @@ export default function AboutUsPage() {
 
           {/* Quick Highlight Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10">
-            <div className="bg-[#f8faf9] border border-slate-200/90 rounded-lg p-5 space-y-2">
+            <div className="bg-[#f8faf9] border border-slate-300 rounded-md p-5 space-y-2">
               <div className="w-10 h-10 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center">
                 <FileCheck2 className="w-5 h-5" />
               </div>
@@ -516,7 +516,7 @@ export default function AboutUsPage() {
               </p>
             </div>
 
-            <div className="bg-[#f8faf9] border border-slate-200/90 rounded-lg p-5 space-y-2">
+            <div className="bg-[#f8faf9] border border-slate-300 rounded-md p-5 space-y-2">
               <div className="w-10 h-10 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center">
                 <Banknote className="w-5 h-5" />
               </div>
@@ -526,7 +526,7 @@ export default function AboutUsPage() {
               </p>
             </div>
 
-            <div className="bg-[#f8faf9] border border-slate-200/90 rounded-lg p-5 space-y-2">
+            <div className="bg-[#f8faf9] border border-slate-300 rounded-md p-5 space-y-2">
               <div className="w-10 h-10 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center">
                 <Truck className="w-5 h-5" />
               </div>
@@ -536,7 +536,7 @@ export default function AboutUsPage() {
               </p>
             </div>
 
-            <div className="bg-[#f8faf9] border border-slate-200/90 rounded-lg p-5 space-y-2">
+            <div className="bg-[#f8faf9] border border-slate-300 rounded-md p-5 space-y-2">
               <div className="w-10 h-10 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center">
                 <Award className="w-5 h-5" />
               </div>
@@ -553,7 +553,7 @@ export default function AboutUsPage() {
       {/* ========================================================
           5. CORE VALUES: Operational Principles
          ======================================================== */}
-      <section className="py-16 md:py-24 bg-[#f8faf9] border-t border-slate-200">
+      <section className="py-16 md:py-24 bg-[#f8faf9] border-t border-slate-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <div className="max-w-3xl mx-auto text-center mb-14">
@@ -574,10 +574,10 @@ export default function AboutUsPage() {
               return (
                 <MotionCard
                   key={idx}
-                  className="bg-white border border-slate-200/90 hover:border-emerald-500 rounded-xl p-7 shadow-sm transition-all group flex flex-col justify-between"
+                  className="bg-white border border-slate-300 hover:border-emerald-500 rounded-md p-7 shadow-sm transition-all group flex flex-col justify-between"
                 >
                   <div className="space-y-4">
-                    <div className="w-12 h-12 rounded-lg bg-emerald-50 border border-emerald-100 text-emerald-600 flex items-center justify-center group-hover:bg-[#034435] group-hover:text-emerald-400 transition-colors">
+                    <div className="w-12 h-12 rounded-md bg-emerald-50 border border-emerald-100 text-emerald-600 flex items-center justify-center group-hover:bg-[#034435] group-hover:text-emerald-400 transition-colors">
                       <Icon className="w-6 h-6 stroke-[2]" />
                     </div>
 
@@ -590,7 +590,7 @@ export default function AboutUsPage() {
                     </p>
                   </div>
 
-                  <div className="mt-6 pt-4 border-t border-slate-100 flex items-center gap-1.5 text-[11px] font-bold text-emerald-700">
+                  <div className="mt-6 pt-4 border-t border-slate-200 flex items-center gap-1.5 text-[11px] font-bold text-emerald-700">
                     <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
                     <span>Mervoxa Standard Verified</span>
                   </div>
@@ -605,7 +605,7 @@ export default function AboutUsPage() {
       {/* ========================================================
           6. INFRASTRUCTURE & YARD OPERATIONS GALLERY
          ======================================================== */}
-      <section className="py-16 md:py-20 bg-white border-t border-slate-200">
+      <section className="py-16 md:py-20 bg-white border-t border-slate-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-[11px] font-bold text-emerald-800 tracking-wide mb-3">
@@ -648,7 +648,7 @@ export default function AboutUsPage() {
             ].map((item) => (
               <div
                 key={item.title}
-                className="group bg-[#f8faf9] border border-slate-200/90 hover:border-emerald-500 rounded-2xl overflow-hidden transition-all hover:shadow-md flex flex-col"
+                className="group bg-[#f8faf9] border border-slate-300 hover:border-emerald-500 rounded-md overflow-hidden transition-all hover:shadow-md flex flex-col"
               >
                 <div className="relative h-48 w-full bg-slate-100 overflow-hidden">
                   <Image

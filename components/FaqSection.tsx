@@ -45,7 +45,7 @@ export default function FaqSection() {
   ];
 
   return (
-    <section id="faqs" className="py-16 md:py-24 bg-slate-50 border-t border-b border-slate-200">
+    <section id="faqs" className="py-16 md:py-24 bg-slate-50 border-t border-b border-slate-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center mb-12">
@@ -68,7 +68,7 @@ export default function FaqSection() {
             return (
               <MotionCard
                 key={idx}
-                className="bg-white border border-slate-200 rounded overflow-hidden transition-all shadow-sm"
+                className="bg-white border border-slate-300 rounded overflow-hidden transition-all shadow-sm"
                 hover={false}>
                 <button
                   type="button"
@@ -84,7 +84,7 @@ export default function FaqSection() {
                 </button>
 
                 {isOpen && (
-                  <div className="px-4 pb-4 pt-1 text-xs sm:text-sm text-slate-800 leading-relaxed border-t border-slate-100">
+                  <div className="px-4 pb-4 pt-1 text-xs sm:text-sm text-slate-800 leading-relaxed border-t border-slate-200">
                     {faq.a}
                   </div>
                 )}

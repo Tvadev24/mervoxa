@@ -111,10 +111,10 @@ export default function RcStatusReport({
   return (
     <div className="space-y-8">
       {/* Search Card */}
-      <div className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
+      <div className="bg-white border border-slate-300 rounded-md p-6 sm:p-8 shadow-sm">
         <form onSubmit={handleSubmit} className="space-y-4">
           <div className="flex flex-col sm:flex-row gap-3">
-            <div className="relative flex-1 flex items-center bg-[#f8faf9] border border-slate-300 focus-within:border-emerald-600 focus-within:ring-4 focus-within:ring-emerald-500/10 rounded-xl px-4 py-3 transition-all">
+            <div className="relative flex-1 flex items-center bg-[#f8faf9] border border-slate-300 focus-within:border-emerald-600 focus-within:ring-4 focus-within:ring-emerald-500/10 rounded-md px-4 py-3 transition-all">
               <div className="flex flex-col items-center justify-center pr-3 mr-3 border-r border-slate-300 select-none">
                 <span className="w-2.5 h-2.5 rounded-full bg-blue-600 mb-0.5" />
                 <span className="text-[9px] font-mono font-extrabold text-blue-800 tracking-tighter">
@@ -135,7 +135,7 @@ export default function RcStatusReport({
             <button
               type="submit"
               disabled={loading}
-              className="px-7 py-3.5 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#059669] hover:bg-[#047857] disabled:opacity-60 transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-none whitespace-nowrap"
+              className="px-7 py-3.5 rounded-md text-xs sm:text-sm font-bold text-white bg-[#059669] hover:bg-[#047857] disabled:opacity-60 transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-none whitespace-nowrap"
             >
               {loading ? (
                 <>
@@ -159,7 +159,7 @@ export default function RcStatusReport({
                 key={plate}
                 type="button"
                 onClick={() => handleSampleClick(plate)}
-                className="px-2.5 py-1 rounded-md bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 border border-slate-200 font-mono text-[11px] font-bold text-slate-700 transition-colors cursor-pointer shadow-none"
+                className="px-2.5 py-1 rounded-md bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 border border-slate-300 font-mono text-[11px] font-bold text-slate-700 transition-colors cursor-pointer shadow-none"
               >
                 {plate}
               </button>
@@ -168,7 +168,7 @@ export default function RcStatusReport({
         </form>
 
         {error && (
-          <div className="mt-5 p-4 rounded-xl bg-rose-50 border border-rose-200 text-xs sm:text-sm text-rose-800 flex items-start gap-2.5 font-medium">
+          <div className="mt-5 p-4 rounded-md bg-rose-50 border border-rose-200 text-xs sm:text-sm text-rose-800 flex items-start gap-2.5 font-medium">
             <AlertTriangle className="w-4 h-4 text-rose-600 flex-shrink-0 mt-0.5" />
             <span>{error}</span>
           </div>
@@ -177,7 +177,7 @@ export default function RcStatusReport({
 
       {/* Loading Skeleton */}
       {loading && (
-        <div className="bg-white border border-slate-200 rounded-2xl p-8 text-center space-y-3">
+        <div className="bg-white border border-slate-300 rounded-md p-8 text-center space-y-3">
           <Loader2 className="w-8 h-8 text-emerald-600 animate-spin mx-auto" />
           <div className="font-heading font-bold text-base text-slate-900">
             Retrieving Vehicle Registration &amp; Statutory Paper Status...
@@ -193,7 +193,7 @@ export default function RcStatusReport({
         <div className="space-y-6 animate-fadeIn">
           {/* Transparent Source Mode Banner */}
           {record.source === 'demo_preview' ? (
-            <div className="p-4 rounded-xl bg-amber-50 border border-amber-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div className="p-4 rounded-md bg-amber-50 border border-amber-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div className="flex items-start gap-2.5 text-xs text-amber-900 leading-relaxed">
                 <Info className="w-4 h-4 text-amber-700 flex-shrink-0 mt-0.5" />
                 <div>
@@ -208,14 +208,14 @@ export default function RcStatusReport({
                 href="https://vahan.parivahan.gov.in/nrservices/faces/user/citizen/citizenlogin.xhtml"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white border border-amber-300 text-[11px] font-bold text-amber-900 hover:bg-amber-100 transition-colors whitespace-nowrap flex-shrink-0"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md bg-white border border-amber-300 text-[11px] font-bold text-amber-900 hover:bg-amber-100 transition-colors whitespace-nowrap flex-shrink-0"
               >
                 <span>Open Official Parivahan</span>
                 <ExternalLink className="w-3.5 h-3.5" />
               </a>
             </div>
           ) : (
-            <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-between gap-3 text-xs text-emerald-900">
+            <div className="p-4 rounded-md bg-emerald-50 border border-emerald-200 flex items-center justify-between gap-3 text-xs text-emerald-900">
               <div className="flex items-center gap-2 font-semibold">
                 <ShieldCheck className="w-4 h-4 text-emerald-600" />
                 <span>{record.providerLabel}</span>
@@ -227,7 +227,7 @@ export default function RcStatusReport({
           )}
 
           {/* Top Vehicle Identity Dossier Card */}
-          <div className="bg-[#034435] text-white rounded-2xl p-6 sm:p-8 shadow-sm relative overflow-hidden">
+          <div className="bg-[#034435] text-white rounded-md p-6 sm:p-8 shadow-sm relative overflow-hidden">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center relative z-10">
               <div className="lg:col-span-7 space-y-3">
                 <div className="flex flex-wrap items-center gap-3">
@@ -255,21 +255,21 @@ export default function RcStatusReport({
                 </h2>
 
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2 text-xs">
-                  <div className="bg-white/10 rounded-lg p-2.5 border border-white/10">
+                  <div className="bg-white/10 rounded-md p-2.5 border border-white/10">
                     <div className="text-emerald-300/80 text-[10px] uppercase font-mono">Owner</div>
                     <div className="font-bold text-white mt-0.5 truncate">{record.ownerNameMasked}</div>
                   </div>
-                  <div className="bg-white/10 rounded-lg p-2.5 border border-white/10">
+                  <div className="bg-white/10 rounded-md p-2.5 border border-white/10">
                     <div className="text-emerald-300/80 text-[10px] uppercase font-mono">Fuel / Norms</div>
                     <div className="font-bold text-white mt-0.5 truncate">
                       {record.fuelType} &bull; {record.emissionNorms.replace('BHARAT STAGE ', 'BS-')}
                     </div>
                   </div>
-                  <div className="bg-white/10 rounded-lg p-2.5 border border-white/10">
+                  <div className="bg-white/10 rounded-md p-2.5 border border-white/10">
                     <div className="text-emerald-300/80 text-[10px] uppercase font-mono">Reg Date</div>
                     <div className="font-bold text-white mt-0.5">{record.registrationDate}</div>
                   </div>
-                  <div className="bg-white/10 rounded-lg p-2.5 border border-white/10">
+                  <div className="bg-white/10 rounded-md p-2.5 border border-white/10">
                     <div className="text-emerald-300/80 text-[10px] uppercase font-mono">Vehicle Age</div>
                     <div className="font-bold text-white mt-0.5">{record.vehicleAgeYears} Years</div>
                   </div>
@@ -281,7 +281,7 @@ export default function RcStatusReport({
               </div>
 
               {/* Right Scrapping Eligibility Box */}
-              <div className="lg:col-span-5 bg-white text-slate-900 rounded-xl p-5 space-y-3">
+              <div className="lg:col-span-5 bg-white text-slate-900 rounded-md p-5 space-y-3">
                 <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-100 text-[11px] font-bold text-emerald-800 uppercase">
                   <ShieldCheck className="w-3.5 h-3.5 text-emerald-700" />
                   <span>{record.scrappingEligibility.badge}</span>
@@ -289,7 +289,7 @@ export default function RcStatusReport({
                 <p className="text-xs text-slate-800 leading-relaxed">
                   {record.scrappingEligibility.reason}
                 </p>
-                <div className="text-xs font-bold text-emerald-800 bg-emerald-50 border border-emerald-200 rounded-lg px-3 py-2">
+                <div className="text-xs font-bold text-emerald-800 bg-emerald-50 border border-emerald-200 rounded-md px-3 py-2">
                   {record.scrappingEligibility.estimatedTaxRebate}
                 </div>
                 <button
@@ -314,7 +314,7 @@ export default function RcStatusReport({
               <button
                 type="button"
                 onClick={() => window.print()}
-                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold text-slate-700 hover:border-emerald-600 hover:text-emerald-700 transition-colors cursor-pointer shadow-none"
+                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md border border-slate-300 text-xs font-semibold text-slate-700 hover:border-emerald-600 hover:text-emerald-700 transition-colors cursor-pointer shadow-none"
               >
                 <Printer className="w-3.5 h-3.5" />
                 <span>Print Status</span>
@@ -323,7 +323,7 @@ export default function RcStatusReport({
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {/* 1. RC Status */}
-              <div className="bg-white border border-slate-200 rounded-xl p-5 space-y-2.5">
+              <div className="bg-white border border-slate-300 rounded-md p-5 space-y-2.5">
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2 font-heading font-bold text-sm text-slate-900">
                     <Car className="w-4 h-4 text-emerald-600" />
@@ -345,7 +345,7 @@ export default function RcStatusReport({
               </div>
 
               {/* 2. Fitness Certificate */}
-              <div className="bg-white border border-slate-200 rounded-xl p-5 space-y-2.5">
+              <div className="bg-white border border-slate-300 rounded-md p-5 space-y-2.5">
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2 font-heading font-bold text-sm text-slate-900">
                     <HeartPulse className="w-4 h-4 text-emerald-600" />
@@ -367,7 +367,7 @@ export default function RcStatusReport({
               </div>
 
               {/* 3. Motor Insurance */}
-              <div className="bg-white border border-slate-200 rounded-xl p-5 space-y-2.5">
+              <div className="bg-white border border-slate-300 rounded-md p-5 space-y-2.5">
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2 font-heading font-bold text-sm text-slate-900">
                     <Shield className="w-4 h-4 text-emerald-600" />
@@ -389,7 +389,7 @@ export default function RcStatusReport({
               </div>
 
               {/* 4. PUCC Pollution Certificate */}
-              <div className="bg-white border border-slate-200 rounded-xl p-5 space-y-2.5">
+              <div className="bg-white border border-slate-300 rounded-md p-5 space-y-2.5">
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2 font-heading font-bold text-sm text-slate-900">
                     <Wind className="w-4 h-4 text-emerald-600" />
@@ -411,7 +411,7 @@ export default function RcStatusReport({
               </div>
 
               {/* 5. Road Tax Status */}
-              <div className="bg-white border border-slate-200 rounded-xl p-5 space-y-2.5">
+              <div className="bg-white border border-slate-300 rounded-md p-5 space-y-2.5">
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2 font-heading font-bold text-sm text-slate-900">
                     <Receipt className="w-4 h-4 text-emerald-600" />
@@ -433,7 +433,7 @@ export default function RcStatusReport({
               </div>
 
               {/* 6. Hypothecation / Bank NOC */}
-              <div className="bg-white border border-slate-200 rounded-xl p-5 space-y-2.5">
+              <div className="bg-white border border-slate-300 rounded-md p-5 space-y-2.5">
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2 font-heading font-bold text-sm text-slate-900">
                     <Landmark className="w-4 h-4 text-emerald-600" />
@@ -458,7 +458,7 @@ export default function RcStatusReport({
               </div>
 
               {/* 7. Blacklist & Pending e-Challan */}
-              <div className="bg-white border border-slate-200 rounded-xl p-5 space-y-2.5 sm:col-span-2 lg:col-span-3">
+              <div className="bg-white border border-slate-300 rounded-md p-5 space-y-2.5 sm:col-span-2 lg:col-span-3">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-center gap-2 font-heading font-bold text-sm text-slate-900">
                     <FileWarning className="w-4 h-4 text-emerald-600" />

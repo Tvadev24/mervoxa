@@ -124,7 +124,7 @@ export default function CircularEconomySection() {
   ];
 
   return (
-    <section className="py-16 md:py-24 bg-white border-t border-b border-slate-200">
+    <section className="py-16 md:py-24 bg-white border-t border-b border-slate-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <MotionReveal className="max-w-3xl mx-auto text-center mb-12">
@@ -146,7 +146,7 @@ export default function CircularEconomySection() {
           {steps.map((step, idx) => (
             <MotionCard
               key={idx}
-              className="group h-full bg-white border border-slate-200 p-5 rounded-md flex flex-col justify-between
+              className="group h-full bg-white border border-slate-300 p-5 rounded-md flex flex-col justify-between
                 shadow-[0_6px_18px_-14px_rgba(2,44,34,0.3)]
                 hover:border-emerald-500 hover:shadow-[0_16px_34px_-18px_rgba(2,44,34,0.34)]
                 transition-[border-color,box-shadow] duration-300"
@@ -164,7 +164,7 @@ export default function CircularEconomySection() {
                 </p>
               </div>
 
-              <div className="mt-5 pt-3.5 border-t border-slate-200">
+              <div className="mt-5 pt-3.5 border-t border-slate-300">
                 <span className="inline-flex items-center gap-2 text-[11px] font-semibold text-emerald-700">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0" />
                   {step.stat}
@@ -176,7 +176,7 @@ export default function CircularEconomySection() {
 
         {/* Real Industrial Photography Banner - Minimal radius */}
         <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div className="relative h-60 rounded-md overflow-hidden border border-slate-200">
+          <div className="relative h-60 rounded-md overflow-hidden border border-slate-300">
             <Image
               src="/images/scrap-yard-stacks.jpg"
               alt="Automotive Material Baling & Scrapping Yard"
@@ -190,7 +190,7 @@ export default function CircularEconomySection() {
             </div>
           </div>
 
-          <div className="relative h-60 rounded-md overflow-hidden border border-slate-200">
+          <div className="relative h-60 rounded-md overflow-hidden border border-slate-300">
             <Image
               src="/images/scrap-steel-bales.jpg"
               alt="Secondary Steel Circularity & Scrap Bales"

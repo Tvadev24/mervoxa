@@ -95,7 +95,7 @@ export default function GuidesPage() {
       <Navbar onOpenQuoteModal={() => setModalOpen(true)} />
 
       {/* Hero Header matching Mockup UI Theme */}
-      <section className="relative pt-36 pb-16 md:pt-40 md:pb-20 bg-gradient-to-b from-[#f0fdf4]/70 via-white to-white overflow-hidden border-b border-slate-100">
+      <section className="relative pt-36 pb-16 md:pt-40 md:pb-20 bg-gradient-to-b from-[#f0fdf4]/70 via-white to-white overflow-hidden border-b border-slate-200">
         <div className="absolute top-10 right-0 w-96 h-96 bg-emerald-200/40 rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -116,7 +116,7 @@ export default function GuidesPage() {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
+              <div className="relative h-60 sm:h-72 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
                   src="/images/scrap-parts-flatlay.jpg"
                   alt="Sorted Vehicle Parts & Scrappage Policy Knowledgebase"
@@ -146,12 +146,12 @@ export default function GuidesPage() {
           {guides.map((g, idx) => (
             <MotionCard
               key={idx}
-              className="bg-white border border-slate-200/90 rounded-xl p-6 sm:p-8 shadow-sm hover:border-emerald-500/80 transition-all"
+              className="bg-white border border-slate-300 rounded-md p-6 sm:p-8 shadow-sm hover:border-emerald-500/80 transition-all"
                 self>
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
                 {/* Thumbnail Frame */}
                 <div className="lg:col-span-4">
-                  <div className="relative h-52 sm:h-56 w-full rounded-xl overflow-hidden border border-slate-200 bg-slate-100">
+                  <div className="relative h-52 sm:h-56 w-full rounded-md overflow-hidden border border-slate-300 bg-slate-100">
                     <Image
                       src={g.image}
                       alt={g.title}

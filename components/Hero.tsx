@@ -33,7 +33,7 @@ export default function Hero({ onCheckVehicle, onOpenQuoteModal }: HeroProps) {
   };
 
   return (
-    <section className="relative overflow-hidden bg-[#f7fcfa] border-b border-slate-100">
+    <section className="relative overflow-hidden bg-[#f7fcfa] border-b border-slate-200">
 
       {/* ---------- Ambient background ---------- */}
       <div className="pointer-events-none absolute -top-32 -right-24 w-[620px] h-[620px] rounded-full bg-gradient-to-bl from-emerald-200/50 via-emerald-100/30 to-transparent blur-3xl" />
@@ -61,7 +61,7 @@ export default function Hero({ onCheckVehicle, onOpenQuoteModal }: HeroProps) {
             {/* Registration search */}
             <form
               onSubmit={handleSubmit}
-              className="bg-white p-1.5 pl-4 rounded-full border border-slate-200 focus-within:border-emerald-600 focus-within:ring-4 focus-within:ring-emerald-500/10 shadow-[0_8px_24px_-12px_rgba(2,44,34,0.25)] flex items-center justify-between max-w-xl transition-all"
+              className="bg-white p-1.5 pl-4 rounded-full border border-slate-300 focus-within:border-emerald-600 focus-within:ring-4 focus-within:ring-emerald-500/10 shadow-[0_8px_24px_-12px_rgba(2,44,34,0.25)] flex items-center justify-between max-w-xl transition-all"
             >
               <div className="flex items-center gap-2 flex-1 min-w-0 pr-2">
                 <Car className="w-5 h-5 text-emerald-600 flex-shrink-0" />

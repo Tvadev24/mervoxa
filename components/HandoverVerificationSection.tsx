@@ -13,7 +13,7 @@ export default function HandoverVerificationSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Main Verification Card matching Mockup */}
-        <div className="bg-white border border-slate-200/90 rounded-xl p-6 sm:p-10 shadow-sm overflow-hidden">
+        <div className="bg-white border border-slate-300 rounded-md p-6 sm:p-10 shadow-sm overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             
             {/* Left Column: Text & Guarantees */}
@@ -54,7 +54,7 @@ export default function HandoverVerificationSection() {
 
             {/* Right Column: Inspection Photograph */}
             <div className="lg:col-span-5 relative">
-              <div className="relative h-64 sm:h-72 w-full rounded-lg overflow-hidden border border-slate-200 shadow-md bg-slate-100">
+              <div className="relative h-64 sm:h-72 w-full rounded-md overflow-hidden border border-slate-300 shadow-md bg-slate-100">
                 <Image
                   src="/images/scrap-technician-hood.jpg"
                   alt="Mervoxa Authorised Vehicle Inspection"

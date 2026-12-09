@@ -95,7 +95,7 @@ export default function CoverageNetwork() {
   };
 
   return (
-    <section id="network" className="py-16 md:py-24 bg-slate-50 border-t border-b border-slate-200">
+    <section id="network" className="py-16 md:py-24 bg-slate-50 border-t border-b border-slate-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center mb-12">
@@ -122,7 +122,7 @@ export default function CoverageNetwork() {
               className={`px-3.5 py-1.5 rounded text-xs sm:text-sm font-bold transition-colors cursor-pointer border ${
                 selectedRegion === key
                   ? 'bg-emerald-600 border-emerald-600 text-white'
-                  : 'bg-white border-slate-200 text-slate-700 hover:border-slate-300'
+                  : 'bg-white border-slate-300 text-slate-700 hover:border-slate-300'
               }`}
             >
               {region.name}
@@ -131,7 +131,7 @@ export default function CoverageNetwork() {
         </div>
 
         {/* Active Region Detail Card - Minimal radius */}
-        <div className="bg-white border border-slate-200 rounded-md p-5 sm:p-8 shadow-sm">
+        <div className="bg-white border border-slate-300 rounded-md p-5 sm:p-8 shadow-sm">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             {/* Left Info */}
             <div className="lg:col-span-5 space-y-4">
@@ -176,7 +176,7 @@ export default function CoverageNetwork() {
             </div>
 
             {/* Right Cities Covered List - Minimal radius */}
-            <div className="lg:col-span-7 bg-slate-50 border border-slate-200 p-5 rounded">
+            <div className="lg:col-span-7 bg-slate-50 border border-slate-300 p-5 rounded">
               <div className="text-xs font-bold text-slate-700 uppercase tracking-wider mb-3.5 flex items-center justify-between">
                 <span>Key Serviced Cities &amp; Municipalities</span>
                 <span className="text-[11px] text-emerald-800 font-mono font-bold bg-emerald-100 px-2 py-0.5 rounded">
@@ -188,7 +188,7 @@ export default function CoverageNetwork() {
                 {regions[selectedRegion].cities.map((city, idx) => (
                   <div
                     key={idx}
-                    className="flex items-center gap-2 p-2 rounded bg-white border border-slate-200 text-xs text-slate-800 font-medium"
+                    className="flex items-center gap-2 p-2 rounded bg-white border border-slate-300 text-xs text-slate-800 font-medium"
                   >
                     <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" />
                     <span className="truncate">{city}</span>
@@ -196,7 +196,7 @@ export default function CoverageNetwork() {
                 ))}
               </div>
 
-              <div className="mt-4 pt-3 border-t border-slate-200 text-[11px] text-slate-800 flex items-center justify-between">
+              <div className="mt-4 pt-3 border-t border-slate-300 text-[11px] text-slate-800 flex items-center justify-between">
                 <span>Outside these areas? We also arrange pan-India inter-state transport.</span>
                 <Link href="/locations" className="text-emerald-700 hover:underline font-bold">
                   View Full Network &rarr;

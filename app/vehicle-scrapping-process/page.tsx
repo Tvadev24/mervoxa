@@ -95,7 +95,7 @@ export default function ProcessPage() {
       <Navbar onOpenQuoteModal={() => setModalOpen(true)} />
 
       {/* Hero Header matching Mockup UI Theme */}
-      <section className="relative pt-36 pb-16 md:pt-40 md:pb-20 bg-gradient-to-b from-[#f0fdf4]/70 via-white to-white overflow-hidden border-b border-slate-100">
+      <section className="relative pt-36 pb-16 md:pt-40 md:pb-20 bg-gradient-to-b from-[#f0fdf4]/70 via-white to-white overflow-hidden border-b border-slate-200">
         <div className="absolute top-10 right-0 w-96 h-96 bg-emerald-200/40 rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -133,7 +133,7 @@ export default function ProcessPage() {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative h-64 sm:h-72 lg:h-80 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
+              <div className="relative h-64 sm:h-72 lg:h-80 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
                   src="/images/scrap-yard-stacks.jpg"
                   alt="CCTV Monitored Industrial Vehicle Scrapping Facility"
@@ -165,7 +165,7 @@ export default function ProcessPage() {
             return (
               <MotionCard
                 key={idx}
-                className="bg-white border border-slate-200/90 rounded-xl p-6 sm:p-10 shadow-sm hover:border-emerald-500/80 transition-all"
+                className="bg-white border border-slate-300 rounded-md p-6 sm:p-10 shadow-sm hover:border-emerald-500/80 transition-all"
                 self>
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                   {/* Left Column */}
@@ -199,7 +199,7 @@ export default function ProcessPage() {
 
                   {/* Right Column: Visual Frame */}
                   <div className="lg:col-span-5">
-                    <div className="relative h-60 sm:h-64 w-full rounded-lg overflow-hidden border border-slate-200 shadow-md bg-slate-100">
+                    <div className="relative h-60 sm:h-64 w-full rounded-md overflow-hidden border border-slate-300 shadow-md bg-slate-100">
                       <Image
                         src={st.image}
                         alt={st.title}

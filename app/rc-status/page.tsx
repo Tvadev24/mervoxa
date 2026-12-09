@@ -31,7 +31,7 @@ function RcStatusContent() {
       />
 
       {/* Hero Header */}
-      <section className="relative pt-36 pb-14 md:pt-40 md:pb-16 bg-gradient-to-b from-[#f0fdf4]/75 via-white to-white overflow-hidden border-b border-slate-100">
+      <section className="relative pt-36 pb-14 md:pt-40 md:pb-16 bg-gradient-to-b from-[#f0fdf4]/75 via-white to-white overflow-hidden border-b border-slate-200">
         <div className="absolute top-10 right-0 w-96 h-96 bg-emerald-200/40 rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -68,7 +68,7 @@ function RcStatusContent() {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
+              <div className="relative h-60 sm:h-72 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
                   src="/images/scrap-technician-hood.jpg"
                   alt="Vehicle RC and Chassis Inspection"
@@ -93,7 +93,7 @@ function RcStatusContent() {
       </section>
 
       {/* Main Interactive Vehicle Paper Status Tool */}
-      <section className="py-12 md:py-16 bg-[#f8faf9] border-b border-slate-200">
+      <section className="py-12 md:py-16 bg-[#f8faf9] border-b border-slate-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <RcStatusReport
             initialReg={initialReg}
@@ -131,9 +131,9 @@ function RcStatusContent() {
             ].map((item) => (
               <div
                 key={item.title}
-                className="bg-[#f8faf9] border border-slate-200/90 rounded-xl p-6 space-y-2"
+                className="bg-[#f8faf9] border border-slate-300 rounded-md p-6 space-y-2"
               >
-                <div className="w-9 h-9 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center">
+                <div className="w-9 h-9 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center">
                   <ShieldCheck className="w-5 h-5" />
                 </div>
                 <h3 className="font-heading font-bold text-base text-slate-900">{item.title}</h3>

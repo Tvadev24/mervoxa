@@ -50,7 +50,7 @@ export default function InstantQuoteModal({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm animate-fadeIn">
-      <div className="relative w-full max-w-lg max-h-[90vh] overflow-y-auto bg-white border border-slate-200 rounded-xl p-6 sm:p-8 shadow-2xl">
+      <div className="relative w-full max-w-lg max-h-[90vh] overflow-y-auto bg-white border border-slate-300 rounded-md p-6 sm:p-8 shadow-2xl">
         {/* Close Button */}
         <button
           type="button"

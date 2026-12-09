@@ -41,7 +41,7 @@ export default function TraceabilityBar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Full-Width Traceability Horizontal Bar matching Mockup */}
-        <div className="bg-white border border-slate-200/90 rounded-xl p-6 sm:p-8 shadow-sm">
+        <div className="bg-white border border-slate-300 rounded-md p-6 sm:p-8 shadow-sm">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             
             {/* Left Block: Green Shield Badge + Title + Description */}
@@ -60,7 +60,7 @@ export default function TraceabilityBar() {
             </div>
 
             {/* Right Block: 5 Sequential Process Steps with Chevron Connectors */}
-            <div className="lg:col-span-7 flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 border-t lg:border-t-0 lg:border-l border-slate-200 pt-6 lg:pt-0 lg:pl-8">
+            <div className="lg:col-span-7 flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 border-t lg:border-t-0 lg:border-l border-slate-300 pt-6 lg:pt-0 lg:pl-8">
               {steps.map((step, idx) => {
                 const Icon = step.icon;
                 return (

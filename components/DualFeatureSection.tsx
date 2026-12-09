@@ -16,7 +16,7 @@ interface DualFeatureSectionProps {
 function AnimatedRecyclingVisual() {
   return (
     <div
-      className="relative w-full h-full min-h-[300px] sm:min-h-[340px] rounded-xl overflow-hidden border border-emerald-200/80 shadow-sm bg-slate-900 select-none flex items-center justify-center"
+      className="relative w-full h-full min-h-[300px] sm:min-h-[340px] rounded-md overflow-hidden border border-emerald-200/80 shadow-sm bg-slate-900 select-none flex items-center justify-center"
       aria-label="Animated Earth and Vehicle Recycling Visual"
     >
       {/* Full-Card Clear Vehicle Scrapyard Background */}
@@ -176,7 +176,7 @@ export default function DualFeatureSection(_props: DualFeatureSectionProps) {
           {/* ========================================================
               RIGHT CARD: White Card + About Mervoxa + Eco Car Artwork
              ======================================================== */}
-          <div className="bg-white border border-slate-200/90 rounded-xl overflow-hidden relative shadow-sm flex flex-col justify-between">
+          <div className="bg-white border border-slate-300 rounded-md overflow-hidden relative shadow-sm flex flex-col justify-between">
             <div className="flex flex-col md:flex-row items-stretch h-full min-h-[300px]">
               
               {/* Left Column: Text, Badge & Checkpoints */}
