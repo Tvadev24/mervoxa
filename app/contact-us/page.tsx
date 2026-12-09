@@ -13,8 +13,8 @@ import {
   Clock,
   ShieldCheck,
   Send,
-  MessageSquare,
   CheckCircle2,
+  ExternalLink,
 } from 'lucide-react';
 
 export default function ContactUsPage() {
@@ -108,6 +108,12 @@ export default function ContactUsPage() {
                     <MapPin className="w-4 h-4 text-emerald-400 flex-shrink-0 mt-1" />
                     <span>
                       <strong>Facility Yard 01:</strong> Plot 14-B, Bhagwanpur Industrial Area, Roorkee, Uttarakhand &ndash; 247661
+                    </span>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <MapPin className="w-4 h-4 text-emerald-400 flex-shrink-0 mt-1" />
+                    <span>
+                      <strong>Maharashtra Office:</strong> Lodha Signet 1, Unit No. 825, Premier Colony Ground, Nilje, Kalyan, Thane &ndash; 421204, Maharashtra
                     </span>
                   </div>
                   <div className="flex items-center gap-3">
@@ -258,6 +264,7 @@ export default function ContactUsPage() {
                           className="w-full bg-slate-50 border border-slate-300 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-semibold rounded-full px-4 py-2.5 outline-none transition-colors"
                         >
                           <option value="Delhi NCR">Delhi (All Zones)</option>
+                          <option value="Thane & Kalyan">Thane, Kalyan &amp; Mumbai MMR</option>
                           <option value="Noida">Noida &amp; Greater Noida</option>
                           <option value="Gurgaon">Gurgaon / Gurugram</option>
                           <option value="Ghaziabad">Ghaziabad &amp; Sahibabad</option>
@@ -294,6 +301,48 @@ export default function ContactUsPage() {
                   </form>
                 )}
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Embedded Google Map Section - Maharashtra Office */}
+      <section className="pb-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="bg-white border border-slate-300 rounded-md overflow-hidden shadow-sm">
+            <div className="p-5 sm:p-6 bg-[#f8faf9] border-b border-slate-300 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="flex items-start gap-3">
+                <div className="w-10 h-10 rounded-md bg-emerald-100 border border-emerald-300 flex items-center justify-center text-emerald-700 flex-shrink-0">
+                  <MapPin className="w-5 h-5" />
+                </div>
+                <div>
+                  <h2 className="font-heading font-extrabold text-base sm:text-lg text-slate-900">
+                    Mervoxa Maharashtra Office Location
+                  </h2>
+                  <p className="text-xs sm:text-sm text-slate-800 mt-0.5">
+                    Lodha Signet 1, Unit No. 825, Premier Colony Ground, Nilje, Kalyan, Thane &ndash; 421204, Maharashtra
+                  </p>
+                </div>
+              </div>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Lodha+Signet+1+Premier+Colony+Ground+Nilje+Kalyan+Thane+421204+Maharashtra"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-bold text-white bg-[#059669] hover:bg-[#047857] transition-colors flex-shrink-0 w-fit shadow-none"
+              >
+                <span>Open in Google Maps</span>
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </div>
+            <div className="relative w-full h-[320px] sm:h-[400px] bg-slate-100">
+              <iframe
+                title="Mervoxa Office - Lodha Signet 1, Nilje, Kalyan, Thane"
+                src="https://maps.google.com/maps?q=Lodha%20Signet%201%2C%20Premier%20Colony%20Ground%2C%20Nilje%2C%20Kalyan%2C%20Thane%20421204%2C%20Maharashtra&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                className="w-full h-full border-0"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+              />
             </div>
           </div>
         </div>

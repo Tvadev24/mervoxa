@@ -55,6 +55,12 @@ export default function Footer() {
                   <strong>Yard 01:</strong> Plot 14-B, Bhagwanpur Industrial Area, Roorkee &ndash; 247661
                 </span>
               </div>
+              <div className="flex items-start gap-2.5">
+                <MapPin className="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" />
+                <span>
+                  <strong>Maharashtra Office:</strong> Lodha Signet 1, Unit No. 825, Premier Colony Ground, Nilje, Kalyan, Thane &ndash; 421204, Maharashtra
+                </span>
+              </div>
               <div className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-emerald-400 flex-shrink-0" />
                 <span>
