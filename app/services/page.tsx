@@ -215,11 +215,11 @@ export default function ServicesPage() {
                   <ArrowRight className="w-4 h-4" />
                 </button>
                 <a
-                  href="tel:+919873528080"
+                  href="tel:+919527414688"
                   className="px-5 py-3 rounded-full text-xs sm:text-sm font-semibold text-white bg-white/10 hover:bg-white/15 border border-white/20 transition-colors flex items-center gap-2"
                 >
                   <Phone className="w-4 h-4 text-emerald-300" />
-                  <span>+91 9873 528 080</span>
+                  <span>+91 95274 14688</span>
                 </a>
               </div>
 
@@ -701,10 +701,10 @@ export default function ServicesPage() {
               Check Scrap Valuation Online &rarr;
             </button>
             <a
-              href="tel:+919873528080"
+              href="tel:+919527414688"
               className="w-full sm:w-auto px-7 py-3 rounded-full text-xs sm:text-sm font-bold text-white bg-[#059669] hover:bg-[#10b981] transition-colors shadow-none"
             >
-              Call 24/7 Desk: +91 9873 528 080
+              Call 24/7 Desk: +91 95274 14688
             </a>
           </div>
         </div>

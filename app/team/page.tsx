@@ -171,7 +171,7 @@ export default function TeamPage() {
                       <span>MoRTH Certified</span>
                     </span>
                     <a
-                      href="tel:+919873528080"
+                      href="tel:+919527414688"
                       className="text-slate-800 hover:text-emerald-700 font-bold transition-colors"
                     >
                       Desk Support &rarr;
@@ -207,11 +207,11 @@ export default function TeamPage() {
             </div>
             <div className="lg:col-span-4 flex flex-col sm:flex-row gap-3 justify-end">
               <a
-                href="tel:+919873528080"
+                href="tel:+919527414688"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full text-xs font-bold text-slate-900 bg-white hover:bg-emerald-50 transition-colors shadow-none"
               >
                 <Phone className="w-4 h-4 text-emerald-600" />
-                <span>+91 9873 528 080</span>
+                <span>+91 95274 14688</span>
               </a>
               <button
                 onClick={() => setModalOpen(true)}

@@ -172,11 +172,11 @@ function RcStatusContent() {
               <ArrowRight className="w-4 h-4" />
             </button>
             <a
-              href="tel:+919873528080"
+              href="tel:+919527414688"
               className="w-full sm:w-auto px-7 py-3 rounded-full text-xs sm:text-sm font-bold text-white bg-[#059669] hover:bg-[#10b981] transition-colors inline-flex items-center justify-center gap-2 shadow-none"
             >
               <Phone className="w-4 h-4" />
-              <span>Call RTO Desk: +91 9873 528 080</span>
+              <span>Call RTO Desk: +91 95274 14688</span>
             </a>
           </div>
         </div>

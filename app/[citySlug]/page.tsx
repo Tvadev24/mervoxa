@@ -113,7 +113,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
                   <ArrowRight className="w-4 h-4" />
                 </button>
                 <a
-                  href="tel:+919873528080"
+                  href="tel:+919527414688"
                   className="px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold text-slate-700 bg-white border border-slate-300 hover:border-emerald-600 transition-colors flex items-center gap-2"
                 >
                   <Phone className="w-4 h-4 text-emerald-600" />

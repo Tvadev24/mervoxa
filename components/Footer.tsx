@@ -64,7 +64,7 @@ export default function Footer() {
               <div className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-emerald-400 flex-shrink-0" />
                 <span>
-                  <strong>24/7 Helpline:</strong> +91 9873 528 080
+                  <strong>24/7 Helpline:</strong> +91 95274 14688
                 </span>
               </div>
               <div className="flex items-center gap-2.5">

@@ -196,7 +196,7 @@ export default function GuidesPage() {
                     <ArrowRight className="w-3.5 h-3.5" />
                   </button>
                   <a
-                    href="tel:+919873528080"
+                    href="tel:+919527414688"
                     className="w-full px-4 py-2 rounded-full text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition-colors text-center"
                   >
                     Ask Legal Officer
@@ -227,10 +227,10 @@ export default function GuidesPage() {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
             <a
-              href="tel:+919873528080"
+              href="tel:+919527414688"
               className="w-full sm:w-auto px-7 py-3 rounded-full text-xs font-bold text-slate-900 bg-white hover:bg-emerald-50 transition-colors shadow-none"
             >
-              Consult Legal Officer: +91 9873 528 080
+              Consult Legal Officer: +91 95274 14688
             </a>
             <button
               onClick={() => setModalOpen(true)}

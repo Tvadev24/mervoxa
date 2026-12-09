@@ -29,7 +29,7 @@ export default function LocationsPage() {
       coverage: 'Mumbai City, Mumbai Suburban, Pune, Thane, Navi Mumbai, Kalyan-Dombivli, Pimpri-Chinchwad, Panvel, Nashik',
       turnaround: 'Same-day doorstep flatbed collection across MMR & Pune within 3 to 4 hours',
       towingFleet: '14 GPS-tracked hydraulic winch flatbeds & heavy carriers',
-      helpline: '+91 9873 528 080',
+      helpline: '+91 95274 14688',
       image: '/images/scrap-flatbed-suv.jpg',
     },
     {
@@ -38,7 +38,7 @@ export default function LocationsPage() {
       coverage: 'South Delhi, East Delhi, West Delhi, North Delhi, Noida, Greater Noida, Ghaziabad',
       turnaround: 'Same-day doorstep pickup within 3 hours',
       towingFleet: '12 GPS-tracked hydraulic flatbeds',
-      helpline: '+91 9873 528 080',
+      helpline: '+91 95274 14688',
       image: '/images/hero-flatbed-pickup.jpg',
     },
     {
@@ -47,7 +47,7 @@ export default function LocationsPage() {
       coverage: 'Gurugram, Manesar, Faridabad, Rewari, Palwal, Sonipat, Panipat',
       turnaround: 'Same-day doorstep flatbed collection',
       towingFleet: '8 Hydraulic winch flatbed carriers',
-      helpline: '+91 9873 528 080',
+      helpline: '+91 95274 14688',
       image: '/images/scrap-doors-warehouse.jpg',
     },
     {
@@ -56,7 +56,7 @@ export default function LocationsPage() {
       coverage: 'Haridwar, Roorkee, Dehradun, Saharanpur, Muzaffarnagar, Meerut',
       turnaround: 'Central Heavy Automated Dismantling & Material Recovery Yard',
       towingFleet: 'Industrial heavy tow & multi-car transporters',
-      helpline: '+91 9873 528 080',
+      helpline: '+91 95274 14688',
       image: '/images/scrap-yard-stacks.jpg',
     },
     {
@@ -65,7 +65,7 @@ export default function LocationsPage() {
       coverage: 'Lucknow, Kanpur, Ayodhya, Barabanki, Unnao, Rae Bareli',
       turnaround: '24-hour scheduled doorstep collection',
       towingFleet: '6 Flatbed tow units & 2-wheeler ramp carriers',
-      helpline: '+91 9873 528 080',
+      helpline: '+91 95274 14688',
       image: '/images/scrap-bike-dismantle.jpg',
     },
     {
@@ -74,7 +74,7 @@ export default function LocationsPage() {
       coverage: 'Jaipur, Alwar, Bhiwadi, Ajmer, Sikar, Kota',
       turnaround: 'Doorstep pickup within 24 hours of booking',
       towingFleet: '5 Hydraulic recovery carriers',
-      helpline: '+91 9873 528 080',
+      helpline: '+91 95274 14688',
       image: '/images/scrap-crane-crush.jpg',
     },
     {
@@ -83,7 +83,7 @@ export default function LocationsPage() {
       coverage: 'Bengaluru Urban, Bengaluru Rural, Hosur, Tumakuru, Mysuru',
       turnaround: 'Same-day / next-day doorstep pickup',
       towingFleet: '7 Flatbed tow trucks',
-      helpline: '+91 9873 528 080',
+      helpline: '+91 95274 14688',
       image: '/images/scrap-steel-bales.jpg',
     },
   ];
@@ -235,7 +235,7 @@ export default function LocationsPage() {
               Request Custom Pickup &rarr;
             </button>
             <a
-              href="tel:+919873528080"
+              href="tel:+919527414688"
               className="w-full sm:w-auto px-7 py-3 rounded-full text-xs font-bold text-white bg-[#059669] hover:bg-[#10b981] transition-colors shadow-none"
             >
               Call Pan-India Desk

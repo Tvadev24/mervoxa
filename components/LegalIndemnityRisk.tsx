@@ -130,7 +130,7 @@ export default function LegalIndemnityRisk() {
             </p>
           </div>
           <a
-            href="tel:+919873528080"
+            href="tel:+919527414688"
             className="flex-shrink-0 px-4 py-2 rounded text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-300 hover:bg-emerald-100 transition-colors"
           >
             Speak to Legal Desk

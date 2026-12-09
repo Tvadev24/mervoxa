@@ -145,11 +145,11 @@ export default function AboutUsPage() {
                 </button>
 
                 <a
-                  href="tel:+919873528080"
+                  href="tel:+919527414688"
                   className="px-6 py-3 rounded-md text-xs sm:text-sm font-bold text-slate-800 bg-slate-100 hover:bg-slate-200 transition-colors flex items-center justify-center gap-2"
                 >
                   <PhoneCall className="w-4 h-4 text-emerald-600" />
-                  <span>Call RTO Desk: +91 9873 528 080</span>
+                  <span>Call RTO Desk: +91 95274 14688</span>
                 </a>
               </div>
             </div>
@@ -706,11 +706,11 @@ export default function AboutUsPage() {
                 <ArrowRight className="w-4 h-4" />
               </button>
               <a
-                href="tel:+919873528080"
+                href="tel:+919527414688"
                 className="w-full sm:w-auto px-7 py-3 rounded-md text-xs sm:text-sm font-bold text-white bg-white/10 hover:bg-white/20 border border-white/20 transition-colors flex items-center justify-center gap-2"
               >
                 <PhoneCall className="w-4 h-4 text-emerald-300" />
-                <span>Call +91 9873 528 080</span>
+                <span>Call +91 95274 14688</span>
               </a>
             </div>
           </div>

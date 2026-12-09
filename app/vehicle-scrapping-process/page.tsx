@@ -123,11 +123,11 @@ export default function ProcessPage() {
                   <ArrowRight className="w-4 h-4" />
                 </button>
                 <a
-                  href="tel:+919873528080"
+                  href="tel:+919527414688"
                   className="px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold text-slate-700 bg-white border border-slate-300 hover:border-emerald-600 transition-colors flex items-center gap-2"
                 >
                   <Phone className="w-4 h-4 text-emerald-600" />
-                  <span>+91 9873 528 080</span>
+                  <span>+91 95274 14688</span>
                 </a>
               </div>
             </div>
@@ -249,10 +249,10 @@ export default function ProcessPage() {
               Get Instant Valuation &rarr;
             </button>
             <a
-              href="tel:+919873528080"
+              href="tel:+919527414688"
               className="w-full sm:w-auto px-7 py-3 rounded-full text-xs font-bold text-white bg-[#059669] hover:bg-[#10b981] transition-colors shadow-none"
             >
-              Helpline: +91 9873 528 080
+              Helpline: +91 95274 14688
             </a>
           </div>
         </div>
