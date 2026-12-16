@@ -28,7 +28,7 @@ export default function TeamPage() {
       division: 'Automotive Dismantling & Metallurgy',
       experience: '22+ Years in Automotive Metallurgy',
       bio: 'Former senior manufacturing engineer with Maruti Suzuki and Tata Motors. Spearheads Mervoxa’s automated shearing, shredding, and CPCB-certified depollution systems at Roorkee Yard 01.',
-      image: '/images/scrap-engine-dismantle.jpg',
+      image: '/images/scrap-engine-dismantle.webp',
     },
     {
       name: 'Adv. Suresh Narang',
@@ -36,7 +36,7 @@ export default function TeamPage() {
       division: 'MoRTH Compliance & Legal Indemnity',
       experience: '18+ Years Transport Law Practice',
       bio: 'Specialist in the Motor Vehicles Act 1988 and MV Scrappage Rules 2021. Oversees Form 2B legal drafting and guarantees 100% legal indemnity against vehicle misuse for every customer.',
-      image: '/images/scrap-technician-hood.jpg',
+      image: '/images/scrap-technician-hood.webp',
     },
     {
       name: 'Vikas Singhal',
@@ -44,7 +44,7 @@ export default function TeamPage() {
       division: 'Doorstep Fleet Operations',
       experience: '14+ Years Heavy Recovery Logistics',
       bio: 'Manages our pan-India fleet of GPS-tracked hydraulic flatbed tow trucks, coordinating rapid same-day doorstep vehicle winching across Delhi NCR, UP, and Rajasthan.',
-      image: '/images/scrap-flatbed-suv.jpg',
+      image: '/images/scrap-flatbed-suv.webp',
     },
     {
       name: 'Dr. Ananya Sen',
@@ -52,7 +52,7 @@ export default function TeamPage() {
       division: 'Circular Steel & Battery Recycling',
       experience: 'PhD Environmental Engineering',
       bio: 'Audits our zero-landfill depollution bays and chemical reclamation protocols. Produces ESG corporate sustainability reports for MNC and PSU vehicle decommissioning.',
-      image: '/images/scrap-parts-flatlay.jpg',
+      image: '/images/scrap-parts-flatlay.webp',
     },
     {
       name: 'Amitabh Mukherjee',
@@ -60,7 +60,7 @@ export default function TeamPage() {
       division: 'Parivahan VAHAN 4.0 Integration',
       experience: '12+ Years Enterprise Transport Systems',
       bio: 'Authorized digital certificate manager responsible for instant real-time generation of Certificate of Deposit (CoD) and final Certificate of Vehicle Scrapping (CVS).',
-      image: '/images/scrap-doors-warehouse.jpg',
+      image: '/images/scrap-doors-warehouse.webp',
     },
     {
       name: 'Pooja Rawat',
@@ -68,7 +68,7 @@ export default function TeamPage() {
       division: 'Client Desk & Payout Operations',
       experience: '10+ Years Automotive Appraisal',
       bio: 'Oversees the instant quotation desk and ensures 100% upfront electronic IMPS/NEFT bank payouts are credited to vehicle owners prior to doorstep flatbed departure.',
-      image: '/images/scrap-yard-stacks.jpg',
+      image: '/images/scrap-yard-stacks.webp',
     },
   ];
 
@@ -100,7 +100,7 @@ export default function TeamPage() {
             <div className="lg:col-span-5">
               <div className="relative h-60 sm:h-72 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
-                  src="/images/scrap-technician-hood.jpg"
+                  src="/images/scrap-technician-hood.webp"
                   alt="Mervoxa Automotive Scrappage & RTO Engineering Team"
                   fill
                   className="object-cover"
@@ -129,7 +129,7 @@ export default function TeamPage() {
             {team.map((member, idx) => (
               <MotionCard
                 key={idx}
-                className="bg-white border border-slate-300 rounded-md overflow-hidden hover:border-emerald-500 hover:shadow-md transition-all flex flex-col justify-between"
+                className="bg-white border border-slate-400 rounded-md overflow-hidden hover:border-emerald-500 hover:shadow-md transition-all flex flex-col justify-between"
               >
                 {/* Photo Header */}
                 <div className="relative h-56 w-full bg-slate-100">
@@ -187,7 +187,7 @@ export default function TeamPage() {
       {/* RTO Officer Commitment Banner in Deep Forest Teal */}
       <section className="relative py-20 bg-[#042f2e] text-white overflow-hidden border-b border-emerald-900/60">
         <Image
-          src="/images/scrap-cta-facility.jpg"
+          src="/images/scrap-cta-facility.webp"
           alt="Mervoxa Modern Vehicle Scrapping Facility Yard"
           fill
           className="object-cover"

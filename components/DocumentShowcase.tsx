@@ -12,7 +12,7 @@ export default function DocumentShowcase() {
   const [activeDoc, setActiveDoc] = useState<'cod' | 'cvs'>('cod');
 
   return (
-    <section id="certificates" className="py-16 md:py-24 bg-slate-50 border-t border-b border-slate-300">
+    <section id="certificates" className="py-16 md:py-24 bg-slate-50 border-t border-b border-slate-400">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center mb-12">
@@ -31,7 +31,7 @@ export default function DocumentShowcase() {
 
         {/* Document Switcher Tabs - Numbering removed, minimal radius */}
         <div className="flex justify-center mb-8">
-          <div className="bg-white border border-slate-300 p-1 rounded-md inline-flex gap-1.5 shadow-sm">
+          <div className="bg-white border border-slate-400 p-1 rounded-md inline-flex gap-1.5 shadow-sm">
             <button
               type="button"
               onClick={() => setActiveDoc('cod')}
@@ -155,9 +155,9 @@ export default function DocumentShowcase() {
           </div>
 
           {/* Interactive Document Preview Mockup - Minimal radius */}
-          <div className="lg:col-span-6 bg-white border border-slate-300 rounded-md p-5 sm:p-6 shadow-sm font-mono text-xs">
-            <div className="border border-slate-300 rounded p-4 bg-slate-50 relative">
-              <div className="flex items-center justify-between pb-3 border-b border-slate-300">
+          <div className="lg:col-span-6 bg-white border border-slate-400 rounded-md p-5 sm:p-6 shadow-sm font-mono text-xs">
+            <div className="border border-slate-400 rounded p-4 bg-slate-50 relative">
+              <div className="flex items-center justify-between pb-3 border-b border-slate-400">
                 <div className="flex items-center gap-2">
                   <div className="w-2.5 h-2.5 rounded-full bg-emerald-600" />
                   <span className="text-slate-900 font-bold tracking-wider">
@@ -176,7 +176,7 @@ export default function DocumentShowcase() {
                   <span>DATE: <strong className="text-slate-900">12-NOV-2026</strong></span>
                 </div>
 
-                <div className="p-3 bg-white rounded border border-slate-300 space-y-1.5 shadow-sm">
+                <div className="p-3 bg-white rounded border border-slate-400 space-y-1.5 shadow-sm">
                   <div className="flex justify-between">
                     <span className="text-slate-700">Vehicle Reg No:</span>
                     <span className="font-bold text-slate-900">DL 01 AB 4471</span>

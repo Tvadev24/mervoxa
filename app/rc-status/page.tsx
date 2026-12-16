@@ -70,7 +70,7 @@ function RcStatusContent() {
             <div className="lg:col-span-5">
               <div className="relative h-60 sm:h-72 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
-                  src="/images/scrap-technician-hood.jpg"
+                  src="/images/scrap-technician-hood.webp"
                   alt="Vehicle RC and Chassis Inspection"
                   fill
                   className="object-cover"
@@ -93,7 +93,7 @@ function RcStatusContent() {
       </section>
 
       {/* Main Interactive Vehicle Paper Status Tool */}
-      <section className="py-12 md:py-16 bg-[#f8faf9] border-b border-slate-300">
+      <section className="py-12 md:py-16 bg-[#f8faf9] border-b border-slate-400">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <RcStatusReport
             initialReg={initialReg}
@@ -131,7 +131,7 @@ function RcStatusContent() {
             ].map((item) => (
               <div
                 key={item.title}
-                className="bg-[#f8faf9] border border-slate-300 rounded-md p-6 space-y-2"
+                className="bg-[#f8faf9] border border-slate-400 rounded-md p-6 space-y-2"
               >
                 <div className="w-9 h-9 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center">
                   <ShieldCheck className="w-5 h-5" />
@@ -147,7 +147,7 @@ function RcStatusContent() {
       {/* Bottom CTA Banner */}
       <section className="relative py-20 bg-[#042f2e] text-white overflow-hidden border-b border-emerald-900/60">
         <Image
-          src="/images/scrap-cta-facility.jpg"
+          src="/images/scrap-cta-facility.webp"
           alt="Mervoxa Modern Vehicle Scrapping Facility Yard"
           fill
           className="object-cover"

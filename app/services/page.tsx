@@ -43,7 +43,7 @@ const SERVICES: ServiceCategory[] = [
     shortTitle: 'Private Cars',
     title: 'Private Passenger Car Scrapping',
     subtitle: '15-Year Petrol & 10-Year Diesel Vehicles (NGT Mandate)',
-    image: '/images/scrap-crane-crush.jpg',
+    image: '/images/scrap-crane-crush.webp',
     icon: Car,
     tag: 'Personal Vehicles',
     rebate: 'Up to 25% Road Tax Rebate',
@@ -63,7 +63,7 @@ const SERVICES: ServiceCategory[] = [
     shortTitle: 'Two-Wheelers',
     title: 'Two-Wheeler & Scooter Scrapping',
     subtitle: 'Commuter Bikes, Scooters & Electric Two-Wheelers',
-    image: '/images/scrap-bike-dismantle.jpg',
+    image: '/images/scrap-bike-dismantle.webp',
     icon: Bike,
     tag: 'Two-Wheelers',
     rebate: 'Registration Fee Waiver',
@@ -83,7 +83,7 @@ const SERVICES: ServiceCategory[] = [
     shortTitle: 'Taxis & LCVs',
     title: 'Commercial Taxis & Light Fleet Vehicles',
     subtitle: 'Yellow-Plate Cabs & Intra-City Logistics LCVs',
-    image: '/images/scrap-flatbed-suv.jpg',
+    image: '/images/scrap-flatbed-suv.webp',
     icon: Truck,
     tag: 'Commercial & LCV',
     rebate: '15% Tax Concession',
@@ -103,7 +103,7 @@ const SERVICES: ServiceCategory[] = [
     shortTitle: 'Heavy Trucks',
     title: 'Heavy Commercial Trucks & Buses',
     subtitle: 'Rigid Multi-Axle Trucks, Tippers & Fleet Buses',
-    image: '/images/scrap-steel-bales.jpg',
+    image: '/images/scrap-steel-bales.webp',
     icon: Bus,
     tag: 'Heavy Transport',
     rebate: '15% Commercial Rebate',
@@ -123,7 +123,7 @@ const SERVICES: ServiceCategory[] = [
     shortTitle: 'Corporate Fleets',
     title: 'Corporate & Government Fleet Decommissioning',
     subtitle: 'PSUs, Multinational Corporations & Institutional Fleets',
-    image: '/images/scrap-yard-stacks.jpg',
+    image: '/images/scrap-yard-stacks.webp',
     icon: Building2,
     tag: 'Enterprise & PSUs',
     rebate: 'ESG & GST Compliant',
@@ -144,25 +144,25 @@ const STANDARDS = [
   {
     title: 'Doorstep VIN & Form 2B Indemnity',
     tag: 'Zero Legal Risk',
-    image: '/images/scrap-technician-hood.jpg',
+    image: '/images/scrap-technician-hood.webp',
     desc: 'Field officers match your stamped VIN against VAHAN records and sign Form 2B on-site to terminate your liability immediately.',
   },
   {
     title: 'Precision Engine & Fluid Evacuation',
     tag: 'CPCB Norms',
-    image: '/images/scrap-engine-dismantle.jpg',
+    image: '/images/scrap-engine-dismantle.webp',
     desc: 'Every drop of engine oil, coolant, brake fluid, and AC refrigerant is safely extracted alongside powertrain metal recovery.',
   },
   {
     title: 'Dismantled Body Panel Inventory',
     tag: 'Sorted Salvage',
-    image: '/images/scrap-doors-warehouse.jpg',
+    image: '/images/scrap-doors-warehouse.webp',
     desc: 'Authorized dismantling separates clean steel body shells, doors, and recyclable alloy parts into barcoded warehouse racks.',
   },
   {
     title: 'Sorted Spare & Metal Recovery',
     tag: '95%+ Circularity',
-    image: '/images/scrap-parts-flatlay.jpg',
+    image: '/images/scrap-parts-flatlay.webp',
     desc: 'Recovered alloy hubs, suspension springs, steel frames, and copper components feed clean secondary manufacturing.',
   },
 ];
@@ -256,7 +256,7 @@ export default function ServicesPage() {
             <div className="lg:col-span-6 grid grid-cols-12 gap-3.5 h-[360px] sm:h-[420px]">
               <div className="col-span-7 relative rounded-md overflow-hidden border border-emerald-700/40 bg-slate-900">
                 <Image
-                  src="/images/scrap-crane-crush.jpg"
+                  src="/images/scrap-crane-crush.webp"
                   alt="Hydraulic Grapple Crane Lifting Crushed End-of-Life Car"
                   fill
                   className="object-cover"
@@ -277,7 +277,7 @@ export default function ServicesPage() {
               <div className="col-span-5 grid grid-rows-2 gap-3.5">
                 <div className="relative rounded-md overflow-hidden border border-emerald-700/40 bg-slate-900">
                   <Image
-                    src="/images/scrap-flatbed-suv.jpg"
+                    src="/images/scrap-flatbed-suv.webp"
                     alt="Doorstep Flatbed SUV Pickup"
                     fill
                     className="object-cover"
@@ -297,7 +297,7 @@ export default function ServicesPage() {
 
                 <div className="relative rounded-md overflow-hidden border border-emerald-700/40 bg-slate-900">
                   <Image
-                    src="/images/scrap-parts-flatlay.jpg"
+                    src="/images/scrap-parts-flatlay.webp"
                     alt="Sorted Recycled Automotive Components"
                     fill
                     className="object-cover"
@@ -347,7 +347,7 @@ export default function ServicesPage() {
                     className={`px-4 py-2 rounded-full text-xs font-bold transition-colors flex items-center gap-1.5 cursor-pointer border shadow-none ${
                       isActive
                         ? 'bg-[#034435] border-[#034435] text-white'
-                        : 'bg-[#f8faf9] border-slate-300 text-slate-700 hover:border-emerald-500 hover:text-emerald-800'
+                        : 'bg-[#f8faf9] border-slate-400 text-slate-700 hover:border-emerald-500 hover:text-emerald-800'
                     }`}
                   >
                     <Icon className="w-3.5 h-3.5" />
@@ -359,7 +359,7 @@ export default function ServicesPage() {
           </div>
 
           {/* Spotlight Card */}
-          <div className="bg-[#f8faf9] border border-slate-300 rounded-md overflow-hidden grid grid-cols-1 lg:grid-cols-12 shadow-sm">
+          <div className="bg-[#f8faf9] border border-slate-400 rounded-md overflow-hidden grid grid-cols-1 lg:grid-cols-12 shadow-sm">
             {/* Left Feature Photography */}
             <div className="lg:col-span-5 relative min-h-[280px] lg:min-h-[420px] bg-slate-900">
               <Image
@@ -371,14 +371,6 @@ export default function ServicesPage() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent" />
 
-              <div className="absolute top-4 left-4 flex flex-wrap gap-2">
-                <span className="px-3 py-1 rounded-full bg-emerald-600 text-[11px] font-bold text-white uppercase tracking-wider">
-                  {activeService.tag}
-                </span>
-                <span className="px-3 py-1 rounded-full bg-white/95 text-[11px] font-bold text-slate-900">
-                  {activeService.rebate}
-                </span>
-              </div>
 
               <div className="absolute bottom-5 left-5 right-5 text-white">
                 <div className="text-[10px] font-mono font-bold text-emerald-300 uppercase tracking-wider mb-1">
@@ -422,7 +414,7 @@ export default function ServicesPage() {
                     {activeService.process.map((step, i) => (
                       <div
                         key={i}
-                        className="p-3 rounded-md bg-[#f8faf9] border border-slate-300 flex items-start gap-2.5 text-xs font-medium text-slate-800"
+                        className="p-3 rounded-md bg-[#f8faf9] border border-slate-400 flex items-start gap-2.5 text-xs font-medium text-slate-800"
                       >
                         <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                         <span>{step}</span>
@@ -463,7 +455,7 @@ export default function ServicesPage() {
       {/* ========================================================
           3. ALL VEHICLE CATEGORIES — BENTO PHOTOGRAPHY GRID
          ======================================================== */}
-      <section className="py-16 md:py-20 bg-[#f8faf9] border-b border-slate-300">
+      <section className="py-16 md:py-20 bg-[#f8faf9] border-b border-slate-400">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <MotionReveal className="max-w-3xl mx-auto text-center mb-12">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-xs font-bold text-emerald-800 uppercase tracking-wide mb-3">
@@ -486,7 +478,7 @@ export default function ServicesPage() {
                 <MotionCard
                   key={svc.id}
                   id={svc.id}
-                  className="scroll-mt-28 bg-white border border-slate-300 hover:border-emerald-500 rounded-md overflow-hidden shadow-sm transition-all flex flex-col justify-between group"
+                  className="scroll-mt-28 bg-white border border-slate-400 hover:border-emerald-500 rounded-md overflow-hidden shadow-sm transition-all flex flex-col justify-between group"
                 >
                   <div>
                     <div className="relative h-60 w-full bg-slate-100 overflow-hidden">
@@ -498,14 +490,6 @@ export default function ServicesPage() {
                         sizes="(min-width: 1024px) 48vw, 100vw"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent" />
-                      <div className="absolute top-4 left-4 flex items-center gap-2">
-                        <span className="px-3 py-1 rounded-full bg-emerald-600 text-[11px] font-bold text-white uppercase tracking-wider">
-                          {svc.tag}
-                        </span>
-                        <span className="px-3 py-1 rounded-full bg-white/95 text-[11px] font-bold text-slate-900">
-                          {svc.rebate}
-                        </span>
-                      </div>
                       <div className="absolute bottom-4 left-5 right-5 text-white">
                         <div className="text-[11px] font-mono text-emerald-300 font-bold">
                           {svc.subtitle}
@@ -558,7 +542,7 @@ export default function ServicesPage() {
                 <MotionCard
                   key={svc.id}
                   id={svc.id}
-                  className="scroll-mt-28 bg-white border border-slate-300 hover:border-emerald-500 rounded-md overflow-hidden shadow-sm transition-all flex flex-col justify-between group"
+                  className="scroll-mt-28 bg-white border border-slate-400 hover:border-emerald-500 rounded-md overflow-hidden shadow-sm transition-all flex flex-col justify-between group"
                 >
                   <div>
                     <div className="relative h-48 w-full bg-slate-100 overflow-hidden">
@@ -570,11 +554,6 @@ export default function ServicesPage() {
                         sizes="(min-width: 768px) 32vw, 100vw"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent" />
-                      <div className="absolute top-3 left-3 flex items-center gap-1.5">
-                        <span className="px-2.5 py-0.5 rounded-full bg-emerald-600 text-[10px] font-bold text-white uppercase tracking-wider">
-                          {svc.tag}
-                        </span>
-                      </div>
                       <div className="absolute bottom-3 left-4 right-4 text-white">
                         <div className="text-[10px] font-mono text-emerald-300 font-bold uppercase">
                           {svc.rebate}
@@ -643,7 +622,7 @@ export default function ServicesPage() {
             {STANDARDS.map((item) => (
               <div
                 key={item.title}
-                className="group bg-[#f8faf9] border border-slate-300 hover:border-emerald-500 rounded-md overflow-hidden transition-all hover:shadow-md flex flex-col"
+                className="group bg-[#f8faf9] border border-slate-400 hover:border-emerald-500 rounded-md overflow-hidden transition-all hover:shadow-md flex flex-col"
               >
                 <div className="relative h-44 w-full bg-slate-100 overflow-hidden">
                   <Image
@@ -654,9 +633,6 @@ export default function ServicesPage() {
                     sizes="(min-width: 1024px) 24vw, (min-width: 640px) 48vw, 100vw"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent" />
-                  <span className="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-[#034435]/95 text-[10px] font-mono font-bold text-emerald-300 uppercase tracking-wider">
-                    {item.tag}
-                  </span>
                 </div>
                 <div className="p-5 flex-1">
                   <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">
@@ -677,7 +653,7 @@ export default function ServicesPage() {
          ======================================================== */}
       <section className="relative py-20 bg-[#042f2e] text-white overflow-hidden border-b border-emerald-900/60">
         <Image
-          src="/images/scrap-cta-facility.jpg"
+          src="/images/scrap-cta-facility.webp"
           alt="Mervoxa Modern Vehicle Scrapping Facility Yard"
           fill
           className="object-cover"

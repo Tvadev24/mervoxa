@@ -64,7 +64,7 @@ export default function DocumentsRequiredSection() {
     >
       {/* --- Full-bleed Clear RVSF Scrapping Workflow Background --- */}
       <Image
-        src="/images/rvsf-scrapping-workflow-bg.jpg"
+        src="/images/rvsf-scrapping-workflow-bg.webp"
         alt="Authorised RVSF facility showing flatbed unloading, vehicle depollution bay, and hydraulic crane scrapping steps"
         fill
         className="object-cover object-center"
@@ -93,7 +93,7 @@ export default function DocumentsRequiredSection() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* ---------------- Header ---------------- */}
-        <MotionReveal className="max-w-3xl mx-auto text-center mb-10 sm:mb-12 bg-white/95 border border-slate-300 rounded-md px-5 py-5 sm:px-7">
+        <MotionReveal className="max-w-3xl mx-auto text-center mb-10 sm:mb-12 bg-white/95 border border-slate-400 rounded-md px-5 py-5 sm:px-7">
           <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-emerald-100 text-xs font-semibold text-emerald-800 tracking-wide uppercase mb-3">
             <CheckCircle2 className="w-3.5 h-3.5" />
             Paperwork Checklist
@@ -118,7 +118,7 @@ export default function DocumentsRequiredSection() {
               <MotionCard
                 key={doc.title}
                 className="group relative overflow-hidden bg-white rounded-md p-5 sm:p-6 pb-7
-                  border border-slate-300 shadow-[0_8px_22px_-16px_rgba(2,44,34,0.28)]
+                  border border-slate-400 shadow-[0_8px_22px_-16px_rgba(2,44,34,0.28)]
                   transition-[border-color,box-shadow] duration-300
                   hover:border-emerald-500 hover:shadow-[0_20px_42px_-20px_rgba(2,44,34,0.32)]"
               >

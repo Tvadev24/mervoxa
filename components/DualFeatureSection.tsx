@@ -1,12 +1,24 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import {
   ArrowRight,
   CheckCircle2,
 } from 'lucide-react';
+import { useReducedMotion } from 'framer-motion';
+
+/* Background slideshow: the scrapping journey, in order. Only the backdrop
+   changes — the globe, recycling arrows and grass wave sit on top untouched. */
+const PROCESS_SLIDES = [
+  '/images/scrap-flatbed-suv.webp',      // 1. doorstep flatbed pickup
+  '/images/scrap-yard-stacks.webp',      // 2. RVSF yard intake
+  '/images/scrap-technician-hood.webp',  // 3. depollution & inspection
+  '/images/scrap-engine-dismantle.webp', // 4. component salvage
+  '/images/scrap-crane-crush.webp',      // 5. crushing & shredding
+  '/images/scrap-steel-bales.webp',      // 6. baled steel recovery
+];
 
 interface DualFeatureSectionProps {
   onCheckVehicle?: (regNo: string) => void;
@@ -14,20 +26,39 @@ interface DualFeatureSectionProps {
 }
 
 function AnimatedRecyclingVisual() {
+  const [slide, setSlide] = useState(0);
+  const reduceMotion = useReducedMotion();
+
+  useEffect(() => {
+    if (reduceMotion) return;
+    const id = setInterval(
+      () => setSlide((i) => (i + 1) % PROCESS_SLIDES.length),
+      4200,
+    );
+    return () => clearInterval(id);
+  }, [reduceMotion]);
+
   return (
     <div
       className="relative w-full h-full min-h-[300px] sm:min-h-[340px] rounded-md overflow-hidden border border-emerald-200/80 shadow-sm bg-slate-900 select-none flex items-center justify-center"
-      aria-label="Animated Earth and Vehicle Recycling Visual"
+      role="img"
+      aria-label="Vehicle scrapping process: doorstep flatbed pickup, RVSF yard intake, depollution and inspection, component salvage, shredding, and baled steel recovery"
     >
-      {/* Full-Card Clear Vehicle Scrapyard Background */}
-      <Image
-        src="/images/scrap-yard-stacks.jpg"
-        alt="Vehicle scrapyard metal recycling backdrop"
-        fill
-        className="object-cover object-center"
-        sizes="(max-width: 1024px) 100vw, 50vw"
-        priority
-      />
+      {/* Full-Card Background Slideshow of the Scrapping Process */}
+      {PROCESS_SLIDES.map((src, i) => (
+        <Image
+          key={src}
+          src={src}
+          alt=""
+          aria-hidden="true"
+          fill
+          className={`object-cover object-center transition-opacity duration-[1200ms] ease-in-out motion-reduce:transition-none ${
+            i === slide ? 'opacity-100' : 'opacity-0'
+          }`}
+          sizes="(max-width: 1024px) 100vw, 50vw"
+          priority={i === 0}
+        />
+      ))}
 
       {/* Subtle Center Halo Only Behind Globe & Recycling Arrows for Crisp Readability */}
       <div className="absolute w-64 h-64 sm:w-72 sm:h-72 rounded-full bg-emerald-950/30 blur-2xl pointer-events-none" />
@@ -73,7 +104,7 @@ function AnimatedRecyclingVisual() {
         {/* Center Photorealistic 3D Earth Globe */}
         <div className="relative z-10 w-[116px] h-[116px] sm:w-[136px] sm:h-[136px] rounded-full overflow-hidden shadow-[0_12px_28px_rgba(6,78,59,0.42)] ring-2 ring-sky-200/75 animate-globe-float pointer-events-none">
           <Image
-            src="/images/real-earth-globe.png"
+            src="/images/real-earth-globe.webp"
             alt="Planet Earth"
             fill
             className="object-cover scale-[1.03]"
@@ -176,7 +207,7 @@ export default function DualFeatureSection(_props: DualFeatureSectionProps) {
           {/* ========================================================
               RIGHT CARD: White Card + About Mervoxa + Eco Car Artwork
              ======================================================== */}
-          <div className="bg-white border border-slate-300 rounded-md overflow-hidden relative shadow-sm flex flex-col justify-between">
+          <div className="bg-white border border-slate-400 rounded-md overflow-hidden relative shadow-sm flex flex-col justify-between">
             <div className="flex flex-col md:flex-row items-stretch h-full min-h-[300px]">
               
               {/* Left Column: Text, Badge & Checkpoints */}
@@ -231,7 +262,7 @@ export default function DualFeatureSection(_props: DualFeatureSectionProps) {
               {/* Right Column: Seamless Eco Car Artwork with Leaves & Skyline */}
               <div className="w-full md:w-48 lg:w-56 relative min-h-[220px] md:min-h-full flex-shrink-0 flex items-center justify-center overflow-hidden p-2">
                 <Image
-                  src="/images/final_eco_car_large.png"
+                  src="/images/final_eco_car_large.webp"
                   alt="Eco Friendly Vehicle Recycling"
                   fill
                   className="object-contain object-center scale-150"

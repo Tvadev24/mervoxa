@@ -29,8 +29,11 @@ module.exports = {
         },
       },
       fontFamily: {
+        /* next/font registers each face under a generated family name and
+           exposes it through a CSS variable, so the variable has to come
+           first — a literal 'Inter' never matches and silently falls back. */
         sans: [
-          'Inter',
+          'var(--font-inter)',
           '-apple-system',
           'BlinkMacSystemFont',
           'Segoe UI',
@@ -38,8 +41,8 @@ module.exports = {
           'sans-serif',
         ],
         heading: [
-          'Plus Jakarta Sans',
-          'Inter',
+          'var(--font-heading)',
+          'var(--font-inter)',
           '-apple-system',
           'BlinkMacSystemFont',
           'sans-serif',

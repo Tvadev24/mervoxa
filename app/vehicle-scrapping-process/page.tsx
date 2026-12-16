@@ -26,7 +26,7 @@ export default function ProcessPage() {
     {
       title: 'Digital Verification & Instant Scrap Quotation',
       subtitle: 'Tell Us Your Vehicle Registration Number',
-      image: '/images/scrap-technician-hood.jpg',
+      image: '/images/scrap-technician-hood.webp',
       icon: FileCheck2,
       description:
         'You provide your vehicle registration number online or over a quick phone call. We immediately run an automated verification against national transport databases to check registration tenure (15+ yrs petrol, 10+ yrs diesel NCR), bank hypothecation status, and blacklisting clearance. Within minutes, you receive a guaranteed scrap payout quotation based on real-time steel index rates.',
@@ -39,7 +39,7 @@ export default function ProcessPage() {
     {
       title: 'Doorstep Pickup & Form 2B Legal Handover',
       subtitle: 'Full Payment Credited Before Car Leaves Your Gate',
-      image: '/images/scrap-flatbed-suv.jpg',
+      image: '/images/scrap-flatbed-suv.webp',
       icon: Cpu,
       description:
         'A verified, uniformed Mervoxa logistics crew arrives at your residence with a specialized hydraulic flatbed tow truck. We match the chassis stamp on the engine compartment with your RC details. Before the vehicle is loaded, our officer transfers the 100% agreed payment directly into your bank account via IMPS/NEFT. Both parties sign statutory Form 2B under MV Rules 2021, instantly indemnifying you from all subsequent legal liabilities.',
@@ -52,7 +52,7 @@ export default function ProcessPage() {
     {
       title: 'MoRTH Certificate of Deposit (CoD) Generation',
       subtitle: 'Issued on Day One to Unlock New Car Purchase Discounts',
-      image: '/images/scrap-doors-warehouse.jpg',
+      image: '/images/scrap-doors-warehouse.webp',
       icon: ShieldCheck,
       description:
         'Once received at the Registered Vehicle Scrapping Facility, our authorized digital certificate manager logs the vehicle onto the VAHAN 4.0 system under our government RVSF credentials. The official Certificate of Deposit (CoD) is generated. This certificate proves the vehicle has been surrendered to the state and is digitally dispatched to your WhatsApp and email. You can present it at any car showroom to claim your road tax rebate or trade it on the open market.',
@@ -65,7 +65,7 @@ export default function ProcessPage() {
     {
       title: 'CPCB-Compliant Scientific Depollution',
       subtitle: 'Zero Toxic Seepage: Extraction of Fluids, Gases & Batteries',
-      image: '/images/scrap-engine-dismantle.jpg',
+      image: '/images/scrap-engine-dismantle.webp',
       icon: Recycle,
       description:
         'Before any mechanical cut occurs, the vehicle enters our sealed depollution bay. Certified technicians use pneumatic vacuum pumps to extract all hazardous liquids: engine oil, brake oil, steering fluid, transmission oil, and engine coolants. Air-conditioning refrigerants (CFCs/HFCs) are reclaimed using sealed recovery stations. Fuel tanks are vented and neutralized. Lead-acid and EV lithium-ion battery packs are de-linked for certified metallurgical recovery.',
@@ -78,7 +78,7 @@ export default function ProcessPage() {
     {
       title: 'Physical Chassis Cut & Final VAHAN CVS Closure',
       subtitle: 'Permanent Erasure from the National Vehicle Register',
-      image: '/images/scrap-crane-crush.jpg',
+      image: '/images/scrap-crane-crush.webp',
       icon: Scissors,
       description:
         'At our industrial facility, the structural chassis section carrying the VIN number is physically cut out with heavy hydraulic shears under continuous high-definition CCTV surveillance. The depolluted shell is shredded or compacted into secondary steel bales. The definitive Certificate of Vehicle Scrapping (CVS) is issued on VAHAN 4.0, marking the vehicle status as SCRAPPED permanently in all national police and RTO databases.',
@@ -124,7 +124,7 @@ export default function ProcessPage() {
                 </button>
                 <a
                   href="tel:+919527414688"
-                  className="px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold text-slate-700 bg-white border border-slate-300 hover:border-emerald-600 transition-colors flex items-center gap-2"
+                  className="px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold text-slate-700 bg-white border border-slate-400 hover:border-emerald-600 transition-colors flex items-center gap-2"
                 >
                   <Phone className="w-4 h-4 text-emerald-600" />
                   <span>+91 95274 14688</span>
@@ -135,7 +135,7 @@ export default function ProcessPage() {
             <div className="lg:col-span-5">
               <div className="relative h-64 sm:h-72 lg:h-80 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
-                  src="/images/scrap-yard-stacks.jpg"
+                  src="/images/scrap-yard-stacks.webp"
                   alt="CCTV Monitored Industrial Vehicle Scrapping Facility"
                   fill
                   className="object-cover"
@@ -165,7 +165,7 @@ export default function ProcessPage() {
             return (
               <MotionCard
                 key={idx}
-                className="bg-white border border-slate-300 rounded-md p-6 sm:p-10 shadow-sm hover:border-emerald-500/80 transition-all"
+                className="bg-white border border-slate-400 rounded-md p-6 sm:p-10 shadow-sm hover:border-emerald-500/80 transition-all"
                 self>
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                   {/* Left Column */}
@@ -199,7 +199,7 @@ export default function ProcessPage() {
 
                   {/* Right Column: Visual Frame */}
                   <div className="lg:col-span-5">
-                    <div className="relative h-60 sm:h-64 w-full rounded-md overflow-hidden border border-slate-300 shadow-md bg-slate-100">
+                    <div className="relative h-60 sm:h-64 w-full rounded-md overflow-hidden border border-slate-400 shadow-md bg-slate-100">
                       <Image
                         src={st.image}
                         alt={st.title}
@@ -227,7 +227,7 @@ export default function ProcessPage() {
       {/* Forest Teal Bottom Callout matching Mockup */}
       <section className="relative py-20 bg-[#042f2e] text-white overflow-hidden border-b border-emerald-900/60">
         <Image
-          src="/images/scrap-cta-facility.jpg"
+          src="/images/scrap-cta-facility.webp"
           alt="Mervoxa Modern Vehicle Scrapping Facility Yard"
           fill
           className="object-cover"

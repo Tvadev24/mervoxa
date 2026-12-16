@@ -10,7 +10,6 @@ import Footer from '@/components/Footer';
 import InstantQuoteModal from '@/components/InstantQuoteModal';
 import {
   MapPin,
-  Building,
   Truck,
   ShieldCheck,
   Phone,
@@ -30,7 +29,7 @@ export default function LocationsPage() {
       turnaround: 'Same-day doorstep flatbed collection across MMR & Pune within 3 to 4 hours',
       towingFleet: '14 GPS-tracked hydraulic winch flatbeds & heavy carriers',
       helpline: '+91 95274 14688',
-      image: '/images/scrap-flatbed-suv.jpg',
+      image: '/images/scrap-flatbed-suv.webp',
     },
     {
       city: 'Delhi NCR Hub (Noida & Delhi)',
@@ -39,7 +38,7 @@ export default function LocationsPage() {
       turnaround: 'Same-day doorstep pickup within 3 hours',
       towingFleet: '12 GPS-tracked hydraulic flatbeds',
       helpline: '+91 95274 14688',
-      image: '/images/hero-flatbed-pickup.jpg',
+      image: '/images/hero-flatbed-pickup.webp',
     },
     {
       city: 'Gurgaon & Haryana Hub',
@@ -48,7 +47,7 @@ export default function LocationsPage() {
       turnaround: 'Same-day doorstep flatbed collection',
       towingFleet: '8 Hydraulic winch flatbed carriers',
       helpline: '+91 95274 14688',
-      image: '/images/scrap-doors-warehouse.jpg',
+      image: '/images/scrap-doors-warehouse.webp',
     },
     {
       city: 'Industrial Scrapping Facility 01 (Roorkee)',
@@ -57,7 +56,7 @@ export default function LocationsPage() {
       turnaround: 'Central Heavy Automated Dismantling & Material Recovery Yard',
       towingFleet: 'Industrial heavy tow & multi-car transporters',
       helpline: '+91 95274 14688',
-      image: '/images/scrap-yard-stacks.jpg',
+      image: '/images/scrap-yard-stacks.webp',
     },
     {
       city: 'Uttar Pradesh Central Hub (Lucknow)',
@@ -66,7 +65,7 @@ export default function LocationsPage() {
       turnaround: '24-hour scheduled doorstep collection',
       towingFleet: '6 Flatbed tow units & 2-wheeler ramp carriers',
       helpline: '+91 95274 14688',
-      image: '/images/scrap-bike-dismantle.jpg',
+      image: '/images/scrap-bike-dismantle.webp',
     },
     {
       city: 'Rajasthan Hub (Jaipur & Alwar)',
@@ -75,7 +74,7 @@ export default function LocationsPage() {
       turnaround: 'Doorstep pickup within 24 hours of booking',
       towingFleet: '5 Hydraulic recovery carriers',
       helpline: '+91 95274 14688',
-      image: '/images/scrap-crane-crush.jpg',
+      image: '/images/scrap-crane-crush.webp',
     },
     {
       city: 'South India Hub (Bengaluru)',
@@ -84,7 +83,7 @@ export default function LocationsPage() {
       turnaround: 'Same-day / next-day doorstep pickup',
       towingFleet: '7 Flatbed tow trucks',
       helpline: '+91 95274 14688',
-      image: '/images/scrap-steel-bales.jpg',
+      image: '/images/scrap-steel-bales.webp',
     },
   ];
 
@@ -116,7 +115,7 @@ export default function LocationsPage() {
             <div className="lg:col-span-5">
               <div className="relative h-60 sm:h-72 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
-                  src="/images/scrap-yard-stacks.jpg"
+                  src="/images/scrap-yard-stacks.webp"
                   alt="Pan-India Scrapping Yards & Flatbed Collection Fleet"
                   fill
                   className="object-cover"
@@ -145,7 +144,7 @@ export default function LocationsPage() {
             {hubs.map((hub, idx) => (
               <MotionCard
                 key={idx}
-                className="bg-white border border-slate-300 rounded-md overflow-hidden shadow-sm hover:border-emerald-500 hover:shadow-md transition-all flex flex-col justify-between"
+                className="bg-white border border-slate-400 rounded-md overflow-hidden shadow-sm hover:border-emerald-500 hover:shadow-md transition-all flex flex-col justify-between"
               >
                 <div>
                   <div className="relative h-44 w-full bg-slate-100 overflow-hidden">
@@ -157,10 +156,6 @@ export default function LocationsPage() {
                       sizes="(min-width: 1024px) 32vw, (min-width: 768px) 48vw, 100vw"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
-                    <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-600/95 text-[10px] font-bold text-white uppercase tracking-wider">
-                      <Building className="w-3 h-3" />
-                      <span>Active Dispatch Hub</span>
-                    </div>
                   </div>
 
                   <div className="p-6 pb-0 space-y-3">
@@ -213,7 +208,7 @@ export default function LocationsPage() {
       {/* Bottom Forest Teal Bar matching Mockup */}
       <section className="relative py-20 bg-[#042f2e] text-white overflow-hidden border-b border-emerald-900/60">
         <Image
-          src="/images/scrap-cta-facility.jpg"
+          src="/images/scrap-cta-facility.webp"
           alt="Mervoxa Modern Vehicle Scrapping Facility Yard"
           fill
           className="object-cover"

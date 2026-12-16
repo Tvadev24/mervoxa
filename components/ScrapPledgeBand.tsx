@@ -20,7 +20,7 @@ export default function ScrapPledgeBand() {
         aria-hidden="true"
       >
         <Image
-          src="/images/scrapyard-parallax.jpg"
+          src="/images/scrapyard-parallax.webp"
           alt=""
           fill
           className="object-cover object-center"

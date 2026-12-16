@@ -80,7 +80,7 @@ export default function ServicesSection({ onSelectService }: ServicesProps) {
               <MotionCard key={card.id} className="h-full">
                 <Link
                   href={card.href}
-                  className="group h-full bg-white border border-slate-300 hover:border-emerald-500 p-5 rounded-md flex flex-col justify-between transition-[border-color,box-shadow] duration-300 hover:shadow-md cursor-pointer relative"
+                  className="group h-full bg-white border border-slate-400 hover:border-emerald-500 p-5 rounded-md flex flex-col justify-between transition-[border-color,box-shadow] duration-300 hover:shadow-md cursor-pointer relative"
                 >
                 {/* Top Row: Icon Container + Small Chevron Arrow in Top-Right */}
                 <div className="flex items-start justify-between mb-4">
@@ -131,35 +131,35 @@ export default function ServicesSection({ onSelectService }: ServicesProps) {
                 title: 'Cars, Sedans & SUVs',
                 tag: '25% Road Tax Rebate',
                 desc: '15-yr petrol & 10-yr diesel passenger cars with doorstep flatbed pickup.',
-                image: '/images/scrap-crane-crush.jpg',
+                image: '/images/scrap-crane-crush.webp',
                 href: '/services#car',
               },
               {
                 title: 'Bikes & Electric Scooters',
                 tag: 'Zero RC Hassle',
                 desc: 'Commuter motorcycles, scooters & EV two-wheelers via ramp carriers.',
-                image: '/images/scrap-bike-dismantle.jpg',
+                image: '/images/scrap-bike-dismantle.webp',
                 href: '/services#bike',
               },
               {
                 title: 'Taxis & Commercial LCVs',
                 tag: '15% Tax Concession',
                 desc: 'Yellow-plate cabs & intra-city fleet vans with permit surrender aid.',
-                image: '/images/scrap-flatbed-suv.jpg',
+                image: '/images/scrap-flatbed-suv.webp',
                 href: '/services#commercial',
               },
               {
                 title: 'Heavy Trucks & Buses',
                 tag: 'Weighbridge Certified',
                 desc: 'Multi-axle haulers, tippers & institutional buses with bulk VAHAN closure.',
-                image: '/images/scrap-steel-bales.jpg',
+                image: '/images/scrap-steel-bales.webp',
                 href: '/services#heavy',
               },
             ].map((cat) => (
               <MotionCard key={cat.title} className="h-full">
                 <Link
                   href={cat.href}
-                  className="group h-full bg-white border border-slate-300 hover:border-emerald-500 rounded-md overflow-hidden flex flex-col justify-between transition-all hover:shadow-md"
+                  className="group h-full bg-white border border-slate-400 hover:border-emerald-500 rounded-md overflow-hidden flex flex-col justify-between transition-all hover:shadow-md"
                 >
                   <div className="relative h-44 w-full bg-slate-100 overflow-hidden">
                     <Image
@@ -170,9 +170,6 @@ export default function ServicesSection({ onSelectService }: ServicesProps) {
                       sizes="(min-width: 1024px) 24vw, (min-width: 640px) 48vw, 100vw"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/15 to-transparent" />
-                    <span className="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-emerald-600/95 text-[10px] font-bold text-white uppercase tracking-wider">
-                      {cat.tag}
-                    </span>
                     <div className="absolute bottom-3 left-3.5 right-3.5 text-white">
                       <h4 className="font-heading font-bold text-sm sm:text-base leading-snug">
                         {cat.title}

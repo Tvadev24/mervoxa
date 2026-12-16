@@ -114,7 +114,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
                 </button>
                 <a
                   href="tel:+919527414688"
-                  className="px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold text-slate-700 bg-white border border-slate-300 hover:border-emerald-600 transition-colors flex items-center gap-2"
+                  className="px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold text-slate-700 bg-white border border-slate-400 hover:border-emerald-600 transition-colors flex items-center gap-2"
                 >
                   <Phone className="w-4 h-4 text-emerald-600" />
                   <span>Call {cityName} Desk</span>
@@ -144,7 +144,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
             <div className="lg:col-span-5">
               <div className="relative h-64 sm:h-72 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
-                  src={isBike ? '/images/scrap-bike-dismantle.jpg' : '/images/scrap-flatbed-suv.jpg'}
+                  src={isBike ? '/images/scrap-bike-dismantle.webp' : '/images/scrap-flatbed-suv.webp'}
                   alt={`Scrap ${vehicleType} in ${cityName}`}
                   fill
                   className="object-cover"
@@ -177,10 +177,10 @@ export default function CityScrapPage({ params }: CityPageProps) {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-[#f8faf9] border border-slate-300 rounded-md overflow-hidden shadow-sm hover:border-emerald-500 transition-all flex flex-col">
+            <div className="bg-[#f8faf9] border border-slate-400 rounded-md overflow-hidden shadow-sm hover:border-emerald-500 transition-all flex flex-col">
               <div className="relative h-44 w-full bg-slate-100">
                 <Image
-                  src="/images/scrap-technician-hood.jpg"
+                  src="/images/scrap-technician-hood.webp"
                   alt={`Form 2B Legal Indemnity in ${cityName}`}
                   fill
                   className="object-cover"
@@ -202,10 +202,10 @@ export default function CityScrapPage({ params }: CityPageProps) {
               </div>
             </div>
 
-            <div className="bg-[#f8faf9] border border-slate-300 rounded-md overflow-hidden shadow-sm hover:border-emerald-500 transition-all flex flex-col">
+            <div className="bg-[#f8faf9] border border-slate-400 rounded-md overflow-hidden shadow-sm hover:border-emerald-500 transition-all flex flex-col">
               <div className="relative h-44 w-full bg-slate-100">
                 <Image
-                  src="/images/scrap-crane-crush.jpg"
+                  src="/images/scrap-crane-crush.webp"
                   alt={`Official VAHAN CoD & CVS in ${cityName}`}
                   fill
                   className="object-cover"
@@ -227,10 +227,10 @@ export default function CityScrapPage({ params }: CityPageProps) {
               </div>
             </div>
 
-            <div className="bg-[#f8faf9] border border-slate-300 rounded-md overflow-hidden shadow-sm hover:border-emerald-500 transition-all flex flex-col">
+            <div className="bg-[#f8faf9] border border-slate-400 rounded-md overflow-hidden shadow-sm hover:border-emerald-500 transition-all flex flex-col">
               <div className="relative h-44 w-full bg-slate-100">
                 <Image
-                  src="/images/hero-flatbed-pickup.jpg"
+                  src="/images/hero-flatbed-pickup.webp"
                   alt={`Free Doorstep Flatbed Towing in ${cityName}`}
                   fill
                   className="object-cover"
@@ -258,7 +258,7 @@ export default function CityScrapPage({ params }: CityPageProps) {
       {/* City Booking Callout in Deep Forest Teal matching Mockup */}
       <section className="relative py-20 bg-[#042f2e] text-white overflow-hidden border-b border-emerald-900/60">
         <Image
-          src="/images/scrap-cta-facility.jpg"
+          src="/images/scrap-cta-facility.webp"
           alt="Mervoxa Modern Vehicle Scrapping Facility Yard"
           fill
           className="object-cover"

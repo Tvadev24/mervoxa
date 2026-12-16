@@ -58,7 +58,7 @@ export default function CertificatesPage() {
             <div className="lg:col-span-5">
               <div className="relative h-64 sm:h-72 lg:h-80 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
-                  src="/images/scrap-technician-hood.jpg"
+                  src="/images/scrap-technician-hood.webp"
                   alt="Authorized Chassis Inspection and Parivahan Certification"
                   fill
                   className="object-cover"
@@ -104,25 +104,25 @@ export default function CertificatesPage() {
               {
                 title: '1. Doorstep RC & VIN Matching',
                 tag: 'Form 2B Trigger',
-                image: '/images/scrap-flatbed-suv.jpg',
+                image: '/images/scrap-flatbed-suv.webp',
                 desc: 'Field officer verifies the stamped engine/chassis plate against VAHAN 4.0 records and issues Form 2B.',
               },
               {
                 title: '2. Engine & Fluid Extraction',
                 tag: 'CPCB Compliance',
-                image: '/images/scrap-engine-dismantle.jpg',
+                image: '/images/scrap-engine-dismantle.webp',
                 desc: 'Full evacuation of oils, coolants, refrigerants, and battery packs prior to mechanical cutting.',
               },
               {
                 title: '3. Physical Chassis Shear Proof',
                 tag: 'CVS Generation',
-                image: '/images/scrap-crane-crush.jpg',
+                image: '/images/scrap-crane-crush.webp',
                 desc: 'VIN plate is physically cut out under HD CCTV and archived permanently in the Parivahan registry.',
               },
             ].map((item) => (
               <div
                 key={item.title}
-                className="group bg-[#f8faf9] border border-slate-300 hover:border-emerald-500 rounded-md overflow-hidden transition-all hover:shadow-md flex flex-col"
+                className="group bg-[#f8faf9] border border-slate-400 hover:border-emerald-500 rounded-md overflow-hidden transition-all hover:shadow-md flex flex-col"
               >
                 <div className="relative h-48 w-full bg-slate-100 overflow-hidden">
                   <Image
@@ -133,9 +133,6 @@ export default function CertificatesPage() {
                     sizes="(min-width: 768px) 32vw, 100vw"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
-                  <span className="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-emerald-600 text-[10px] font-bold text-white uppercase tracking-wider">
-                    {item.tag}
-                  </span>
                 </div>
                 <div className="p-5 flex-1">
                   <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">
@@ -152,7 +149,7 @@ export default function CertificatesPage() {
       </section>
 
       {/* Deep-Dive FAQ on Certificates */}
-      <section className="py-16 bg-[#f8faf9] border-t border-slate-300">
+      <section className="py-16 bg-[#f8faf9] border-t border-slate-400">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900">
@@ -161,7 +158,7 @@ export default function CertificatesPage() {
           </div>
 
           <div className="max-w-3xl mx-auto space-y-4">
-            <div className="bg-white border border-slate-300 p-6 rounded-md shadow-sm hover:border-emerald-500 transition-all">
+            <div className="bg-white border border-slate-400 p-6 rounded-md shadow-sm hover:border-emerald-500 transition-all">
               <h3 className="font-heading font-bold text-base text-slate-900 mb-2">
                 Can I sell my Certificate of Deposit (CoD) to another person?
               </h3>
@@ -172,7 +169,7 @@ export default function CertificatesPage() {
               </p>
             </div>
 
-            <div className="bg-white border border-slate-300 p-6 rounded-md shadow-sm hover:border-emerald-500 transition-all">
+            <div className="bg-white border border-slate-400 p-6 rounded-md shadow-sm hover:border-emerald-500 transition-all">
               <h3 className="font-heading font-bold text-base text-slate-900 mb-2">
                 How do I verify the authenticity of a Mervoxa CoD or CVS?
               </h3>
@@ -183,7 +180,7 @@ export default function CertificatesPage() {
               </p>
             </div>
 
-            <div className="bg-white border border-slate-300 p-6 rounded-md shadow-sm hover:border-emerald-500 transition-all">
+            <div className="bg-white border border-slate-400 p-6 rounded-md shadow-sm hover:border-emerald-500 transition-all">
               <h3 className="font-heading font-bold text-base text-slate-900 mb-2">
                 What is the timeline between receiving CoD and CVS?
               </h3>

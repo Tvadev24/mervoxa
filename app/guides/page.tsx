@@ -27,7 +27,7 @@ export default function GuidesPage() {
       slug: 'ngt-10-15-year-rule-delhi-ncr',
       title: 'Complete Guide: NGT 10-Yr Diesel & 15-Yr Petrol Ban in Delhi-NCR',
       category: 'Legal Mandates',
-      image: '/images/scrap-yard-stacks.jpg',
+      image: '/images/scrap-yard-stacks.webp',
       summary:
         'Understand the National Green Tribunal orders, Delhi Transport Department impounding guidelines, and how to avoid the ₹10,000 towing penalty by opting for authorized RVSF scrappage before the enforcement date.',
       highlights: [
@@ -40,7 +40,7 @@ export default function GuidesPage() {
       slug: 'how-to-scrap-vehicle-without-rc',
       title: 'Can You Scrap a Vehicle If You Lost the Registration Certificate (RC)?',
       category: 'Document Solutions',
-      image: '/images/scrap-technician-hood.jpg',
+      image: '/images/scrap-technician-hood.webp',
       summary:
         'Step-by-step statutory process for scrapping vehicles with missing or damaged physical RC cards. Learn how Form 2B legal verification, VAHAN digital ledger search, and an authorized police loss report allow lawful scrapping.',
       highlights: [
@@ -53,7 +53,7 @@ export default function GuidesPage() {
       slug: 'certificate-of-deposit-trade-guide',
       title: 'How to Monetize & Trade Your Certificate of Deposit (CoD)',
       category: 'Financial Rebates',
-      image: '/images/scrap-flatbed-suv.jpg',
+      image: '/images/scrap-flatbed-suv.webp',
       summary:
         'A comprehensive investor and owner guide on selling your digital CoD voucher to new car buyers who want to claim the 25% state road tax concession. Learn the legal transfer protocol on VAHAN 4.0.',
       highlights: [
@@ -66,7 +66,7 @@ export default function GuidesPage() {
       slug: 'bank-hypothecation-loan-scrapping',
       title: 'Scrapping a Vehicle with Outstanding Bank Loan or Pending Hypothecation',
       category: 'Banking & NOC',
-      image: '/images/scrap-doors-warehouse.jpg',
+      image: '/images/scrap-doors-warehouse.webp',
       summary:
         'What to do if your old car still shows HP (Hypothecation) on VAHAN portal despite the loan being paid off years ago. How Mervoxa assists in bank NOC clearances and Form 35 closures.',
       highlights: [
@@ -79,7 +79,7 @@ export default function GuidesPage() {
       slug: 'unauthorized-kabadiwala-vs-rvsf-dangers',
       title: 'The Hidden Criminal Liability of Selling Cars to Local Scrapyards (Mayapuri / Meerut)',
       category: 'Legal Risks',
-      image: '/images/scrap-crane-crush.jpg',
+      image: '/images/scrap-crane-crush.webp',
       summary:
         'Real case studies of vehicle owners receiving police summons, court notices, and hit-and-run FIRs years after selling their car to local scrap dealers without VAHAN 4.0 deregistration.',
       highlights: [
@@ -118,7 +118,7 @@ export default function GuidesPage() {
             <div className="lg:col-span-5">
               <div className="relative h-60 sm:h-72 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
-                  src="/images/scrap-parts-flatlay.jpg"
+                  src="/images/scrap-parts-flatlay.webp"
                   alt="Sorted Vehicle Parts & Scrappage Policy Knowledgebase"
                   fill
                   className="object-cover"
@@ -146,12 +146,12 @@ export default function GuidesPage() {
           {guides.map((g, idx) => (
             <MotionCard
               key={idx}
-              className="bg-white border border-slate-300 rounded-md p-6 sm:p-8 shadow-sm hover:border-emerald-500/80 transition-all"
+              className="bg-white border border-slate-400 rounded-md p-6 sm:p-8 shadow-sm hover:border-emerald-500/80 transition-all"
                 self>
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
                 {/* Thumbnail Frame */}
                 <div className="lg:col-span-4">
-                  <div className="relative h-52 sm:h-56 w-full rounded-md overflow-hidden border border-slate-300 bg-slate-100">
+                  <div className="relative h-52 sm:h-56 w-full rounded-md overflow-hidden border border-slate-400 bg-slate-100">
                     <Image
                       src={g.image}
                       alt={g.title}
@@ -160,9 +160,6 @@ export default function GuidesPage() {
                       sizes="(min-width: 1024px) 30vw, 100vw"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-950/55 via-transparent to-transparent" />
-                    <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-emerald-600 text-[11px] font-bold text-white tracking-wide">
-                      {g.category}
-                    </span>
                   </div>
                 </div>
 
@@ -211,7 +208,7 @@ export default function GuidesPage() {
       {/* Bottom CTA in Deep Forest Teal matching Mockup */}
       <section className="relative py-20 bg-[#042f2e] text-white overflow-hidden border-b border-emerald-900/60">
         <Image
-          src="/images/scrap-cta-facility.jpg"
+          src="/images/scrap-cta-facility.webp"
           alt="Mervoxa Modern Vehicle Scrapping Facility Yard"
           fill
           className="object-cover"

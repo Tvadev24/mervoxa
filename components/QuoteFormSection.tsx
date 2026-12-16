@@ -30,14 +30,14 @@ export default function QuoteFormSection() {
   };
 
   return (
-    <section id="quote-form" className="py-16 md:py-24 bg-white border-t border-b border-slate-300">
+    <section id="quote-form" className="py-16 md:py-24 bg-white border-t border-b border-slate-400">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-slate-50 border border-slate-300 rounded-md overflow-hidden shadow-sm grid grid-cols-1 lg:grid-cols-12">
+        <div className="bg-slate-50 border border-slate-400 rounded-md overflow-hidden shadow-sm grid grid-cols-1 lg:grid-cols-12">
           {/* Left Visual Showcase Column */}
           <div className="lg:col-span-5 relative min-h-[260px] lg:min-h-full bg-[#034435]">
             <Image
-              src="/images/hero-flatbed-pickup.jpg"
-              alt="Doorstep Flatbed Vehicle Pickup"
+              src="/images/scrap-cta-facility.webp"
+              alt="Flatbed recovery truck at a Mervoxa RVSF collection facility"
               fill
               className="object-cover"
               sizes="(min-width: 1024px) 40vw, 100vw"
@@ -92,7 +92,7 @@ export default function QuoteFormSection() {
                   <button
                     type="button"
                     onClick={() => setSubmitted(false)}
-                    className="px-5 py-2 rounded text-xs font-semibold text-slate-700 bg-white border border-slate-300 hover:border-emerald-600 transition-colors cursor-pointer shadow-none"
+                    className="px-5 py-2 rounded text-xs font-semibold text-slate-700 bg-white border border-slate-400 hover:border-emerald-600 transition-colors cursor-pointer shadow-none"
                   >
                     Submit Another Vehicle
                   </button>
@@ -127,7 +127,7 @@ export default function QuoteFormSection() {
                       onChange={(e) =>
                         setFormData({ ...formData, regNumber: e.target.value.toUpperCase() })
                       }
-                      className="w-full bg-white border border-slate-300 text-slate-900 rounded px-3 py-2 text-sm font-semibold focus:outline-none focus:border-emerald-600 uppercase tracking-wider"
+                      className="w-full bg-white border border-slate-400 text-slate-900 rounded px-3 py-2 text-sm font-semibold focus:outline-none focus:border-emerald-600 uppercase tracking-wider"
                     />
                   </div>
 
@@ -141,7 +141,7 @@ export default function QuoteFormSection() {
                       placeholder="e.g. Rajesh Kumar"
                       value={formData.fullName}
                       onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
-                      className="w-full bg-white border border-slate-300 text-slate-900 rounded px-3 py-2 text-sm focus:outline-none focus:border-emerald-600"
+                      className="w-full bg-white border border-slate-400 text-slate-900 rounded px-3 py-2 text-sm focus:outline-none focus:border-emerald-600"
                     />
                   </div>
                 </div>
@@ -157,7 +157,7 @@ export default function QuoteFormSection() {
                       placeholder="+91 98765 43210"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                      className="w-full bg-white border border-slate-300 text-slate-900 rounded px-3 py-2 text-sm focus:outline-none focus:border-emerald-600 font-mono"
+                      className="w-full bg-white border border-slate-400 text-slate-900 rounded px-3 py-2 text-sm focus:outline-none focus:border-emerald-600 font-mono"
                     />
                   </div>
 
@@ -168,7 +168,7 @@ export default function QuoteFormSection() {
                     <select
                       value={formData.city}
                       onChange={(e) => setFormData({ ...formData, city: e.target.value })}
-                      className="w-full bg-white border border-slate-300 text-slate-800 rounded px-3 py-2 text-sm focus:outline-none focus:border-emerald-600"
+                      className="w-full bg-white border border-slate-400 text-slate-800 rounded px-3 py-2 text-sm focus:outline-none focus:border-emerald-600"
                     >
                       <option value="Mumbai / Pune">Mumbai / Pune (Maharashtra)</option>
                       <option value="Delhi NCR">Delhi NCR (Delhi, Noida, Gurgaon, GZB)</option>
@@ -192,7 +192,7 @@ export default function QuoteFormSection() {
                       type="date"
                       value={formData.preferredDate}
                       onChange={(e) => setFormData({ ...formData, preferredDate: e.target.value })}
-                      className="w-full bg-white border border-slate-300 text-slate-800 rounded px-3 py-2 text-sm focus:outline-none focus:border-emerald-600"
+                      className="w-full bg-white border border-slate-400 text-slate-800 rounded px-3 py-2 text-sm focus:outline-none focus:border-emerald-600"
                     />
                   </div>
                 </div>

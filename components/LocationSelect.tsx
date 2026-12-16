@@ -61,7 +61,7 @@ export default function LocationSelect({
   active = true,
   required = false,
   labelClassName = 'block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1',
-  selectClassName = 'w-full bg-slate-50 border border-slate-300 text-slate-900 rounded-full px-4 py-2.5 text-xs sm:text-sm font-semibold focus:outline-none focus:border-emerald-600 disabled:opacity-60 disabled:cursor-not-allowed',
+  selectClassName = 'w-full bg-slate-50 border border-slate-400 text-slate-900 rounded-full px-4 py-2.5 text-xs sm:text-sm font-semibold focus:outline-none focus:border-emerald-600 disabled:opacity-60 disabled:cursor-not-allowed',
 }: LocationSelectProps) {
   const [tree, setTree] = useState<LocationTree | null>(cache);
   const [failed, setFailed] = useState(false);

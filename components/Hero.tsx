@@ -61,7 +61,7 @@ export default function Hero({ onCheckVehicle, onOpenQuoteModal }: HeroProps) {
             {/* Registration search */}
             <form
               onSubmit={handleSubmit}
-              className="bg-white p-1.5 pl-4 rounded-full border border-slate-300 focus-within:border-emerald-600 focus-within:ring-4 focus-within:ring-emerald-500/10 shadow-[0_8px_24px_-12px_rgba(2,44,34,0.25)] flex items-center justify-between max-w-xl transition-all"
+              className="bg-white p-1.5 pl-4 rounded-full border border-slate-400 focus-within:border-emerald-600 focus-within:ring-4 focus-within:ring-emerald-500/10 shadow-[0_8px_24px_-12px_rgba(2,44,34,0.25)] flex items-center justify-between max-w-xl transition-all"
             >
               <div className="flex items-center gap-2 flex-1 min-w-0 pr-2">
                 <Car className="w-5 h-5 text-emerald-600 flex-shrink-0" />
@@ -122,7 +122,7 @@ export default function Hero({ onCheckVehicle, onOpenQuoteModal }: HeroProps) {
               >
                 {/* Photo: Pexels #17429097 (free licence) — flatbed loading a vehicle */}
                 <Image
-                  src="/images/hero-flatbed-pickup.jpg"
+                  src="/images/hero-flatbed-pickup.webp"
                   alt="Vehicle being loaded onto a flatbed tow truck for MoRTH authorised scrapping"
                   fill
                   className="object-cover object-center"

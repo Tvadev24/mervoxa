@@ -111,11 +111,11 @@ export default function RcStatusReport({
   return (
     <div className="space-y-8">
       {/* Search Card */}
-      <div className="bg-white border border-slate-300 rounded-md p-6 sm:p-8 shadow-sm">
+      <div className="bg-white border border-slate-400 rounded-md p-6 sm:p-8 shadow-sm">
         <form onSubmit={handleSubmit} className="space-y-4">
           <div className="flex flex-col sm:flex-row gap-3">
-            <div className="relative flex-1 flex items-center bg-[#f8faf9] border border-slate-300 focus-within:border-emerald-600 focus-within:ring-4 focus-within:ring-emerald-500/10 rounded-md px-4 py-3 transition-all">
-              <div className="flex flex-col items-center justify-center pr-3 mr-3 border-r border-slate-300 select-none">
+            <div className="relative flex-1 flex items-center bg-[#f8faf9] border border-slate-400 focus-within:border-emerald-600 focus-within:ring-4 focus-within:ring-emerald-500/10 rounded-md px-4 py-3 transition-all">
+              <div className="flex flex-col items-center justify-center pr-3 mr-3 border-r border-slate-400 select-none">
                 <span className="w-2.5 h-2.5 rounded-full bg-blue-600 mb-0.5" />
                 <span className="text-[9px] font-mono font-extrabold text-blue-800 tracking-tighter">
                   IND
@@ -159,7 +159,7 @@ export default function RcStatusReport({
                 key={plate}
                 type="button"
                 onClick={() => handleSampleClick(plate)}
-                className="px-2.5 py-1 rounded-md bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 border border-slate-300 font-mono text-[11px] font-bold text-slate-700 transition-colors cursor-pointer shadow-none"
+                className="px-2.5 py-1 rounded-md bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 border border-slate-400 font-mono text-[11px] font-bold text-slate-700 transition-colors cursor-pointer shadow-none"
               >
                 {plate}
               </button>
@@ -177,7 +177,7 @@ export default function RcStatusReport({
 
       {/* Loading Skeleton */}
       {loading && (
-        <div className="bg-white border border-slate-300 rounded-md p-8 text-center space-y-3">
+        <div className="bg-white border border-slate-400 rounded-md p-8 text-center space-y-3">
           <Loader2 className="w-8 h-8 text-emerald-600 animate-spin mx-auto" />
           <div className="font-heading font-bold text-base text-slate-900">
             Retrieving Vehicle Registration &amp; Statutory Paper Status...
@@ -231,7 +231,7 @@ export default function RcStatusReport({
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center relative z-10">
               <div className="lg:col-span-7 space-y-3">
                 <div className="flex flex-wrap items-center gap-3">
-                  <div className="inline-flex items-center bg-white text-slate-900 rounded-md border-2 border-slate-300 overflow-hidden">
+                  <div className="inline-flex items-center bg-white text-slate-900 rounded-md border-2 border-slate-400 overflow-hidden">
                     <span className="bg-blue-700 text-white text-[9px] font-mono font-bold px-2 py-1.5">
                       IND
                     </span>
@@ -314,7 +314,7 @@ export default function RcStatusReport({
               <button
                 type="button"
                 onClick={() => window.print()}
-                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md border border-slate-300 text-xs font-semibold text-slate-700 hover:border-emerald-600 hover:text-emerald-700 transition-colors cursor-pointer shadow-none"
+                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md border border-slate-400 text-xs font-semibold text-slate-700 hover:border-emerald-600 hover:text-emerald-700 transition-colors cursor-pointer shadow-none"
               >
                 <Printer className="w-3.5 h-3.5" />
                 <span>Print Status</span>
@@ -323,7 +323,7 @@ export default function RcStatusReport({
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {/* 1. RC Status */}
-              <div className="bg-white border border-slate-300 rounded-md p-5 space-y-2.5">
+              <div className="bg-white border border-slate-400 rounded-md p-5 space-y-2.5">
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2 font-heading font-bold text-sm text-slate-900">
                     <Car className="w-4 h-4 text-emerald-600" />
@@ -345,7 +345,7 @@ export default function RcStatusReport({
               </div>
 
               {/* 2. Fitness Certificate */}
-              <div className="bg-white border border-slate-300 rounded-md p-5 space-y-2.5">
+              <div className="bg-white border border-slate-400 rounded-md p-5 space-y-2.5">
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2 font-heading font-bold text-sm text-slate-900">
                     <HeartPulse className="w-4 h-4 text-emerald-600" />
@@ -367,7 +367,7 @@ export default function RcStatusReport({
               </div>
 
               {/* 3. Motor Insurance */}
-              <div className="bg-white border border-slate-300 rounded-md p-5 space-y-2.5">
+              <div className="bg-white border border-slate-400 rounded-md p-5 space-y-2.5">
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2 font-heading font-bold text-sm text-slate-900">
                     <Shield className="w-4 h-4 text-emerald-600" />
@@ -389,7 +389,7 @@ export default function RcStatusReport({
               </div>
 
               {/* 4. PUCC Pollution Certificate */}
-              <div className="bg-white border border-slate-300 rounded-md p-5 space-y-2.5">
+              <div className="bg-white border border-slate-400 rounded-md p-5 space-y-2.5">
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2 font-heading font-bold text-sm text-slate-900">
                     <Wind className="w-4 h-4 text-emerald-600" />
@@ -411,7 +411,7 @@ export default function RcStatusReport({
               </div>
 
               {/* 5. Road Tax Status */}
-              <div className="bg-white border border-slate-300 rounded-md p-5 space-y-2.5">
+              <div className="bg-white border border-slate-400 rounded-md p-5 space-y-2.5">
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2 font-heading font-bold text-sm text-slate-900">
                     <Receipt className="w-4 h-4 text-emerald-600" />
@@ -433,7 +433,7 @@ export default function RcStatusReport({
               </div>
 
               {/* 6. Hypothecation / Bank NOC */}
-              <div className="bg-white border border-slate-300 rounded-md p-5 space-y-2.5">
+              <div className="bg-white border border-slate-400 rounded-md p-5 space-y-2.5">
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2 font-heading font-bold text-sm text-slate-900">
                     <Landmark className="w-4 h-4 text-emerald-600" />
@@ -458,7 +458,7 @@ export default function RcStatusReport({
               </div>
 
               {/* 7. Blacklist & Pending e-Challan */}
-              <div className="bg-white border border-slate-300 rounded-md p-5 space-y-2.5 sm:col-span-2 lg:col-span-3">
+              <div className="bg-white border border-slate-400 rounded-md p-5 space-y-2.5 sm:col-span-2 lg:col-span-3">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-center gap-2 font-heading font-bold text-sm text-slate-900">
                     <FileWarning className="w-4 h-4 text-emerald-600" />

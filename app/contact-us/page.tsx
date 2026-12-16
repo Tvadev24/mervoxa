@@ -61,7 +61,7 @@ export default function ContactUsPage() {
             <div className="lg:col-span-5">
               <div className="relative h-60 sm:h-72 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
-                  src="/images/scrap-flatbed-suv.jpg"
+                  src="/images/scrap-flatbed-suv.webp"
                   alt="24/7 Flatbed Dispatch & RTO Desk"
                   fill
                   className="object-cover"
@@ -101,19 +101,7 @@ export default function ContactUsPage() {
                   <div className="flex items-start gap-3">
                     <MapPin className="w-4 h-4 text-emerald-400 flex-shrink-0 mt-1" />
                     <span>
-                      <strong>Corporate HQ:</strong> Suite 402, Signature Tower, Sector 62, Noida, Gautam Buddha Nagar, Uttar Pradesh &ndash; 201301
-                    </span>
-                  </div>
-                  <div className="flex items-start gap-3">
-                    <MapPin className="w-4 h-4 text-emerald-400 flex-shrink-0 mt-1" />
-                    <span>
-                      <strong>Facility Yard 01:</strong> Plot 14-B, Bhagwanpur Industrial Area, Roorkee, Uttarakhand &ndash; 247661
-                    </span>
-                  </div>
-                  <div className="flex items-start gap-3">
-                    <MapPin className="w-4 h-4 text-emerald-400 flex-shrink-0 mt-1" />
-                    <span>
-                      <strong>Maharashtra Office:</strong> Lodha Signet 1, Unit No. 825, Premier Colony Ground, Nilje, Kalyan, Thane &ndash; 421204, Maharashtra
+                      <strong>Registered Office:</strong> Lodha Signet 1, Unit No. 825, Premier Colony Ground, Nilje, Kalyan, Thane &ndash; 421204, Maharashtra
                     </span>
                   </div>
                   <div className="flex items-center gap-3">
@@ -138,9 +126,9 @@ export default function ContactUsPage() {
               </div>
 
               {/* Yard Dispatch Visual Banner */}
-              <div className="relative h-48 w-full rounded-md overflow-hidden border border-slate-300 shadow-sm bg-slate-100">
+              <div className="relative h-48 w-full rounded-md overflow-hidden border border-slate-400 shadow-sm bg-slate-100">
                 <Image
-                  src="/images/scrap-technician-hood.jpg"
+                  src="/images/scrap-technician-hood.webp"
                   alt="Mervoxa Verified Doorstep Pickup Officer"
                   fill
                   className="object-cover"
@@ -158,7 +146,7 @@ export default function ContactUsPage() {
               </div>
 
               {/* Guarantees Box */}
-              <div className="bg-[#f8faf9] border border-slate-300 p-6 rounded-md space-y-3">
+              <div className="bg-[#f8faf9] border border-slate-400 p-6 rounded-md space-y-3">
                 <div className="font-heading font-bold text-sm text-slate-900">
                   What Happens When You Reach Out?
                 </div>
@@ -185,7 +173,7 @@ export default function ContactUsPage() {
 
             {/* Right: Booking & Inquiry Form */}
             <div className="lg:col-span-7">
-              <div className="bg-white border border-slate-300 p-6 sm:p-10 rounded-md shadow-sm">
+              <div className="bg-white border border-slate-400 p-6 sm:p-10 rounded-md shadow-sm">
                 <div className="mb-6">
                   <h2 className="font-heading font-extrabold text-xl sm:text-2xl text-slate-900">
                     Schedule Doorstep Pickup &amp; Valuation
@@ -220,7 +208,7 @@ export default function ContactUsPage() {
                           placeholder="e.g. Rahul Sharma"
                           value={formData.name}
                           onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                          className="w-full bg-slate-50 border border-slate-300 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-semibold rounded-full px-4 py-2.5 outline-none transition-colors"
+                          className="w-full bg-slate-50 border border-slate-400 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-semibold rounded-full px-4 py-2.5 outline-none transition-colors"
                         />
                       </div>
 
@@ -234,7 +222,7 @@ export default function ContactUsPage() {
                           placeholder="e.g. 9876543210"
                           value={formData.phone}
                           onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                          className="w-full bg-slate-50 border border-slate-300 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-semibold rounded-full px-4 py-2.5 outline-none transition-colors"
+                          className="w-full bg-slate-50 border border-slate-400 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-semibold rounded-full px-4 py-2.5 outline-none transition-colors"
                         />
                       </div>
                     </div>
@@ -250,7 +238,7 @@ export default function ContactUsPage() {
                           placeholder="e.g. DL 03 CC 4471"
                           value={formData.vehicleNo}
                           onChange={(e) => setFormData({ ...formData, vehicleNo: e.target.value.toUpperCase() })}
-                          className="w-full bg-slate-50 border border-slate-300 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-semibold rounded-full px-4 py-2.5 outline-none uppercase tracking-wider transition-colors"
+                          className="w-full bg-slate-50 border border-slate-400 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-semibold rounded-full px-4 py-2.5 outline-none uppercase tracking-wider transition-colors"
                         />
                       </div>
 
@@ -261,7 +249,7 @@ export default function ContactUsPage() {
                         <select
                           value={formData.city}
                           onChange={(e) => setFormData({ ...formData, city: e.target.value })}
-                          className="w-full bg-slate-50 border border-slate-300 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-semibold rounded-full px-4 py-2.5 outline-none transition-colors"
+                          className="w-full bg-slate-50 border border-slate-400 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-semibold rounded-full px-4 py-2.5 outline-none transition-colors"
                         >
                           <option value="Delhi NCR">Delhi (All Zones)</option>
                           <option value="Thane & Kalyan">Thane, Kalyan &amp; Mumbai MMR</option>
@@ -287,7 +275,7 @@ export default function ContactUsPage() {
                         placeholder="e.g. 2010 Diesel Swift Dzire, running condition, RC available, tyres good..."
                         value={formData.message}
                         onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                        className="w-full bg-slate-50 border border-slate-300 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-medium rounded-md p-4 outline-none transition-colors"
+                        className="w-full bg-slate-50 border border-slate-400 focus:border-emerald-600 focus:bg-white text-slate-900 text-xs sm:text-sm font-medium rounded-md p-4 outline-none transition-colors"
                       />
                     </div>
 
@@ -309,8 +297,8 @@ export default function ContactUsPage() {
       {/* Embedded Google Map Section - Maharashtra Office */}
       <section className="pb-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-white border border-slate-300 rounded-md overflow-hidden shadow-sm">
-            <div className="p-5 sm:p-6 bg-[#f8faf9] border-b border-slate-300 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="bg-white border border-slate-400 rounded-md overflow-hidden shadow-sm">
+            <div className="p-5 sm:p-6 bg-[#f8faf9] border-b border-slate-400 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div className="flex items-start gap-3">
                 <div className="w-10 h-10 rounded-md bg-emerald-100 border border-emerald-300 flex items-center justify-center text-emerald-700 flex-shrink-0">
                   <MapPin className="w-5 h-5" />

@@ -48,7 +48,7 @@ export default function CalculatorPage() {
             <div className="lg:col-span-5">
               <div className="relative h-60 sm:h-72 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
-                  src="/images/scrap-parts-flatlay.jpg"
+                  src="/images/scrap-parts-flatlay.webp"
                   alt="Sorted Metal Parts and Vehicle Scrap Valuation"
                   fill
                   className="object-cover"
@@ -91,31 +91,31 @@ export default function CalculatorPage() {
               {
                 title: 'Hatchbacks & Sedans',
                 weight: '900 – 1,450 kg kerb weight',
-                image: '/images/scrap-doors-warehouse.jpg',
+                image: '/images/scrap-doors-warehouse.webp',
                 benefit: 'Up to 25% Road Tax Rebate + CoD Resale',
               },
               {
                 title: 'Motorcycles & Scooters',
                 weight: '105 – 210 kg kerb weight',
-                image: '/images/scrap-bike-dismantle.jpg',
+                image: '/images/scrap-bike-dismantle.webp',
                 benefit: 'Instant IMPS Credit + VAHAN Cancellation',
               },
               {
                 title: 'Powertrain & Alloy Recovery',
                 weight: 'High Aluminum & Copper Content',
-                image: '/images/scrap-engine-dismantle.jpg',
+                image: '/images/scrap-engine-dismantle.webp',
                 benefit: 'Precision Alloy & Copper Yield Bonus',
               },
               {
                 title: 'LCVs, Buses & Trucks',
                 weight: '2,500 – 16,000+ kg weight',
-                image: '/images/scrap-steel-bales.jpg',
+                image: '/images/scrap-steel-bales.webp',
                 benefit: '15% Commercial Motor Tax Concession',
               },
             ].map((item) => (
               <div
                 key={item.title}
-                className="group bg-[#f8faf9] border border-slate-300 hover:border-emerald-500 rounded-md overflow-hidden transition-all hover:shadow-md flex flex-col"
+                className="group bg-[#f8faf9] border border-slate-400 hover:border-emerald-500 rounded-md overflow-hidden transition-all hover:shadow-md flex flex-col"
               >
                 <div className="relative h-44 w-full bg-slate-100 overflow-hidden">
                   <Image
@@ -141,7 +141,7 @@ export default function CalculatorPage() {
       </section>
 
       {/* State-by-State Road Tax Rebate Guide */}
-      <section className="py-16 bg-[#f8faf9] border-t border-slate-300">
+      <section className="py-16 bg-[#f8faf9] border-t border-slate-400">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-100 text-xs font-bold text-emerald-800 uppercase tracking-wide mb-3">
@@ -158,7 +158,7 @@ export default function CalculatorPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-white border border-slate-300 p-6 rounded-md shadow-sm hover:border-emerald-500 transition-all">
+            <div className="bg-white border border-slate-400 p-6 rounded-md shadow-sm hover:border-emerald-500 transition-all">
               <div className="text-xs font-mono font-bold text-emerald-700 uppercase mb-2">
                 DELHI &bull; NCR
               </div>
@@ -172,7 +172,7 @@ export default function CalculatorPage() {
               </div>
             </div>
 
-            <div className="bg-white border border-slate-300 p-6 rounded-md shadow-sm hover:border-emerald-500 transition-all">
+            <div className="bg-white border border-slate-400 p-6 rounded-md shadow-sm hover:border-emerald-500 transition-all">
               <div className="text-xs font-mono font-bold text-emerald-700 uppercase mb-2">
                 UTTAR PRADESH
               </div>
@@ -186,7 +186,7 @@ export default function CalculatorPage() {
               </div>
             </div>
 
-            <div className="bg-white border border-slate-300 p-6 rounded-md shadow-sm hover:border-emerald-500 transition-all">
+            <div className="bg-white border border-slate-400 p-6 rounded-md shadow-sm hover:border-emerald-500 transition-all">
               <div className="text-xs font-mono font-bold text-emerald-700 uppercase mb-2">
                 HARYANA &bull; RAJASTHAN
               </div>

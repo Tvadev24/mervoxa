@@ -157,7 +157,7 @@ export default function AboutUsPage() {
             <div className="lg:col-span-5">
               <div className="relative h-72 sm:h-80 lg:h-96 w-full rounded-md overflow-hidden border-2 border-emerald-100 shadow-md bg-slate-100">
                 <Image
-                  src="/images/scrap-parts-flatlay.jpg"
+                  src="/images/scrap-parts-flatlay.webp"
                   alt="Sorted Recycled Automotive Components & Vehicle Scrapping"
                   fill
                   className="object-cover"
@@ -190,7 +190,7 @@ export default function AboutUsPage() {
             <div className="lg:col-span-6 relative">
               <div className="relative h-80 sm:h-96 lg:h-[460px] rounded-md overflow-hidden border-2 border-emerald-100 shadow-sm bg-slate-100">
                 <Image
-                  src="/images/scrap-doors-warehouse.jpg"
+                  src="/images/scrap-doors-warehouse.webp"
                   alt="Mervoxa Automotive Dismantling & Sorted Doors Warehouse"
                   fill
                   className="object-cover"
@@ -211,21 +211,6 @@ export default function AboutUsPage() {
                 </div>
               </div>
 
-              {/* Floating Stat Badge */}
-              <div className="absolute -bottom-6 -right-4 sm:right-6 bg-[#034435] text-white p-5 rounded-md border-2 border-emerald-400 shadow-xl hidden sm:block max-w-xs">
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-md bg-emerald-500/20 flex items-center justify-center text-emerald-400">
-                    <Building2 className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <div className="text-xl font-heading font-extrabold text-emerald-400">100% Legal</div>
-                    <div className="text-[11px] font-semibold text-emerald-100">MoRTH &amp; NGT Compliant</div>
-                  </div>
-                </div>
-                <div className="text-[11px] text-emerald-200/80 mt-2 leading-relaxed">
-                  Direct issuance of Parivahan Certificate of Deposit (CoD) and Scrapping Certificate (CVS).
-                </div>
-              </div>
             </div>
 
             {/* Right Column: Detailed Narrative */}
@@ -267,12 +252,12 @@ export default function AboutUsPage() {
               </div>
 
               {/* Parent Companies Showcase Block */}
-              <div className="pt-5 border-t border-slate-300">
+              <div className="pt-5 border-t border-slate-400">
                 <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-700 mb-3">
                   Parent Companies &amp; Corporate Heritage
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                  <div className="bg-[#f8faf9] border border-slate-300 rounded-md p-4 flex items-start gap-3">
+                  <div className="bg-[#f8faf9] border border-slate-400 rounded-md p-4 flex items-start gap-3">
                     <div className="w-9 h-9 rounded-md bg-emerald-100 text-emerald-800 flex items-center justify-center flex-shrink-0">
                       <Building2 className="w-5 h-5 text-emerald-700" />
                     </div>
@@ -289,7 +274,7 @@ export default function AboutUsPage() {
                     </div>
                   </div>
 
-                  <div className="bg-[#f8faf9] border border-slate-300 rounded-md p-4 flex items-start gap-3">
+                  <div className="bg-[#f8faf9] border border-slate-400 rounded-md p-4 flex items-start gap-3">
                     <div className="w-9 h-9 rounded-md bg-emerald-100 text-emerald-800 flex items-center justify-center flex-shrink-0">
                       <Building2 className="w-5 h-5 text-emerald-700" />
                     </div>
@@ -326,7 +311,7 @@ export default function AboutUsPage() {
       {/* ========================================================
           3. VISION & MISSION: Strategic Roadmap
          ======================================================== */}
-      <section className="py-16 md:py-20 bg-[#f8faf9] border-t border-b border-slate-300">
+      <section className="py-16 md:py-20 bg-[#f8faf9] border-t border-b border-slate-400">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <div className="max-w-3xl mx-auto text-center mb-14">
@@ -457,11 +442,11 @@ export default function AboutUsPage() {
           </div>
 
           {/* Detailed Feature Comparison Table */}
-          <div className="bg-white border border-slate-300 rounded-md overflow-hidden shadow-sm">
+          <div className="bg-white border border-slate-400 rounded-md overflow-hidden shadow-sm">
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse min-w-[640px]">
                 <thead>
-                  <tr className="border-b border-slate-300 bg-slate-50">
+                  <tr className="border-b border-slate-400 bg-slate-50">
                     <th className="py-4 px-6 text-xs font-bold text-slate-700 uppercase tracking-wider w-1/4">
                       Key Parameter
                     </th>
@@ -506,7 +491,7 @@ export default function AboutUsPage() {
 
           {/* Quick Highlight Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10">
-            <div className="bg-[#f8faf9] border border-slate-300 rounded-md p-5 space-y-2">
+            <div className="bg-[#f8faf9] border border-slate-400 rounded-md p-5 space-y-2">
               <div className="w-10 h-10 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center">
                 <FileCheck2 className="w-5 h-5" />
               </div>
@@ -516,7 +501,7 @@ export default function AboutUsPage() {
               </p>
             </div>
 
-            <div className="bg-[#f8faf9] border border-slate-300 rounded-md p-5 space-y-2">
+            <div className="bg-[#f8faf9] border border-slate-400 rounded-md p-5 space-y-2">
               <div className="w-10 h-10 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center">
                 <Banknote className="w-5 h-5" />
               </div>
@@ -526,7 +511,7 @@ export default function AboutUsPage() {
               </p>
             </div>
 
-            <div className="bg-[#f8faf9] border border-slate-300 rounded-md p-5 space-y-2">
+            <div className="bg-[#f8faf9] border border-slate-400 rounded-md p-5 space-y-2">
               <div className="w-10 h-10 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center">
                 <Truck className="w-5 h-5" />
               </div>
@@ -536,7 +521,7 @@ export default function AboutUsPage() {
               </p>
             </div>
 
-            <div className="bg-[#f8faf9] border border-slate-300 rounded-md p-5 space-y-2">
+            <div className="bg-[#f8faf9] border border-slate-400 rounded-md p-5 space-y-2">
               <div className="w-10 h-10 rounded-md bg-emerald-100 text-emerald-700 flex items-center justify-center">
                 <Award className="w-5 h-5" />
               </div>
@@ -553,7 +538,7 @@ export default function AboutUsPage() {
       {/* ========================================================
           5. CORE VALUES: Operational Principles
          ======================================================== */}
-      <section className="py-16 md:py-24 bg-[#f8faf9] border-t border-slate-300">
+      <section className="py-16 md:py-24 bg-[#f8faf9] border-t border-slate-400">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <div className="max-w-3xl mx-auto text-center mb-14">
@@ -574,7 +559,7 @@ export default function AboutUsPage() {
               return (
                 <MotionCard
                   key={idx}
-                  className="bg-white border border-slate-300 hover:border-emerald-500 rounded-md p-7 shadow-sm transition-all group flex flex-col justify-between"
+                  className="bg-white border border-slate-400 hover:border-emerald-500 rounded-md p-7 shadow-sm transition-all group flex flex-col justify-between"
                 >
                   <div className="space-y-4">
                     <div className="w-12 h-12 rounded-md bg-emerald-50 border border-emerald-100 text-emerald-600 flex items-center justify-center group-hover:bg-[#034435] group-hover:text-emerald-400 transition-colors">
@@ -605,7 +590,7 @@ export default function AboutUsPage() {
       {/* ========================================================
           6. INFRASTRUCTURE & YARD OPERATIONS GALLERY
          ======================================================== */}
-      <section className="py-16 md:py-20 bg-white border-t border-slate-300">
+      <section className="py-16 md:py-20 bg-white border-t border-slate-400">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-[11px] font-bold text-emerald-800 tracking-wide mb-3">
@@ -624,31 +609,31 @@ export default function AboutUsPage() {
               {
                 title: 'GPS Flatbed Towing Fleet',
                 tag: '12-Hour Recovery',
-                image: '/images/scrap-flatbed-suv.jpg',
+                image: '/images/scrap-flatbed-suv.webp',
                 desc: 'Hydraulic winch flatbeds prevent unfit ELVs from being driven on public highways.',
               },
               {
                 title: 'Engine & Alloy Dismantling',
                 tag: 'Zero Seepage',
-                image: '/images/scrap-engine-dismantle.jpg',
+                image: '/images/scrap-engine-dismantle.webp',
                 desc: 'Precision powertrain extraction and sealed evacuation of motor oils, coolants, and refrigerants.',
               },
               {
                 title: 'Heavy Grapple Shear & Baling',
                 tag: 'CCTV Monitored',
-                image: '/images/scrap-crane-crush.jpg',
+                image: '/images/scrap-crane-crush.webp',
                 desc: 'Controlled hydraulic chassis destruction & material segregation under continuous surveillance.',
               },
               {
                 title: 'High-Capacity Salvage Yards',
                 tag: '95%+ Recovery',
-                image: '/images/scrap-yard-stacks.jpg',
+                image: '/images/scrap-yard-stacks.webp',
                 desc: 'Organized ELV intake yards feeding pure steel bales back into Indian infrastructure mills.',
               },
             ].map((item) => (
               <div
                 key={item.title}
-                className="group bg-[#f8faf9] border border-slate-300 hover:border-emerald-500 rounded-md overflow-hidden transition-all hover:shadow-md flex flex-col"
+                className="group bg-[#f8faf9] border border-slate-400 hover:border-emerald-500 rounded-md overflow-hidden transition-all hover:shadow-md flex flex-col"
               >
                 <div className="relative h-48 w-full bg-slate-100 overflow-hidden">
                   <Image
@@ -659,9 +644,6 @@ export default function AboutUsPage() {
                     sizes="(min-width: 1024px) 24vw, (min-width: 640px) 48vw, 100vw"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
-                  <span className="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-[#034435]/90 text-[10px] font-mono font-bold text-emerald-300 uppercase tracking-wider">
-                    {item.tag}
-                  </span>
                 </div>
                 <div className="p-5 flex-1">
                   <h3 className="font-heading font-bold text-base text-slate-900 mb-1.5">
@@ -682,7 +664,7 @@ export default function AboutUsPage() {
          ======================================================== */}
       <section className="py-20 bg-[#034435] text-white relative overflow-hidden border-b border-emerald-900/60">
         <Image
-          src="/images/scrap-cta-facility.jpg"
+          src="/images/scrap-cta-facility.webp"
           alt="Mervoxa Modern Vehicle Scrapping Facility Yard"
           fill
           className="object-cover"

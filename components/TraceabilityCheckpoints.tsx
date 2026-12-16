@@ -19,7 +19,7 @@ export default function TraceabilityCheckpoints() {
     {
       title: 'Identity & Handover Verification',
       short: 'Doorstep Form 2B Sign-Off',
-      image: '/images/scrap-technician-hood.jpg',
+      image: '/images/scrap-technician-hood.webp',
       icon: FileCheck2,
       tagline: 'The moment we take your vehicle, it legally stops being your liability.',
       description:
@@ -33,7 +33,7 @@ export default function TraceabilityCheckpoints() {
     {
       title: 'Certificate Created on VAHAN',
       short: 'Direct MoRTH Portal Entry',
-      image: '/images/scrap-flatbed-suv.jpg',
+      image: '/images/scrap-flatbed-suv.webp',
       icon: Cpu,
       tagline: 'Instant legal recognition on the Government of India database.',
       description:
@@ -47,7 +47,7 @@ export default function TraceabilityCheckpoints() {
     {
       title: 'Proof of Chassis Cut Captured',
       short: 'Physical Frame Destruction',
-      image: '/images/scrap-crane-crush.jpg',
+      image: '/images/scrap-crane-crush.webp',
       icon: Scissors,
       tagline: 'Visible, geo-tagged proof that the vehicle can never be re-used.',
       description:
@@ -61,7 +61,7 @@ export default function TraceabilityCheckpoints() {
     {
       title: 'Material Audit Trail Logged',
       short: 'Zero-Landfill Depollution',
-      image: '/images/scrap-engine-dismantle.jpg',
+      image: '/images/scrap-engine-dismantle.webp',
       icon: Recycle,
       tagline: 'Hazardous fluids and batteries scientifically neutralized.',
       description:
@@ -75,7 +75,7 @@ export default function TraceabilityCheckpoints() {
     {
       title: 'Record Stays Retrievable Forever',
       short: 'Final VAHAN CVS & Archive',
-      image: '/images/scrap-parts-flatlay.jpg',
+      image: '/images/scrap-parts-flatlay.webp',
       icon: Archive,
       tagline: 'Permanent peace of mind. Accessible whenever you need it.',
       description:
@@ -119,7 +119,7 @@ export default function TraceabilityCheckpoints() {
                 className={`p-3.5 rounded text-left transition-colors cursor-pointer border ${
                   isActive
                     ? 'bg-emerald-50 border-emerald-600 text-slate-900'
-                    : 'bg-slate-50 border-slate-300 text-slate-800 hover:border-slate-300'
+                    : 'bg-slate-50 border-slate-400 text-slate-800 hover:border-slate-400'
                 }`}
               >
                 <div className="flex items-center justify-between mb-1.5">
@@ -137,7 +137,7 @@ export default function TraceabilityCheckpoints() {
         </div>
 
         {/* Active Step Detailed Card - Minimal Radius, Numbering removed */}
-        <div className="bg-white border border-slate-300 rounded-md p-6 sm:p-8">
+        <div className="bg-white border border-slate-400 rounded-md p-6 sm:p-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             {/* Left Content */}
             <div className="lg:col-span-7">
@@ -163,7 +163,7 @@ export default function TraceabilityCheckpoints() {
 
             {/* Right Photo Preview - Minimal Radius */}
             <div className="lg:col-span-5">
-              <div className="relative h-64 sm:h-72 w-full rounded border border-slate-300 overflow-hidden bg-slate-100">
+              <div className="relative h-64 sm:h-72 w-full rounded border border-slate-400 overflow-hidden bg-slate-100">
                 <Image
                   src={checkpoints[activeStep].image}
                   alt={checkpoints[activeStep].title}

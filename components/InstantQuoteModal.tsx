@@ -50,7 +50,7 @@ export default function InstantQuoteModal({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm animate-fadeIn">
-      <div className="relative w-full max-w-lg max-h-[90vh] overflow-y-auto bg-white border border-slate-300 rounded-md p-6 sm:p-8 shadow-2xl">
+      <div className="relative w-full max-w-lg max-h-[90vh] overflow-y-auto bg-white border border-slate-400 rounded-md p-6 sm:p-8 shadow-2xl">
         {/* Close Button */}
         <button
           type="button"
@@ -111,7 +111,7 @@ export default function InstantQuoteModal({
                   placeholder="e.g. DL 03 CC 4471"
                   value={regNo}
                   onChange={(e) => setRegNo(e.target.value.toUpperCase())}
-                  className="w-full bg-slate-50 border border-slate-300 text-slate-900 rounded-full px-4 py-2.5 text-xs sm:text-sm font-semibold focus:outline-none focus:border-emerald-600 uppercase tracking-wider"
+                  className="w-full bg-slate-50 border border-slate-400 text-slate-900 rounded-full px-4 py-2.5 text-xs sm:text-sm font-semibold focus:outline-none focus:border-emerald-600 uppercase tracking-wider"
                 />
               </div>
 
@@ -125,7 +125,7 @@ export default function InstantQuoteModal({
                   placeholder="e.g. 9876543210"
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
-                  className="w-full bg-slate-50 border border-slate-300 text-slate-900 rounded-full px-4 py-2.5 text-xs sm:text-sm font-semibold focus:outline-none focus:border-emerald-600"
+                  className="w-full bg-slate-50 border border-slate-400 text-slate-900 rounded-full px-4 py-2.5 text-xs sm:text-sm font-semibold focus:outline-none focus:border-emerald-600"
                 />
               </div>
 
