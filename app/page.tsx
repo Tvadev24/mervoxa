@@ -6,6 +6,7 @@ import Navbar from '@/components/Navbar';
 import Hero from '@/components/Hero';
 import ServicesSection from '@/components/ServicesSection';
 import DualFeatureSection from '@/components/DualFeatureSection';
+import ScrappingJourneyShowcase from '@/components/ScrappingJourneyShowcase';
 import HandoverVerificationSection from '@/components/HandoverVerificationSection';
 import TraceabilityBar from '@/components/TraceabilityBar';
 import DocumentsRequiredSection from '@/components/DocumentsRequiredSection';
@@ -49,11 +50,14 @@ export default function Home() {
       {/* 3. Our Services Section matching Mockup */}
       <ServicesSection />
 
-      {/* 4. Dual Feature Section: Scrap Value Calculator + About Mervoxa matching Mockup */}
+      {/* 4. Dual Feature Section: Animated Recycling + About Mervoxa */}
       <DualFeatureSection
         onCheckVehicle={handleCheckVehicle}
         onOpenQuoteModal={handleOpenQuoteModal}
       />
+
+      {/* 5. Interactive Expanding Stages Showcase */}
+      <ScrappingJourneyShowcase />
 
       {/* 5. Identity & Handover Verification Card matching Mockup */}
       <HandoverVerificationSection />
